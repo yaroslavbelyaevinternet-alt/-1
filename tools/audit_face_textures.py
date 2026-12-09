@@ -39,6 +39,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gg_common as G
 import masklib as M
+import geom_uv
 import permresolve as PR
 from PIL import Image
 from verify_faces import (FACES, ROTS, apply_rot, ax_to_rot, expand_art,
@@ -85,6 +86,22 @@ def state_combos(entry, cap=64):
     return out
 
 
+def uv_flipped(geom, face):
+    """(flipped_h, flipped_v) that the geometry applies to this world face."""
+    r = geom_uv.route_of(geom, face)
+    return (r[1], r[2]) if r else (False, False)
+
+
+def apply_flip(img, flip):
+    from PIL import Image as _I
+    fh, fv = flip
+    if fh:
+        img = img.transpose(_I.FLIP_LEFT_RIGHT)
+    if fv:
+        img = img.transpose(_I.FLIP_TOP_BOTTOM)
+    return img
+
+
 def equal(got, want, face):
     """Same pixels, or a substitution the pack legitimately makes."""
     if got is None or want is None:
@@ -99,10 +116,23 @@ def equal(got, want, face):
     return g.tobytes() == w.transpose(Image.FLIP_LEFT_RIGHT).tobytes()
 
 
-def best_rotation(got, want):
+def flipped_equal(got, want, face, geom):
+    """Equality that also accepts the geometry mirroring this face's UVs."""
+    if equal(got, want, face):
+        return True
+    flip = uv_flipped(geom, face)
+    if not any(flip):
+        return False
+    g, w = M.image(got), M.image(want)
+    if g is None or w is None or g.size != w.size:
+        return False
+    return g.tobytes() == apply_flip(w, flip).tobytes()
+
+
+def best_rotation(got, want, geom=None):
     """First rotation R with got[f] == want[R(f)] on every face, else None."""
     for R in ROTS:
-        if all(equal(got.get(f), want.get(apply_rot(f, R)), f) for f in FACES):
+        if all(flipped_equal(got.get(f), want.get(apply_rot(f, R)), f, geom) for f in FACES):
             return R
     return None
 
@@ -119,16 +149,33 @@ def vanilla_keys():
     return _VKEYS
 
 
+def spin_token(key):
+    """Canonical identity of a picture, blind to the engine's 180 degree top spin.
+
+    The game spins a full block's up/down face by 180 degrees, so the pack ships
+    `gg_rot_top_*` twins of the art it wants on top. Those are the *same picture*
+    as far as the block's layout is concerned; grouping them separately turns a
+    correct mask into a phantom "extra face".
+    """
+    tok = M.canon(key)
+    im = M.image(key)
+    if im is None:
+        return tok
+    spun = ('px', im.transpose(Image.ROTATE_180).tobytes())
+    return min(tok, spun)
+
+
 def groups(art):
     """Faces grouped by the *picture* they show: the block's shape of arrangement.
 
     Grouping by atlas key would make an accepted alias (gg_rot_top_*, gg_state_*,
     a flipbook tile) look like a different face, so the grouping key is the
-    canonical pixel content, not the name.
+    canonical pixel content, not the name -- and spin_token() makes the 180
+    degree top spin count as the same picture.
     """
     out = collections.defaultdict(list)
     for f in FACES:
-        out[M.canon(art.get(f))].append(f)
+        out[spin_token(art.get(f))].append(f)
     return sorted(sorted(v) for v in out.values())
 
 
@@ -174,9 +221,98 @@ def palette_ok(got, want):
     return all(any(M.same(d, g) for g in got_tex) for d in distinctive)
 
 
-def judge(got, want):
+def super_skin_ok(skin):
+    """Would the pack ever paint this skin on a super block?
+
+    skin_table.js reserves a few slots (honey/slime ghost art) and limits a few
+    families (the 16 stained-glass skins go to doors and trapdoors only; shelf and
+    scaffolding masks are special-cased). A permutation that exists but that
+    describeBlock() can never select is not coverage -- counting it hides a block
+    whose disguise does not work at all.
+    """
+    if skin in (370, 371):
+        return False
+    table = G.js_eval().get('constants', {}).get('SKIN_BY_TYPE') or {}
+    if any(s == skin and t.endswith('_stained_glass') for t, s in table.items()):
+        return False
+    return True
+
+
+def parent_skin(skin, roots=None):
+    """Follow SKIN_VARIANT parents up to the block whose art this variant reuses.
+
+    A state variant (open barrel lid, conditional command block, frosted ice
+    crack, brush stage) is *not* supposed to reproduce vanilla's six-face map:
+    vanilla's blocks.json only knows the default state's art. What it must
+    reproduce is its parent's layout with that state's own pictures substituted.
+    Judging a variant against vanilla therefore reports the very state it exists
+    to show as a defect.
+    """
+    from collections import Counter
+    import gg_common as _G
+    table = _G.js_eval().get('constants', {}).get('SKIN_VARIANT') or {}
+    seen, cur = set(), skin
+    while str(cur) in table and str(cur) not in seen:
+        seen.add(str(cur))
+        cur = table[str(cur)]['parent']
+    return cur
+
+
+def family_of(name):
+    """The block a vanilla texture name belongs to: 'barrel_top_open' -> 'barrel'."""
+    if not isinstance(name, str):
+        return None
+    parts = name.split('_')
+    for cut in (3, 2, 1):
+        if len(parts) > cut:
+            return '_'.join(parts[:cut])
+    return name
+
+
+def judge_variant(got, parent_got, block_name):
+    """Is the variant the parent's layout with its own state pictures swapped in?
+
+    Two independent things are checked, and both have to hold:
+
+    *layout* -- the six faces fall into the same groups of distinct pictures as
+    the parent's. An open barrel still has one lid and four sides plus a bottom;
+    a conditional command block still has a front, a back, two side pairs and two
+    end caps. If the variant collapses two of those, it lost a face.
+
+    *art* -- every face shows either the parent's own picture for that face, or a
+    picture that belongs to this block by name (`barrel_top_open`, the animated
+    `command_block_conditional_side`, a brush stage) or a gg_ twin the pack ships
+    for it. Reusing another face's picture is not a state change, it is a defect,
+    so that is rejected even when the pixels happen to be opaque.
+    """
+    if groups(got) != groups(parent_got):
+        return False
+    fam = family_of(block_name)
+    parent_pics = [p for p in parent_got.values() if p]
+    for f in FACES:
+        t = got.get(f)
+        want_here = parent_got.get(f)
+        if t is None or want_here is None:
+            if t != want_here:
+                return False
+            continue
+        if M.same(t, want_here) or spin_token(t) == spin_token(want_here):
+            continue
+        # a picture the block itself owns under another state
+        name_ok = fam is not None and isinstance(t, str) and (
+            t.startswith(fam + '_') or t.startswith('gg_' + fam) or t.startswith('gg_state_' + fam))
+        twin_ok = isinstance(t, str) and t.startswith('gg_rot_top_') and \
+            any(M.image(t) is not None and
+                M.image(t).transpose(Image.ROTATE_180).tobytes() == M.image(want_here).tobytes()
+                for _ in (0,))
+        if not (name_ok or twin_ok):
+            return False
+    return True
+
+
+def judge(got, want, geom=None):
     """('same' | 'substituted' | 'layout' | 'palette' | None, rotation)."""
-    R = best_rotation(got, want)
+    R = best_rotation(got, want, geom)
     if R is not None:
         same = all(M.same(got.get(f), want.get(apply_rot(f, R))) for f in FACES)
         return ('same' if same else 'substituted'), R
@@ -200,25 +336,46 @@ def main():
 
     out = {}
     unresolved = collections.Counter()
+    resolved = []          # (type, state, skin, axis, got, geom) for the second pass
     for (t, st), info in zip(meta, infos):
         rec = out.setdefault(t, {'states': 0, 'faults': [], 'rotations': set()})
         if not info or 'skin' not in info:
             unresolved[t] += 1
             continue
         art = tabs.get((info['skin'], info['axis']))
-        if art is None:
+        if art is None or not super_skin_ok(info['skin']):
             unresolved[t] += 1
             continue
         rec['states'] += 1
         # material keys name the *model's* faces; a transformation rotates the
         # model, so a slot lands on world face apply_rot(slot, rotation)
         got = world_art(art[0], rots.get(info['axis']) or (0, 0, 0), art[1])
+        resolved.append((t, st, info['skin'], info['axis'], got, art[1]))
+
+    # what the parent of each state variant looks like, per axis, so a variant
+    # can be judged on its own terms (see judge_variant)
+    by_skin = {}
+    for t, st, skin, axis, got, geom in resolved:
+        by_skin.setdefault((parent_skin(skin), axis), got)
+
+    for t, st, skin, axis, got, geom in resolved:
+        rec = out[t]
         want = DB[t]['vanilla']['faces']
-        kind, R = judge(got, want)
+        root = parent_skin(skin)
+        if root != skin:
+            parent_got = by_skin.get((root, axis))
+            kind = ('variant' if parent_got and judge_variant(got, parent_got, t)
+                    else None)
+            R = None
+            if kind is None:
+                kind, R = judge(got, want, geom)
+        else:
+            parent_got = None
+            kind, R = judge(got, want, geom)
         rec.setdefault('kinds', collections.Counter())[kind or 'none'] += 1
         if kind is None:
             rec['faults'].append({
-                'state': st, 'skin': info['skin'], 'axis': info['axis'],
+                'state': st, 'skin': skin, 'axis': axis,
                 'want': {f: want.get(f) for f in FACES},
                 'got': {f: got.get(f) for f in FACES},
                 'off': [(f, want.get(f), got.get(f)) for f in FACES

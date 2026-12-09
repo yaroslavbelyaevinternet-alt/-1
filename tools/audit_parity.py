@@ -5,9 +5,27 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gg_common as G
+import masklib as M
 
 SB_SLOT = {'g_north': 'north', 'g_south': 'south', 'g_east': 'east',
            'g_west': 'west', 'g_up': 'up', 'g_down': 'down'}
+
+
+def spin_token(key):
+    """Canonical picture identity, blind to the engine's 180 degree top spin.
+
+    The pack ships gg_rot_top_* twins for the art it wants on a block's top face
+    because the engine spins that face; comparing atlas *names* would report every
+    such face as a mismatch between the door art and the super-block art.
+    """
+    if not key:
+        return None
+    tok = M.canon(key)
+    im = M.image(key)
+    if im is None:
+        return tok
+    from PIL import Image
+    return min(tok, ('px', im.transpose(Image.ROTATE_180).tobytes()))
 
 
 def norm(mi, sb=False):
@@ -62,7 +80,8 @@ def main():
             for face in ('north', 'south', 'east', 'west', 'up', 'down'):
                 _, dv = resolve(dm, face)
                 _, sv = resolve(sm, face, sb=True)
-                if dv != sv:
+                if (spin_token(dv[0]) if dv else None) != (spin_token(sv[0]) if sv else None) or \
+                        (dv[1:] if dv else None) != (sv[1:] if sv else None):
                     bad.append((face, dv, sv))
             if bad:
                 diffs.append((idx, skin, axis, bad))

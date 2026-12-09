@@ -9904,28 +9904,28 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "down": {
-              "texture": "mushroom_stem_bottom",
+            "north": {
+              "texture": "mushroom_stem_north",
               "render_method": "opaque"
             },
             "east": {
               "texture": "mushroom_stem_east",
               "render_method": "opaque"
             },
-            "north": {
-              "texture": "mushroom_stem_north",
-              "render_method": "opaque"
-            },
             "south": {
               "texture": "mushroom_stem_south",
               "render_method": "opaque"
             },
-            "up": {
-              "texture": "mushroom_stem_top",
-              "render_method": "opaque"
-            },
             "west": {
               "texture": "mushroom_stem_west",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "gg_rot_top_bbd92175fc442e",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "mushroom_stem_bottom",
               "render_method": "opaque"
             },
             "*": {
@@ -9952,20 +9952,32 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
+            "north": {
+              "texture": "pumpkin_side",
+              "render_method": "opaque"
+            },
+            "east": {
+              "texture": "pumpkin_side",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "gg_pumpkin_face_off",
+              "render_method": "opaque"
+            },
+            "west": {
               "texture": "pumpkin_side",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "pumpkin_top",
+              "texture": "gg_rot_top_0a3e15b344e838",
               "render_method": "opaque"
             },
             "down": {
               "texture": "pumpkin_top",
               "render_method": "opaque"
             },
-            "south": {
-              "texture": "pumpkin_face",
+            "*": {
+              "texture": "pumpkin_side",
               "render_method": "opaque"
             }
           },
@@ -10583,31 +10595,31 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
+            "north": {
               "texture": "dispenser_side",
               "render_method": "opaque"
             },
-            "up": {
+            "east": {
               "texture": "dispenser_front_vertical",
-              "render_method": "opaque"
-            },
-            "down": {
-              "texture": "dispenser_top",
-              "render_method": "opaque"
-            },
-            "north": {
-              "texture": "dispenser_front_horizontal",
               "render_method": "opaque"
             },
             "south": {
               "texture": "dispenser_front_horizontal",
               "render_method": "opaque"
             },
-            "east": {
+            "west": {
               "texture": "dispenser_side",
               "render_method": "opaque"
             },
-            "west": {
+            "up": {
+              "texture": "gg_rot_top_1ccc8d2827c19b",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "dispenser_top",
+              "render_method": "opaque"
+            },
+            "*": {
               "texture": "dispenser_side",
               "render_method": "opaque"
             }
@@ -10631,31 +10643,31 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
+            "north": {
               "texture": "dropper_side",
               "render_method": "opaque"
             },
-            "up": {
+            "east": {
               "texture": "dropper_front_vertical",
-              "render_method": "opaque"
-            },
-            "down": {
-              "texture": "dropper_top",
-              "render_method": "opaque"
-            },
-            "north": {
-              "texture": "dropper_front_horizontal",
               "render_method": "opaque"
             },
             "south": {
               "texture": "dropper_front_horizontal",
               "render_method": "opaque"
             },
-            "east": {
+            "west": {
               "texture": "dropper_side",
               "render_method": "opaque"
             },
-            "west": {
+            "up": {
+              "texture": "gg_rot_top_1ccc8d2827c19b",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "dropper_top",
+              "render_method": "opaque"
+            },
+            "*": {
               "texture": "dropper_side",
               "render_method": "opaque"
             }
@@ -13140,18 +13152,15 @@
           "minecraft:material_instances": {
             "*": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "up": {
               "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "down": {
               "texture": "scaffolding_bottom",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             }
           },
           "minecraft:light_dampening": 0,
@@ -13291,7 +13300,8 @@
           "minecraft:material_instances": {
             "*": {
               "texture": "nether_brick_slab",
-              "render_method": "opaque"
+              "render_method": "opaque",
+              "ambient_occlusion": 1.0
             }
           },
           "minecraft:light_dampening": 15,
@@ -13315,7 +13325,8 @@
           "minecraft:material_instances": {
             "*": {
               "texture": "red_nether_brick_slab",
-              "render_method": "opaque"
+              "render_method": "opaque",
+              "ambient_occlusion": 1.0
             }
           },
           "minecraft:light_dampening": 15,
@@ -14678,7 +14689,19 @@
         "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&(q.block_state('gg:axis')==0||q.block_state('gg:axis')==3||q.block_state('gg:axis')==4||q.block_state('gg:axis')==5)",
         "components": {
           "minecraft:material_instances": {
-            "*": {
+            "north": {
+              "texture": "pumpkin_side",
+              "render_method": "opaque"
+            },
+            "east": {
+              "texture": "pumpkin_side",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "gg_pumpkin_face_off",
+              "render_method": "opaque"
+            },
+            "west": {
               "texture": "pumpkin_side",
               "render_method": "opaque"
             },
@@ -14688,6 +14711,10 @@
             },
             "down": {
               "texture": "pumpkin_top",
+              "render_method": "opaque"
+            },
+            "*": {
+              "texture": "pumpkin_side",
               "render_method": "opaque"
             }
           }
@@ -15066,31 +15093,31 @@
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&(q.block_state('gg:axis')==0||q.block_state('gg:axis')==3||q.block_state('gg:axis')==4||q.block_state('gg:axis')==5)",
         "components": {
           "minecraft:material_instances": {
-            "*": {
+            "north": {
+              "texture": "dispenser_side",
+              "render_method": "opaque"
+            },
+            "east": {
+              "texture": "dispenser_front_vertical",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "dispenser_front_horizontal",
+              "render_method": "opaque"
+            },
+            "west": {
               "texture": "dispenser_side",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "gg_rot_top_2d70a975b209ee",
+              "texture": "gg_rot_top_1ccc8d2827c19b",
               "render_method": "opaque"
             },
             "down": {
               "texture": "dispenser_top",
               "render_method": "opaque"
             },
-            "north": {
-              "texture": "dispenser_front_horizontal",
-              "render_method": "opaque"
-            },
-            "south": {
-              "texture": "dispenser_side",
-              "render_method": "opaque"
-            },
-            "east": {
-              "texture": "dispenser_side",
-              "render_method": "opaque"
-            },
-            "west": {
+            "*": {
               "texture": "dispenser_side",
               "render_method": "opaque"
             }
@@ -15101,31 +15128,31 @@
         "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&(q.block_state('gg:axis')==0||q.block_state('gg:axis')==3||q.block_state('gg:axis')==4||q.block_state('gg:axis')==5)",
         "components": {
           "minecraft:material_instances": {
-            "*": {
+            "north": {
+              "texture": "dropper_side",
+              "render_method": "opaque"
+            },
+            "east": {
+              "texture": "dropper_front_vertical",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "dropper_front_horizontal",
+              "render_method": "opaque"
+            },
+            "west": {
               "texture": "dropper_side",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "gg_rot_top_a7eb9e9aa972da",
+              "texture": "gg_rot_top_1ccc8d2827c19b",
               "render_method": "opaque"
             },
             "down": {
               "texture": "dropper_top",
               "render_method": "opaque"
             },
-            "north": {
-              "texture": "dropper_front_horizontal",
-              "render_method": "opaque"
-            },
-            "south": {
-              "texture": "dropper_side",
-              "render_method": "opaque"
-            },
-            "east": {
-              "texture": "dropper_side",
-              "render_method": "opaque"
-            },
-            "west": {
+            "*": {
               "texture": "dropper_side",
               "render_method": "opaque"
             }
@@ -17836,31 +17863,31 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
-              "texture": "gg_state_mushroom_block_skin_brown",
-              "render_method": "opaque"
-            },
             "north": {
-              "texture": "gg_state_mushroom_block_skin_brown",
-              "render_method": "opaque"
-            },
-            "south": {
-              "texture": "gg_state_mushroom_block_skin_brown",
+              "texture": "mushroom_brown_north",
               "render_method": "opaque"
             },
             "east": {
-              "texture": "gg_state_mushroom_block_skin_brown",
+              "texture": "mushroom_brown_east",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "mushroom_brown_south",
               "render_method": "opaque"
             },
             "west": {
-              "texture": "gg_state_mushroom_block_skin_brown",
+              "texture": "mushroom_brown_west",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "gg_state_mushroom_block_skin_brown",
+              "texture": "mushroom_brown_top",
               "render_method": "opaque"
             },
             "down": {
+              "texture": "mushroom_brown_bottom",
+              "render_method": "opaque"
+            },
+            "*": {
               "texture": "gg_state_mushroom_block_skin_brown",
               "render_method": "opaque"
             }
@@ -17891,31 +17918,31 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
-              "texture": "gg_state_mushroom_block_inside",
-              "render_method": "opaque"
-            },
             "north": {
-              "texture": "gg_state_mushroom_block_inside",
-              "render_method": "opaque"
-            },
-            "south": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_brown_north",
               "render_method": "opaque"
             },
             "east": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_brown_east",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "mushroom_brown_south",
               "render_method": "opaque"
             },
             "west": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_brown_west",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_brown_top",
               "render_method": "opaque"
             },
             "down": {
+              "texture": "mushroom_brown_bottom",
+              "render_method": "opaque"
+            },
+            "*": {
               "texture": "gg_state_mushroom_block_inside",
               "render_method": "opaque"
             }
@@ -17946,32 +17973,32 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
-              "texture": "gg_state_mushroom_block_skin_brown",
-              "render_method": "opaque"
-            },
             "north": {
-              "texture": "gg_state_mushroom_block_skin_brown",
-              "render_method": "opaque"
-            },
-            "south": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_brown_north",
               "render_method": "opaque"
             },
             "east": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_brown_east",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "mushroom_brown_south",
               "render_method": "opaque"
             },
             "west": {
-              "texture": "gg_state_mushroom_block_skin_brown",
+              "texture": "mushroom_brown_west",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "gg_state_mushroom_block_skin_brown",
+              "texture": "mushroom_brown_top",
               "render_method": "opaque"
             },
             "down": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_brown_bottom",
+              "render_method": "opaque"
+            },
+            "*": {
+              "texture": "gg_state_mushroom_block_skin_brown",
               "render_method": "opaque"
             }
           },
@@ -18551,31 +18578,31 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
-              "texture": "gg_state_mushroom_block_skin_red",
-              "render_method": "opaque"
-            },
             "north": {
-              "texture": "gg_state_mushroom_block_skin_red",
-              "render_method": "opaque"
-            },
-            "south": {
-              "texture": "gg_state_mushroom_block_skin_red",
+              "texture": "mushroom_red_north",
               "render_method": "opaque"
             },
             "east": {
-              "texture": "gg_state_mushroom_block_skin_red",
+              "texture": "mushroom_red_east",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "mushroom_red_south",
               "render_method": "opaque"
             },
             "west": {
-              "texture": "gg_state_mushroom_block_skin_red",
+              "texture": "mushroom_red_west",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "gg_state_mushroom_block_skin_red",
+              "texture": "mushroom_red_top",
               "render_method": "opaque"
             },
             "down": {
+              "texture": "mushroom_red_bottom",
+              "render_method": "opaque"
+            },
+            "*": {
               "texture": "gg_state_mushroom_block_skin_red",
               "render_method": "opaque"
             }
@@ -18606,31 +18633,31 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
-              "texture": "gg_state_mushroom_block_inside",
-              "render_method": "opaque"
-            },
             "north": {
-              "texture": "gg_state_mushroom_block_inside",
-              "render_method": "opaque"
-            },
-            "south": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_red_north",
               "render_method": "opaque"
             },
             "east": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_red_east",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "mushroom_red_south",
               "render_method": "opaque"
             },
             "west": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_red_west",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_red_top",
               "render_method": "opaque"
             },
             "down": {
+              "texture": "mushroom_red_bottom",
+              "render_method": "opaque"
+            },
+            "*": {
               "texture": "gg_state_mushroom_block_inside",
               "render_method": "opaque"
             }
@@ -18661,32 +18688,32 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "*": {
-              "texture": "gg_state_mushroom_block_skin_red",
-              "render_method": "opaque"
-            },
             "north": {
-              "texture": "gg_state_mushroom_block_skin_red",
-              "render_method": "opaque"
-            },
-            "south": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_red_north",
               "render_method": "opaque"
             },
             "east": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_red_east",
+              "render_method": "opaque"
+            },
+            "south": {
+              "texture": "mushroom_red_south",
               "render_method": "opaque"
             },
             "west": {
-              "texture": "gg_state_mushroom_block_skin_red",
+              "texture": "mushroom_red_west",
               "render_method": "opaque"
             },
             "up": {
-              "texture": "gg_state_mushroom_block_skin_red",
+              "texture": "mushroom_red_top",
               "render_method": "opaque"
             },
             "down": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_red_bottom",
+              "render_method": "opaque"
+            },
+            "*": {
+              "texture": "gg_state_mushroom_block_skin_red",
               "render_method": "opaque"
             }
           },
@@ -19266,28 +19293,28 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "down": {
-              "texture": "gg_state_mushroom_block_skin_stem",
+            "north": {
+              "texture": "mushroom_stem_north",
               "render_method": "opaque"
             },
             "east": {
-              "texture": "gg_state_mushroom_block_skin_stem",
-              "render_method": "opaque"
-            },
-            "north": {
-              "texture": "gg_state_mushroom_block_skin_stem",
+              "texture": "mushroom_stem_east",
               "render_method": "opaque"
             },
             "south": {
-              "texture": "gg_state_mushroom_block_skin_stem",
-              "render_method": "opaque"
-            },
-            "up": {
-              "texture": "gg_state_mushroom_block_skin_stem",
+              "texture": "mushroom_stem_south",
               "render_method": "opaque"
             },
             "west": {
-              "texture": "gg_state_mushroom_block_skin_stem",
+              "texture": "mushroom_stem_west",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "gg_rot_top_bbd92175fc442e",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "mushroom_stem_bottom",
               "render_method": "opaque"
             },
             "*": {
@@ -19321,28 +19348,28 @@
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
-            "down": {
-              "texture": "gg_state_mushroom_block_inside",
+            "north": {
+              "texture": "mushroom_stem_north",
               "render_method": "opaque"
             },
             "east": {
-              "texture": "gg_state_mushroom_block_skin_stem",
-              "render_method": "opaque"
-            },
-            "north": {
-              "texture": "gg_state_mushroom_block_skin_stem",
+              "texture": "mushroom_stem_east",
               "render_method": "opaque"
             },
             "south": {
-              "texture": "gg_state_mushroom_block_skin_stem",
-              "render_method": "opaque"
-            },
-            "up": {
-              "texture": "gg_state_mushroom_block_inside",
+              "texture": "mushroom_stem_south",
               "render_method": "opaque"
             },
             "west": {
-              "texture": "gg_state_mushroom_block_skin_stem",
+              "texture": "mushroom_stem_west",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "gg_rot_top_bbd92175fc442e",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "mushroom_stem_bottom",
               "render_method": "opaque"
             },
             "*": {
@@ -45820,33 +45847,27 @@
           "minecraft:material_instances": {
             "down": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "east": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "up": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "west": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "north": {
               "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "south": {
               "texture": "scaffolding_bottom",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             }
           },
           "minecraft:light_dampening": 0,
@@ -45876,33 +45897,27 @@
           "minecraft:material_instances": {
             "up": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "east": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "down": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "west": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "south": {
               "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "north": {
               "texture": "scaffolding_bottom",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             }
           },
           "minecraft:light_dampening": 0,
@@ -45932,33 +45947,27 @@
           "minecraft:material_instances": {
             "up": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "east": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "down": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "west": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "south": {
               "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "north": {
               "texture": "scaffolding_bottom",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             }
           },
           "minecraft:light_dampening": 0,
@@ -45988,33 +45997,27 @@
           "minecraft:material_instances": {
             "down": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "east": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "up": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "west": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "north": {
               "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "south": {
               "texture": "scaffolding_bottom",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             }
           },
           "minecraft:light_dampening": 0,
@@ -46044,33 +46047,27 @@
           "minecraft:material_instances": {
             "north": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "down": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "south": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "up": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "east": {
               "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "west": {
               "texture": "scaffolding_bottom",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             }
           },
           "minecraft:light_dampening": 0,
@@ -46100,33 +46097,27 @@
           "minecraft:material_instances": {
             "north": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "up": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "south": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "down": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "west": {
               "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             },
             "east": {
               "texture": "scaffolding_bottom",
-              "render_method": "alpha_test_single_sided",
-              "ambient_occlusion": 0
+              "render_method": "alpha_test_single_sided"
             }
           },
           "minecraft:light_dampening": 0,
@@ -55215,6 +55206,1826 @@
             "*": {
               "texture": "suspicious_gravel_3",
               "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==2",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==3",
+        "components": {
+          "minecraft:material_instances": {
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==4",
+        "components": {
+          "minecraft:material_instances": {
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==5",
+        "components": {
+          "minecraft:material_instances": {
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==6",
+        "components": {
+          "minecraft:material_instances": {
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_top"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==7",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_top"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==8",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_top"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==9",
+        "components": {
+          "minecraft:material_instances": {
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_top"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==10",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_top"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==11",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_top"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==12",
+        "components": {
+          "minecraft:material_instances": {
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_top"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==13",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_east"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_south"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_west"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_bbd92175fc442e"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_bottom"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "mushroom_stem_north"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_0a3e15b344e838"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==1",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_0a3e15b344e838"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==2",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_0a3e15b344e838"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==3",
+        "components": {
+          "minecraft:material_instances": {
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_0a3e15b344e838"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==4",
+        "components": {
+          "minecraft:material_instances": {
+            "south": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_0a3e15b344e838"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==5",
+        "components": {
+          "minecraft:material_instances": {
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_0a3e15b344e838"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==6",
+        "components": {
+          "minecraft:material_instances": {
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==7",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==8",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==9",
+        "components": {
+          "minecraft:material_instances": {
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==10",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==11",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==12",
+        "components": {
+          "minecraft:material_instances": {
+            "south": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_0a3e15b344e838"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==6&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==13",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "gg_pumpkin_face_off"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_0a3e15b344e838"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "pumpkin_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "pumpkin_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==1",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==2",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==3",
+        "components": {
+          "minecraft:material_instances": {
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==4",
+        "components": {
+          "minecraft:material_instances": {
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==5",
+        "components": {
+          "minecraft:material_instances": {
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==7",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==8",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==9",
+        "components": {
+          "minecraft:material_instances": {
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==10",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==11",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==12",
+        "components": {
+          "minecraft:material_instances": {
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==13",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dispenser_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dispenser_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dispenser_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==1",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==2",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==3",
+        "components": {
+          "minecraft:material_instances": {
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==4",
+        "components": {
+          "minecraft:material_instances": {
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==5",
+        "components": {
+          "minecraft:material_instances": {
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==7",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==8",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==9",
+        "components": {
+          "minecraft:material_instances": {
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==10",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==11",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==12",
+        "components": {
+          "minecraft:material_instances": {
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==13",
+        "components": {
+          "minecraft:material_instances": {
+            "north": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "east": {
+              "render_method": "opaque",
+              "texture": "dropper_front_vertical"
+            },
+            "south": {
+              "render_method": "opaque",
+              "texture": "dropper_front_horizontal"
+            },
+            "west": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
+            },
+            "up": {
+              "render_method": "opaque",
+              "texture": "gg_rot_top_1ccc8d2827c19b"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "dropper_top"
+            },
+            "*": {
+              "render_method": "opaque",
+              "texture": "dropper_side"
             }
           }
         }

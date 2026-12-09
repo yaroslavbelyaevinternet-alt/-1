@@ -185,33 +185,73 @@ def ask(reqs):
 _face_maps = None
 
 
-def face_maps():
-    """geometry identifier -> {geometry face: material key}.
+def face_routes():
+    """geometry identifier -> {face: (material slot, flipped_h, flipped_v)}.
 
     A geometry may route a world face through a differently named material: the
     pack's axis geometries move the up/down roles onto the east/west cubes
     (gg_full_ax puts `up` on `west`), and its native geometries swap east/west
     to cancel the engine's mirroring of a unit cube. Ignoring this layer is what
     makes a correct mask look broken.
+
+    A model can also give one face to several cubes -- scaffolding's underside is
+    a thin plate on top (whose own `down` face is material `up`, flipped) plus
+    four post bottoms (material `down`). Only the cube that reaches furthest
+    along the face's outward axis is the one the player actually sees on that
+    side of the block, so that cube wins. Picking the first cube instead is what
+    made a correct scaffold read as a flipped bottom.
+
+    The UV orientation of the winning cube is reported too: a face drawn with a
+    negative `uv_size` component shows its picture mirrored, which is a property
+    of the model, not a wrong texture.
     """
     global _face_maps
     if _face_maps is None:
         _face_maps = {}
+        # face -> (axis index, outward sign)
+        out = {'west': (0, -1), 'east': (0, 1), 'down': (1, -1), 'up': (1, 1),
+               'north': (2, -1), 'south': (2, 1)}
         for pat in (G.RP + '/models/blocks/*.geo.json', G.RP + '/models/**/*.geo.json'):
             for f in glob.glob(pat, recursive=True):
                 for geo in G.load_jsonc(f).get('minecraft:geometry', []):
                     ident = geo['description']['identifier']
-                    fm = {}
+                    best = {}
                     for b in geo.get('bones', []):
                         for c in b.get('cubes', []):
                             uv = c.get('uv')
-                            if isinstance(uv, dict):
-                                for face, v in uv.items():
-                                    if isinstance(v, dict) and v.get('material_instance'):
-                                        fm.setdefault(face, v['material_instance'])
-                    if fm:
-                        _face_maps[ident] = fm
+                            if not isinstance(uv, dict):
+                                continue
+                            org = c.get('origin') or [0, 0, 0]
+                            size = c.get('size') or [0, 0, 0]
+                            for face, v in uv.items():
+                                if face not in out or not isinstance(v, dict):
+                                    continue
+                                slot = v.get('material_instance')
+                                if not slot:
+                                    continue
+                                ax, sign = out[face]
+                                reach = org[ax] if sign < 0 else org[ax] + size[ax]
+                                key = reach * sign
+                                if face in best and best[face][0] >= key:
+                                    continue
+                                us = v.get('uv_size')
+                                fh = fv = False
+                                if isinstance(us, list) and len(us) == 2:
+                                    fh, fv = us[0] < 0, us[1] < 0
+                                best[face] = (key, slot, fh, fv)
+                    if best:
+                        _face_maps[ident] = {k: v[1:] for k, v in best.items()}
     return _face_maps
+
+
+def face_maps():
+    """geometry identifier -> {geometry face: material key}.
+
+    Kept for callers that only care about the routing; see face_routes() for the
+    UV orientation that comes with it.
+    """
+    return {g: {f: r[0] for f, r in routes.items()}
+            for g, routes in face_routes().items()}
 
 
 def expand_art(art, geom=None):
