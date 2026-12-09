@@ -1,4 +1,4 @@
-"""Build release/Gloamguise_False_Facades_v2.9.5.mcaddon from src/.
+"""Build release/Gloamguise_False_Facades_v2.9.6.mcaddon from src/.
 
 A .mcaddon is a plain zip holding one folder per pack; the game installs both.
 """
