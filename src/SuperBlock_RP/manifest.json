@@ -7,7 +7,7 @@
     "version": [
       2,
       9,
-      3
+      4
     ],
     "min_engine_version": [
       1,
@@ -18,7 +18,7 @@
   "modules": [
     {
       "type": "resources",
-      "description": "Gloamguise: False Facades RP v2.9.3 EXPERIMENTAL TEST",
+      "description": "Gloamguise: False Facades RP v2.9.4 EXPERIMENTAL TEST",
       "uuid": "0ecc4dd6-d0b9-5bc8-9f50-15ccb45211c3",
       "version": [
         2,

@@ -1,4 +1,4 @@
-// Gloamguise: False Facades 2.6.8 - generated registry (do not edit by hand).
+// Gloamguise: False Facades 2.9.4 - generated registry (do not edit by hand).
 export const SUPER_BLOCK_ID = "gg:super_block";
 export const STATE_S0 = "gg:s0";
 export const STATE_S1 = "gg:s1";
@@ -785,6 +785,30 @@ export const SKIN_BY_TYPE = {
   "minecraft:petrified_oak_double_slab": 479,
   "minecraft:nether_brick_double_slab": 480,
   "minecraft:red_nether_brick_double_slab": 481,
+  "gg:variant/barrel": 370,
+  "gg:variant/frosted_ice": 374,
+  "gg:variant/frosted_ice": 375,
+  "gg:variant/frosted_ice": 448,
+  "gg:variant/sculk_catalyst": 371,
+  "gg:variant/creaking_heart": 418,
+  "gg:variant/creaking_heart": 419,
+  "gg:variant/creaking_heart": 420,
+  "gg:variant/structure_block": 421,
+  "gg:variant/structure_block": 422,
+  "gg:variant/structure_block": 423,
+  "gg:variant/structure_block": 424,
+  "gg:variant/structure_block": 425,
+  "gg:variant/trial_spawner": 426,
+  "gg:variant/trial_spawner": 427,
+  "gg:variant/trial_spawner": 428,
+  "gg:variant/trial_spawner": 429,
+  "gg:variant/command_block": 482,
+  "gg:variant/suspicious_sand": 412,
+  "gg:variant/suspicious_sand": 413,
+  "gg:variant/suspicious_sand": 414,
+  "gg:variant/suspicious_gravel": 415,
+  "gg:variant/suspicious_gravel": 416,
+  "gg:variant/suspicious_gravel": 417,
 };
 
 // Blocks with a pillar_axis state (log orientation -> axis 1 = X, 2 = Z).
@@ -962,6 +986,34 @@ export function camoInfo(camo) {
 export const SHELF_SKINS = [462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474];
 export const SCAFFOLD_SKIN = 475;
 export const RESERVED_SKINS = [370, 371];      // honey / slime slots: ghost block only (kept for save compatibility)
+// state variants reuse their parent art with the textures the game shows
+// for that state; describeBlock() maps the live block state onto these.
+export const SKIN_VARIANT = {
+  370: { parent: 386, desc: "barrel, open_bit = true" },
+  374: { parent: 391, desc: "frosted_ice, age = 1" },
+  375: { parent: 391, desc: "frosted_ice, age = 2" },
+  448: { parent: 391, desc: "frosted_ice, age >= 3" },
+  371: { parent: 372, desc: "sculk_catalyst, bloom = true" },
+  418: { parent: 373, desc: "creaking_heart, state = dormant" },
+  419: { parent: 373, desc: "creaking_heart, state = active" },
+  420: { parent: 373, desc: "creaking_heart, state = inactive" },
+  421: { parent: 457, desc: "structure_block, mode = save" },
+  422: { parent: 457, desc: "structure_block, mode = load" },
+  423: { parent: 457, desc: "structure_block, mode = corner" },
+  424: { parent: 457, desc: "structure_block, mode = data" },
+  425: { parent: 457, desc: "structure_block, mode = export" },
+  426: { parent: 395, desc: "trial_spawner, state = active" },
+  427: { parent: 395, desc: "trial_spawner, state = inactive" },
+  428: { parent: 395, desc: "trial_spawner, state = ejecting_reward" },
+  429: { parent: 395, desc: "trial_spawner, active + ominous" },
+  482: { parent: 450, desc: "command_block, conditional_bit = true" },
+  412: { parent: 393, desc: "suspicious_sand, brushed_progress = 1" },
+  413: { parent: 393, desc: "suspicious_sand, brushed_progress = 2" },
+  414: { parent: 393, desc: "suspicious_sand, brushed_progress = 3" },
+  415: { parent: 394, desc: "suspicious_gravel, brushed_progress = 1" },
+  416: { parent: 394, desc: "suspicious_gravel, brushed_progress = 2" },
+  417: { parent: 394, desc: "suspicious_gravel, brushed_progress = 3" },
+};
 const SHELF_SET = new Set(SHELF_SKINS);
 const RESERVED_SET = new Set(RESERVED_SKINS);
 

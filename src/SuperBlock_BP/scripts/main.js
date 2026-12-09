@@ -103,6 +103,51 @@ const MAX_PENDING_PER_PLAYER = 8;
 // non-full-block skins from old decoys to newly placed ones.
 const RETIRED_SOURCE_SKINS = new Set([374, 375, 448, 459]);
 
+/**
+ * Skin slot for a visual state that shares its parent's art.
+ * Returns undefined when the block's current state needs no special textures.
+ */
+function variantSkinOf(typeId, perm) {
+  if (typeId === "minecraft:barrel") {
+    return safe(() => perm.getState("open_bit")) === true ? 370 : undefined;
+  }
+  if (typeId === "minecraft:frosted_ice") {
+    const age = safe(() => perm.getState("age"));
+    if (!Number.isInteger(age) || age <= 0) return undefined;
+    return age >= 3 ? 448 : age === 2 ? 375 : 374;
+  }
+  if (typeId === "minecraft:suspicious_sand" || typeId === "minecraft:suspicious_gravel") {
+    const base = typeId === "minecraft:suspicious_sand" ? 412 : 415;
+    const p = safe(() => perm.getState("brushed_progress"));
+    if (!Number.isInteger(p) || p <= 0) return undefined;
+    return base + Math.min(p, 3) - 1;
+  }
+  if (typeId === "minecraft:sculk_catalyst") {
+    return safe(() => perm.getState("bloom")) === true ? 371 : undefined;
+  }
+  if (typeId === "minecraft:creaking_heart") {
+    const st = safe(() => perm.getState("creaking_heart_state"));
+    return st === "dormant" ? 418 : st === "active" || st === "awake" ? 419 : st === "inactive" ? 420 : undefined;
+  }
+  if (typeId === "minecraft:structure_block") {
+    const mode = safe(() => perm.getState("structure_block_type"));
+    return { save: 421, load: 422, corner: 423, data: 424, export: 425 }[mode];
+  }
+  if (typeId === "minecraft:trial_spawner") {
+    const st = safe(() => perm.getState("trial_spawner_state"));
+    const ominous = safe(() => perm.getState("ominous")) === true;
+    if (ominous) return st === "active" || st === "waiting_for_players" ? 429 : undefined;
+    if (st === "active" || st === "waiting_for_players") return 426;
+    if (st === "inactive" || st === "cooldown") return 427;
+    if (st === "ejecting_reward") return 428;
+    return undefined;
+  }
+  if (typeId === "minecraft:command_block") {
+    return safe(() => perm.getState("conditional_bit")) === true ? 482 : undefined;
+  }
+  return undefined;
+}
+
 function describeBlock(block) {
   if (!block) return null;
   const typeId = block.typeId;
@@ -238,6 +283,11 @@ function describeBlock(block) {
     const ominous = safe(() => block.permutation.getState("ominous")) === true;
     if (state >= 0) skin = 632 + state + (ominous ? 4 : 0);
   }
+  // States that only change the textures a block shows (an open barrel lid, the
+  // crack stages of frosted ice, brushing progress). They reuse the parent art
+  // through a dedicated skin slot, so the state still has to be resolved here.
+  const variant = variantSkinOf(typeId, block.permutation);
+  if (variant) skin = variant;
   // Glazed terracotta only has four placed horizontal orientations.
   if (typeId.endsWith("_glazed_terracotta") && (axis === 6 || axis === 7)) axis = 0;
   // Bedrock snowy grass is caused by an actual snow cover, not cold biome alone.

@@ -1430,6 +1430,114 @@
     },
     "gg_glazed_333_270": {
       "textures": "textures/blocks/gg_glazed_333_270"
+    },
+    "barrel_top_open": {
+      "textures": "textures/blocks/barrel_top_open"
+    },
+    "frosted_ice_0": {
+      "textures": "textures/blocks/frosted_ice_0"
+    },
+    "frosted_ice_1": {
+      "textures": "textures/blocks/frosted_ice_1"
+    },
+    "frosted_ice_2": {
+      "textures": "textures/blocks/frosted_ice_2"
+    },
+    "frosted_ice_3": {
+      "textures": "textures/blocks/frosted_ice_3"
+    },
+    "suspicious_sand_1": {
+      "textures": "textures/blocks/suspicious_sand_1"
+    },
+    "suspicious_sand_2": {
+      "textures": "textures/blocks/suspicious_sand_2"
+    },
+    "suspicious_sand_3": {
+      "textures": "textures/blocks/suspicious_sand_3"
+    },
+    "suspicious_gravel_1": {
+      "textures": "textures/blocks/suspicious_gravel_1"
+    },
+    "suspicious_gravel_2": {
+      "textures": "textures/blocks/suspicious_gravel_2"
+    },
+    "suspicious_gravel_3": {
+      "textures": "textures/blocks/suspicious_gravel_3"
+    },
+    "sculk_catalyst_side_bloom": {
+      "textures": "textures/blocks/sculk_catalyst_side_bloom"
+    },
+    "sculk_catalyst_top_bloom": {
+      "textures": "textures/blocks/sculk_catalyst_top_bloom"
+    },
+    "creaking_heart_side_active": {
+      "textures": "textures/blocks/creaking_heart_side_active"
+    },
+    "creaking_heart_side_dormant": {
+      "textures": "textures/blocks/creaking_heart_side_dormant"
+    },
+    "creaking_heart_side_inactive": {
+      "textures": "textures/blocks/creaking_heart_side_inactive"
+    },
+    "creaking_heart_top_active": {
+      "textures": "textures/blocks/creaking_heart_top_active"
+    },
+    "creaking_heart_top_dormant": {
+      "textures": "textures/blocks/creaking_heart_top_dormant"
+    },
+    "creaking_heart_top_inactive": {
+      "textures": "textures/blocks/creaking_heart_top_inactive"
+    },
+    "structure_block_corner": {
+      "textures": "textures/blocks/structure_block_corner"
+    },
+    "structure_block_data": {
+      "textures": "textures/blocks/structure_block_data"
+    },
+    "structure_block_export": {
+      "textures": "textures/blocks/structure_block_export"
+    },
+    "structure_block_load": {
+      "textures": "textures/blocks/structure_block_load"
+    },
+    "structure_block_save": {
+      "textures": "textures/blocks/structure_block_save"
+    },
+    "trial_spawner_top_open": {
+      "textures": "textures/blocks/trial_spawner_top_open"
+    },
+    "trial_spawner_side_active": {
+      "textures": "textures/blocks/trial_spawner_side_active"
+    },
+    "trial_spawner_side_inactive": {
+      "textures": "textures/blocks/trial_spawner_side_inactive"
+    },
+    "trial_spawner_side_active_ominous": {
+      "textures": "textures/blocks/trial_spawner_side_active_ominous"
+    },
+    "trial_spawner_side_inactive_ominous": {
+      "textures": "textures/blocks/trial_spawner_side_inactive_ominous"
+    },
+    "trial_spawner_top_active": {
+      "textures": "textures/blocks/trial_spawner_top_active"
+    },
+    "trial_spawner_top_active_ominous": {
+      "textures": "textures/blocks/trial_spawner_top_active_ominous"
+    },
+    "trial_spawner_top_inactive": {
+      "textures": "textures/blocks/trial_spawner_top_inactive"
+    },
+    "trial_spawner_top_inactive_ominous": {
+      "textures": "textures/blocks/trial_spawner_top_inactive_ominous"
+    },
+    "trial_spawner_top_ejecting_reward": {
+      "textures": "textures/blocks/trial_spawner_top_ejecting_reward"
+    },
+    "trial_spawner_top_ejecting_reward_ominous": {
+      "textures": "textures/blocks/trial_spawner_top_ejecting_reward_ominous"
+    },
+    "command_block_conditional": {
+      "textures": "textures/blocks/command_block_conditional"
     }
   }
 }
