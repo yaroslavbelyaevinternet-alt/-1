@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "4d612f11-edb5-5007-a52c-0879aeef493d",
+    "version": [
+      2,
+      9,
+      5
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "Gloamguise: False Facades RP v2.9.5 EXPERIMENTAL TEST",
+      "uuid": "0ecc4dd6-d0b9-5bc8-9f50-15ccb45211c3",
+      "version": [
+        2,
+        9,
+        5
+      ]
+    }
+  ]
+}
