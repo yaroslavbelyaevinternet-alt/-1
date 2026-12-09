@@ -1,4 +1,4 @@
-"""Build release/Gloamguise_False_Facades_v2.9.3.mcaddon from src/.
+"""Build release/Gloamguise_False_Facades_v2.9.4.mcaddon from src/.
 
 A .mcaddon is a plain zip holding one folder per pack; the game installs both.
 """
@@ -9,7 +9,7 @@ import zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gg_common as G
 
-VERSION = '2.9.3'
+VERSION = '2.9.4'
 OUT = os.path.join(G.ROOT, 'release', 'Gloamguise_False_Facades_v%s.mcaddon' % VERSION)
 PACKS = [('SuperBlock_BP', 'Gloamguise_False_Facades_BP'),
          ('SuperBlock_RP', 'Gloamguise_False_Facades_RP')]
