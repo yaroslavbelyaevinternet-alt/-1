@@ -52,8 +52,45 @@ def want_iso(rec):
 
 
 def want_ao(rec):
+    """Ambient occlusion the block asks for; `None` when it names no exponent.
+
+    Vanilla's default is 1.0, so a pack that writes an explicit 0 on such a block
+    is not expressing anything -- it flat-shades a block vanilla shades. The
+    caller treats "block names nothing" as "leave whatever is there alone" and
+    only removes a value that conflicts with the 1.0 default (see main()).
+    """
     v = rec.get('ambient_occlusion_exponent')
     return None if v is None else float(v)
+
+
+def vanilla_rec(skin, skin_types):
+    """Vanilla entry for a skin, looking through slab/stairs/double-slab aliases.
+
+    A skin is often registered against the derived block (`nether_brick_double_slab`)
+    whose blocks.json entry says nothing about the material, while the block it
+    imitates (`nether_brick`) does. Without this the exponent vanilla declares is
+    never applied.
+    """
+    import re as _re
+    cands = []
+    for t in skin_types.get(skin, []):
+        cands.append(t)
+        cands.append('minecraft:' + _re.sub(r'_(double_slab|slab|stairs)$', '',
+                                            t.split(':', 1)[1]))
+    best = None
+    for t in cands:
+        rec = (DB.get(t) or {}).get('vanilla')
+        if not rec:
+            continue
+        # a derived block (`nether_brick_double_slab`) often carries no material
+        # data at all, so prefer the candidate that actually declares something
+        score = (rec.get('ambient_occlusion_exponent') is not None,
+                 bool(rec.get('isotropic')))
+        if best is None or score > best[0]:
+            best = (score, t, rec)
+    if best is None:
+        return None, None
+    return best[1], best[2]
 
 
 def main(argv):
@@ -91,13 +128,18 @@ def main(argv):
         if len(skins) != 1:
             continue
         skin = skins.pop()
-        cands = [t for t in skin_types.get(skin, []) if DB.get(t, {}).get('vanilla')]
-        if not cands:
+        cand, rec = vanilla_rec(skin, skin_types)
+        if rec is None:
             continue
-        rec = DB[cands[0]]['vanilla']
+        cands = [cand]
         iso = want_iso(rec)
         ao = want_ao(rec)
-        if not iso and ao is None:
+        # when the block names no exponent, an explicitly written value is only
+        # wrong if it contradicts vanilla's default of 1.0
+        explicit_off = ao is None and any(
+            isinstance(v, dict) and v.get('ambient_occlusion') not in (None, 1.0)
+            for v in mi.values())
+        if not iso and ao is None and not explicit_off:
             continue
 
         # rebuild the material map face by face, keeping textures and render method
@@ -115,6 +157,10 @@ def main(argv):
                 if abs(float(base.get('ambient_occlusion', 1) or 0) - ao) > 1e-6:
                     changed = True
                 base['ambient_occlusion'] = ao
+            elif explicit_off and base.get('ambient_occlusion') not in (None, 1.0):
+                # 1.0 is the engine default, so drop the key instead of writing it
+                changed = True
+                base.pop('ambient_occlusion', None)
             if face in iso:
                 if not base.get('isotropic'):
                     changed = True
@@ -130,8 +176,14 @@ def main(argv):
             out['*'] = side_props['north']
         else:
             out.update(side_props)
-        out['up'] = new['up']
-        out['down'] = new['down']
+        # emit up/down only when they say something `*` does not; a redundant
+        # slot is not wrong, but it doubles the file for no reason
+        star_dir = out.get('*')
+        for face in ('up', 'down'):
+            if star_dir is not None and json.dumps(new[face], sort_keys=True) == \
+                    json.dumps(star_dir, sort_keys=True):
+                continue
+            out[face] = new[face]
 
         if not changed and json.dumps(out, sort_keys=True) == json.dumps(mi, sort_keys=True):
             continue

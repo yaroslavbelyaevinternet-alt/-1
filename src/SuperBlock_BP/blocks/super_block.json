@@ -471,18 +471,6 @@
               "render_method": "opaque",
               "isotropic": true,
               "ambient_occlusion": 2.0
-            },
-            "up": {
-              "texture": "obsidian",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 2.0
-            },
-            "down": {
-              "texture": "obsidian",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 2.0
             }
           },
           "minecraft:light_dampening": 15,
@@ -505,18 +493,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "crying_obsidian",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 2.0
-            },
-            "up": {
-              "texture": "crying_obsidian",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 2.0
-            },
-            "down": {
               "texture": "crying_obsidian",
               "render_method": "opaque",
               "isotropic": true,
@@ -1253,16 +1229,6 @@
               "texture": "netherrack",
               "render_method": "opaque",
               "isotropic": true
-            },
-            "up": {
-              "texture": "netherrack",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
-              "texture": "netherrack",
-              "render_method": "opaque",
-              "isotropic": true
             }
           },
           "minecraft:light_dampening": 15,
@@ -1288,16 +1254,6 @@
               "texture": "nether_brick",
               "render_method": "opaque",
               "ambient_occlusion": 1.0
-            },
-            "up": {
-              "texture": "nether_brick",
-              "render_method": "opaque",
-              "ambient_occlusion": 1.0
-            },
-            "down": {
-              "texture": "nether_brick",
-              "render_method": "opaque",
-              "ambient_occlusion": 1.0
             }
           },
           "minecraft:light_dampening": 15,
@@ -1320,16 +1276,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "red_nether_brick",
-              "render_method": "opaque",
-              "ambient_occlusion": 1.0
-            },
-            "up": {
-              "texture": "red_nether_brick",
-              "render_method": "opaque",
-              "ambient_occlusion": 1.0
-            },
-            "down": {
               "texture": "red_nether_brick",
               "render_method": "opaque",
               "ambient_occlusion": 1.0
@@ -1588,16 +1534,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "magma",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "up": {
-              "texture": "magma",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
               "texture": "magma",
               "render_method": "opaque",
               "isotropic": true
@@ -3599,16 +3535,6 @@
               "texture": "flattened_dirt",
               "render_method": "opaque",
               "isotropic": true
-            },
-            "up": {
-              "texture": "flattened_dirt",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
-              "texture": "flattened_dirt",
-              "render_method": "opaque",
-              "isotropic": true
             }
           },
           "minecraft:light_dampening": 15,
@@ -3634,16 +3560,6 @@
               "texture": "coarse_dirt",
               "render_method": "opaque",
               "isotropic": true
-            },
-            "up": {
-              "texture": "coarse_dirt",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
-              "texture": "coarse_dirt",
-              "render_method": "opaque",
-              "isotropic": true
             }
           },
           "minecraft:light_dampening": 15,
@@ -3666,16 +3582,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "dirt_with_roots",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "up": {
-              "texture": "dirt_with_roots",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
               "texture": "dirt_with_roots",
               "render_method": "opaque",
               "isotropic": true
@@ -3721,16 +3627,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "clay",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "up": {
-              "texture": "clay",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
               "texture": "clay",
               "render_method": "opaque",
               "isotropic": true
@@ -3784,18 +3680,6 @@
               "render_method": "opaque",
               "isotropic": true,
               "ambient_occlusion": 0.55
-            },
-            "up": {
-              "texture": "flattened_sand",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 0.55
-            },
-            "down": {
-              "texture": "flattened_sand",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 0.55
             }
           },
           "minecraft:light_dampening": 15,
@@ -3818,18 +3702,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "red_sand",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 0.55
-            },
-            "up": {
-              "texture": "red_sand",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 0.55
-            },
-            "down": {
               "texture": "red_sand",
               "render_method": "opaque",
               "isotropic": true,
@@ -3965,18 +3837,6 @@
               "render_method": "opaque",
               "isotropic": true,
               "ambient_occlusion": 1.0
-            },
-            "up": {
-              "texture": "snow",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 1.0
-            },
-            "down": {
-              "texture": "snow",
-              "render_method": "opaque",
-              "isotropic": true,
-              "ambient_occlusion": 1.0
             }
           },
           "minecraft:light_dampening": 15,
@@ -4101,16 +3961,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "sculk",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "up": {
-              "texture": "sculk",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
               "texture": "sculk",
               "render_method": "opaque",
               "isotropic": true
@@ -7159,16 +7009,6 @@
               "texture": "hardened_clay",
               "render_method": "opaque",
               "isotropic": true
-            },
-            "up": {
-              "texture": "hardened_clay",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
-              "texture": "hardened_clay",
-              "render_method": "opaque",
-              "isotropic": true
             }
           },
           "minecraft:light_dampening": 15,
@@ -7930,16 +7770,6 @@
               "texture": "flattened_sponge",
               "render_method": "opaque",
               "isotropic": true
-            },
-            "up": {
-              "texture": "flattened_sponge",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
-              "texture": "flattened_sponge",
-              "render_method": "opaque",
-              "isotropic": true
             }
           },
           "minecraft:light_dampening": 15,
@@ -7962,16 +7792,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "wet_sponge",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "up": {
-              "texture": "wet_sponge",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
               "texture": "wet_sponge",
               "render_method": "opaque",
               "isotropic": true
@@ -8281,16 +8101,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "glowstone",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "up": {
-              "texture": "glowstone",
-              "render_method": "opaque",
-              "isotropic": true
-            },
-            "down": {
               "texture": "glowstone",
               "render_method": "opaque",
               "isotropic": true
@@ -8754,18 +8564,6 @@
               "render_method": "alpha_test",
               "tint_method": "default_foliage",
               "ambient_occlusion": 0.8
-            },
-            "up": {
-              "texture": "gg_mangrove_leaves",
-              "render_method": "alpha_test",
-              "tint_method": "default_foliage",
-              "ambient_occlusion": 0.8
-            },
-            "down": {
-              "texture": "gg_mangrove_leaves",
-              "render_method": "alpha_test",
-              "tint_method": "default_foliage",
-              "ambient_occlusion": 0.8
             }
           },
           "minecraft:light_dampening": 1,
@@ -8795,16 +8593,6 @@
               "texture": "gg_cherry_leaves",
               "render_method": "alpha_test",
               "ambient_occlusion": 0.8
-            },
-            "up": {
-              "texture": "gg_cherry_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 0.8
-            },
-            "down": {
-              "texture": "gg_cherry_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 0.8
             }
           },
           "minecraft:light_dampening": 1,
@@ -8831,16 +8619,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "gg_pale_oak_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 1.0
-            },
-            "up": {
-              "texture": "gg_pale_oak_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 1.0
-            },
-            "down": {
               "texture": "gg_pale_oak_leaves",
               "render_method": "alpha_test",
               "ambient_occlusion": 1.0
@@ -9695,16 +9473,6 @@
               "texture": "orange_poplar_leaves",
               "render_method": "alpha_test",
               "ambient_occlusion": 0.8
-            },
-            "up": {
-              "texture": "orange_poplar_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 0.8
-            },
-            "down": {
-              "texture": "orange_poplar_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 0.8
             }
           },
           "minecraft:light_dampening": 1,
@@ -9734,16 +9502,6 @@
               "texture": "red_poplar_leaves",
               "render_method": "alpha_test",
               "ambient_occlusion": 0.8
-            },
-            "up": {
-              "texture": "red_poplar_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 0.8
-            },
-            "down": {
-              "texture": "red_poplar_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 0.8
             }
           },
           "minecraft:light_dampening": 1,
@@ -9770,16 +9528,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "yellow_poplar_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 0.8
-            },
-            "up": {
-              "texture": "yellow_poplar_leaves",
-              "render_method": "alpha_test",
-              "ambient_occlusion": 0.8
-            },
-            "down": {
               "texture": "yellow_poplar_leaves",
               "render_method": "alpha_test",
               "ambient_occlusion": 0.8
@@ -10990,16 +10738,6 @@
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:material_instances": {
             "*": {
-              "texture": "suspicious_sand",
-              "render_method": "opaque",
-              "ambient_occlusion": 0.55
-            },
-            "up": {
-              "texture": "suspicious_sand",
-              "render_method": "opaque",
-              "ambient_occlusion": 0.55
-            },
-            "down": {
               "texture": "suspicious_sand",
               "render_method": "opaque",
               "ambient_occlusion": 0.55
@@ -45845,11 +45583,19 @@
             "identifier": "geometry.gg_scaffolding"
           },
           "minecraft:material_instances": {
-            "down": {
-              "texture": "scaffolding_side",
+            "north": {
+              "texture": "scaffolding_top",
               "render_method": "alpha_test_single_sided"
             },
             "east": {
+              "texture": "scaffolding_side",
+              "render_method": "alpha_test_single_sided"
+            },
+            "south": {
+              "texture": "scaffolding_bottom",
+              "render_method": "alpha_test_single_sided"
+            },
+            "west": {
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
@@ -45857,16 +45603,8 @@
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
-            "west": {
+            "down": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided"
-            },
-            "north": {
-              "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided"
-            },
-            "south": {
-              "texture": "scaffolding_bottom",
               "render_method": "alpha_test_single_sided"
             }
           },
@@ -45895,19 +45633,11 @@
             "identifier": "geometry.gg_scaffolding"
           },
           "minecraft:material_instances": {
-            "up": {
-              "texture": "scaffolding_side",
+            "north": {
+              "texture": "scaffolding_bottom",
               "render_method": "alpha_test_single_sided"
             },
             "east": {
-              "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided"
-            },
-            "down": {
-              "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided"
-            },
-            "west": {
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
@@ -45915,8 +45645,16 @@
               "texture": "scaffolding_top",
               "render_method": "alpha_test_single_sided"
             },
-            "north": {
-              "texture": "scaffolding_bottom",
+            "west": {
+              "texture": "scaffolding_side",
+              "render_method": "alpha_test_single_sided"
+            },
+            "up": {
+              "texture": "scaffolding_side",
+              "render_method": "alpha_test_single_sided"
+            },
+            "down": {
+              "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             }
           },
@@ -45945,19 +45683,11 @@
             "identifier": "geometry.gg_scaffolding"
           },
           "minecraft:material_instances": {
-            "up": {
-              "texture": "scaffolding_side",
+            "north": {
+              "texture": "scaffolding_bottom",
               "render_method": "alpha_test_single_sided"
             },
             "east": {
-              "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided"
-            },
-            "down": {
-              "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided"
-            },
-            "west": {
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
@@ -45965,8 +45695,16 @@
               "texture": "scaffolding_top",
               "render_method": "alpha_test_single_sided"
             },
-            "north": {
-              "texture": "scaffolding_bottom",
+            "west": {
+              "texture": "scaffolding_side",
+              "render_method": "alpha_test_single_sided"
+            },
+            "up": {
+              "texture": "scaffolding_side",
+              "render_method": "alpha_test_single_sided"
+            },
+            "down": {
+              "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             }
           },
@@ -45995,11 +45733,19 @@
             "identifier": "geometry.gg_scaffolding"
           },
           "minecraft:material_instances": {
-            "down": {
-              "texture": "scaffolding_side",
+            "north": {
+              "texture": "scaffolding_top",
               "render_method": "alpha_test_single_sided"
             },
             "east": {
+              "texture": "scaffolding_side",
+              "render_method": "alpha_test_single_sided"
+            },
+            "south": {
+              "texture": "scaffolding_bottom",
+              "render_method": "alpha_test_single_sided"
+            },
+            "west": {
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
@@ -46007,16 +45753,8 @@
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
-            "west": {
+            "down": {
               "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided"
-            },
-            "north": {
-              "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided"
-            },
-            "south": {
-              "texture": "scaffolding_bottom",
               "render_method": "alpha_test_single_sided"
             }
           },
@@ -46049,24 +45787,24 @@
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
-            "down": {
-              "texture": "scaffolding_side",
+            "east": {
+              "texture": "scaffolding_top",
               "render_method": "alpha_test_single_sided"
             },
             "south": {
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
+            "west": {
+              "texture": "scaffolding_bottom",
+              "render_method": "alpha_test_single_sided"
+            },
             "up": {
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
-            "east": {
-              "texture": "scaffolding_top",
-              "render_method": "alpha_test_single_sided"
-            },
-            "west": {
-              "texture": "scaffolding_bottom",
+            "down": {
+              "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             }
           },
@@ -46099,15 +45837,11 @@
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
-            "up": {
-              "texture": "scaffolding_side",
+            "east": {
+              "texture": "scaffolding_bottom",
               "render_method": "alpha_test_single_sided"
             },
             "south": {
-              "texture": "scaffolding_side",
-              "render_method": "alpha_test_single_sided"
-            },
-            "down": {
               "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             },
@@ -46115,8 +45849,12 @@
               "texture": "scaffolding_top",
               "render_method": "alpha_test_single_sided"
             },
-            "east": {
-              "texture": "scaffolding_bottom",
+            "up": {
+              "texture": "scaffolding_side",
+              "render_method": "alpha_test_single_sided"
+            },
+            "down": {
+              "texture": "scaffolding_side",
               "render_method": "alpha_test_single_sided"
             }
           },
