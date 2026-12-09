@@ -1,4 +1,4 @@
-pack.name=Gloamguise: False Facades — Resource Pack • v2.9.4 (test build)
+pack.name=Gloamguise: False Facades — Resource Pack • v2.9.5 (test build)
 pack.description=Textures and models for decoy blocks, glass, doors, trapdoors and torch levers.
 
 itemGroup.name.gg:itemGroup.name.super_blocks=False Facades
@@ -39,7 +39,7 @@ gg.msg.link.gone=§cThat door no longer exists — the link was cleared.
 gg.msg.debug.on=§bPlacement debug: §aON
 gg.msg.debug.off=§bPlacement debug: §cOFF
 gg.msg.door_footing=§cA decoy door needs a full flat top under the closed panel (full block, top slab, upside-down stair or the high part of a stair).§r
-gg.rp.version=v2.9.4 EXPERIMENTAL
+gg.rp.version=v2.9.5 EXPERIMENTAL
 
 gg.wall.version_hint= §7(if gg.rp.version appears instead of a version, the resource pack is missing or outdated)§r
 gg.wall.player_left=Player left; wall construction stopped.

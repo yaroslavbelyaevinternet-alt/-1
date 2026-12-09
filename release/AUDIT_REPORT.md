@@ -1,6 +1,6 @@
-# Gloamguise: False Facades — audit v2.9.2 → fixes v2.9.3 → mask rework v2.9.4
+# Gloamguise: False Facades — audit v2.9.2 → fixes v2.9.3 → mask rework v2.9.4 → per-block rework v2.9.5
 
-**Audited:** upload `Gloamguise_False_Facades_v2.9.2.md`; mask layer reworked in v2.9.4 (section 7) (a ZIP holding `SuperBlock_BP` 2.9.2 and `SuperBlock_RP` 2.9.2)
+**Audited:** upload `Gloamguise_False_Facades_v2.9.2.md`; mask layer reworked in v2.9.4 (section 7), every block re-judged individually in v2.9.5 (section 8) (a ZIP holding `SuperBlock_BP` 2.9.2 and `SuperBlock_RP` 2.9.2)
 **Reference data:** Mojang `bedrock-samples` **v1.26.60.5** — `mojang-items.json`, `mojang-blocks.json`,
 `resource_pack/blocks.json`, `resource_pack/textures/terrain_texture.json`, `metadata/json_schemas`
 **Target:** Bedrock **1.26.60**, `@minecraft/server` **2.11.0**
@@ -263,3 +263,66 @@ not a defect, and it was left alone. Shape, `minecraft:vertical_half`, `weirdo_d
 
 A visual pass in 1.26.60 is still the only way to confirm rendering: the data-side checks say the
 wiring is right, but only the engine shows the pixels.
+
+---
+
+## 8. Per-block rework (v2.9.5)
+
+The instruction for this pass was to treat **every** block individually rather than patch families, so
+the first thing that had to change was the *judge*, not the pack: an audit that compares a disguise to
+one fixed reading of vanilla will keep reporting wrong answers per block no matter how the masks are
+edited. Section 8.1 is therefore about what each block must actually reproduce; 8.2–8.4 are the real
+defects the corrected judge exposed.
+
+### 8.1 Four corrections to the per-block judge
+
+| Was assumed | What is true per block | Effect |
+|---|---|---|
+| The face slots that share a material are the face the player sees | A model can paint one world face with **several cubes**; only the cube reaching furthest along that face's outward axis is visible. Scaffolding's underside is its four **posts** (material `down`), not the flipped plate on top (`up`). | Scaffolding had been reported as showing `scaffolding_top` underneath for all 16 states; it does not. |
+| A face is drawn as written | A model can **mirror** a face's UVs with a negative `uv_size`. That is the model, not a wrong texture. | Mirrored faces are now recognised as the same picture. |
+| A state variant must look like vanilla's default state | Vanilla's `blocks.json` only describes the **default** state. An open barrel lid, a conditional command block, a frosted-ice crack stage or a brush stage are *supposed* to differ from it. They must be the **parent's layout with that state's own pictures**, where "own" means a name the block owns (`barrel_top_open`, `command_block_conditional_side`, `suspicious_sand_2`) or a `gg_rot_top_*` twin of the parent's picture. | Variants are now judged against their parent, per block. |
+| Every permutation that exists is coverage | `skin_table.js` decides what a super block may wear: the 16 stained-glass skins are reserved for doors/trapdoors, slots 370/371 are ghost-only. | 16 stained-glass blocks had been passing an audit no player could satisfy; they are now honest `no_coverage`, which is the truth about their disguise. |
+
+Also recorded: the engine **spins a full block's `up`/`down` face by 180°**, which is why the pack ships
+`gg_rot_top_*` twins. Layout comparison treats a spin as the same picture, so a correct mask is no longer
+penalised for it.
+
+### 8.2 Defect fixed: the conditional command block showed the wrong end caps
+
+`command_block` in vanilla is `down`/`up` = `command_block_conditional_side`, sides
+`command_block_side`, front `command_block_front`, back `command_block_back`. The pack's conditional
+variant had been built with an atlas alias that folded `command_block_conditional_side` into the plain
+side, so a conditional command block lost vanilla's distinctive conditional end caps and showed three
+side faces. Found per block (12 states, skin 482) after the alias removal; the fixers now build the
+correct six-face map from vanilla's own entry.
+
+### 8.3 Defect fixed: two shading properties the disguise dropped
+
+| Block | Property | Vanilla | Was | Now |
+|---|---|---|---|---|
+| `scaffolding` | `ambient_occlusion` | default `1.0` | `0` on all slots (flat shading, no contact shadow) | 39 flags removed → default |
+| `nether_brick`, `red_nether_brick` | `ambient_occlusion` exponent | `1.0` (`blocks.json`) | absent → engine default | written on both slots |
+
+`tools/audit_materials.py` now reports **0** isotropic gaps and **0** occlusion gaps across all 772
+disguised blocks.
+
+### 8.4 Verified per block
+
+| Check | Result |
+|---|---|
+| `audit_face_textures.py` | **0 faults**, 754 blocks covered, 5 894 states resolved |
+| — exact same art per face | 5 355 states |
+| — accepted substitution (pre-spun top twin, flipbook tile, alias) | 291 states |
+| — layout-identical, state-specific art (crafter, pistons, vault, respawn anchor, stained glass, glazed) | 247 states |
+| — state variant equal to its parent's layout | 1 state |
+| — `no_coverage` | 518 types (all non-cube disguises: doors, trapdoors, panes, fences, walls, plants — covered by `audit_parity.py` and the dossier instead) |
+| `audit_block_props.py` | 772 ok / 0 deviation (was 441 ok / 1) |
+| `audit_materials.py` | 0 isotropic gaps, 0 occlusion gaps |
+| `validate_pack.py` | 0 ERROR, 0 WARN, 30 INFO |
+| Chain from a clean `super_block.json` | 7 fixers run, then a second identical run adds **0** permutations (idempotent) |
+| `release/BLOCK_DOSSIER.md` | 1 466 blocks, one record each: states, faces, sound, isotropic, occlusion, carried art, skin slot, axis slots, geometry, render methods, verdict |
+
+### 8.5 Version
+
+`2.9.5` in both manifests (header, modules, dependency), all four `.lang` files, `skin_table.js`, and
+`tools/package.py`. `release/Gloamguise_False_Facades_v2.9.5.mcaddon` rebuilt (447 files, 773.0 KiB).

@@ -1,4 +1,4 @@
-// Gloamguise: False Facades 2.9.4 - generated registry (do not edit by hand).
+// Gloamguise: False Facades 2.9.5 - generated registry (do not edit by hand).
 export const SUPER_BLOCK_ID = "gg:super_block";
 export const STATE_S0 = "gg:s0";
 export const STATE_S1 = "gg:s1";

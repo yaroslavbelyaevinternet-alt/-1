@@ -13,958 +13,10 @@ contribute texture only).
 
 | verdict | blocks |
 | --- | ---: |
-| ok | 703 |
+| ok | 772 |
 | no disguise | 694 |
-| fault | 69 |
 
-## fault — 69 blocks
-
-### `minecraft:barrel`
-
-- states: `facing_direction` 6 values, `open_bit` 2 values
-- vanilla faces: north=`barrel_top`, east=`barrel_side`, south=`barrel_bottom`, west=`barrel_side`, up=`barrel_side`, down=`barrel_side`
-- sound: `wood`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 386
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:bee_nest`
-
-- states: `direction` 4 values, `honey_level` 6 values
-- vanilla faces: north=`bee_nest_side`, east=`bee_nest_side`, south=`bee_nest_front`, west=`bee_nest_side`, up=`bee_nest_top`, down=`bee_nest_bottom`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 454
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:beehive`
-
-- states: `direction` 4 values, `honey_level` 6 values
-- vanilla faces: north=`beehive_side`, east=`beehive_side`, south=`beehive_front`, west=`beehive_side`, up=`beehive_top`, down=`beehive_top`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 455
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:black_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`black_shulker_box`, east=`black_shulker_box`, south=`black_shulker_box`, west=`black_shulker_box`, up=`black_shulker_box`, down=`black_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 445
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:black_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`black_stained_glass`, east=`black_stained_glass`, south=`black_stained_glass`, west=`black_stained_glass`, up=`black_stained_glass`, down=`black_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 351
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:blue_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`blue_shulker_box`, east=`blue_shulker_box`, south=`blue_shulker_box`, west=`blue_shulker_box`, up=`blue_shulker_box`, down=`blue_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 441
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:blue_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`blue_stained_glass`, east=`blue_stained_glass`, south=`blue_stained_glass`, west=`blue_stained_glass`, up=`blue_stained_glass`, down=`blue_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 347
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:brown_mushroom_block`
-
-- states: `huge_mushroom_bits` 16 values
-- vanilla faces: north=`mushroom_brown_north`, east=`mushroom_brown_east`, south=`mushroom_brown_south`, west=`mushroom_brown_west`, up=`mushroom_brown_top`, down=`mushroom_brown_bottom`
-- sound: `wood`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 362
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:brown_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`brown_shulker_box`, east=`brown_shulker_box`, south=`brown_shulker_box`, west=`brown_shulker_box`, up=`brown_shulker_box`, down=`brown_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 442
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:brown_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`brown_stained_glass`, east=`brown_stained_glass`, south=`brown_stained_glass`, west=`brown_stained_glass`, up=`brown_stained_glass`, down=`brown_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 348
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:chain_command_block`
-
-- states: `conditional_bit` 2 values, `facing_direction` 6 values
-- vanilla faces: north=`command_block_chain_front`, east=`command_block_chain_side`, south=`command_block_chain_back`, west=`command_block_chain_side`, up=`command_block_chain_conditional_side`, down=`command_block_chain_conditional_side`
-- sound: `metal`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 452
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:chiseled_bookshelf`
-
-- states: `books_stored` 64 values, `direction` 4 values
-- vanilla faces: north=`chiseled_bookshelf_front`, east=`chiseled_bookshelf_side`, south=`chiseled_bookshelf_side`, west=`chiseled_bookshelf_side`, up=`chiseled_bookshelf_top`, down=`chiseled_bookshelf_top`
-- sound: `chiseled_bookshelf`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 387
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:command_block`
-
-- states: `conditional_bit` 2 values, `facing_direction` 6 values
-- vanilla faces: north=`command_block_front`, east=`command_block_side`, south=`command_block_back`, west=`command_block_side`, up=`command_block_conditional_side`, down=`command_block_conditional_side`
-- sound: `metal`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 450
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:copper_bulb`
-
-- states: `lit` 2 values, `powered_bit` 2 values
-- vanilla faces: north=`copper_bulb`, east=`copper_bulb`, south=`copper_bulb`, west=`copper_bulb`, up=`copper_bulb`, down=`copper_bulb`
-- vanilla faces: uniform (all six the same texture)
-- sound: `copper_bulb`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 396
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:crafter`
-
-- states: `crafting` 2 values, `orientation` 12 values, `triggered_bit` 2 values
-- vanilla faces: north=`crafter_north`, east=`crafter_east`, south=`crafter_south`, west=`crafter_west`, up=`crafter_top`, down=`crafter_bottom`
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 385
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:creaking_heart`
-
-- states: `creaking_heart_state` 3 values, `natural` 2 values, `pillar_axis` 3 values
-- vanilla faces: north=`creaking_heart_side`, east=`creaking_heart_side`, south=`creaking_heart_side`, west=`creaking_heart_side`, up=`creaking_heart_top`, down=`creaking_heart_top`
-- sound: `creaking_heart`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 373
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:cyan_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`cyan_shulker_box`, east=`cyan_shulker_box`, south=`cyan_shulker_box`, west=`cyan_shulker_box`, up=`cyan_shulker_box`, down=`cyan_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 439
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:cyan_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`cyan_stained_glass`, east=`cyan_stained_glass`, south=`cyan_stained_glass`, west=`cyan_stained_glass`, up=`cyan_stained_glass`, down=`cyan_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 345
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:dispenser`
-
-- states: `facing_direction` 6 values, `triggered_bit` 2 values
-- vanilla faces: north=`dispenser_side`, east=`dispenser_front_vertical`, south=`dispenser_front_horizontal`, west=`dispenser_side`, up=`dispenser_top`, down=`dispenser_top`
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- carried (held/framed) texture: {"down": "dispenser_top", "east": "dispenser_side", "north": "dispenser_side", "south": "dispenser_front_horizontal", "up": "dispenser_top", "west": "dispenser_side"}
-- mask skin slot: 382
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:dropper`
-
-- states: `facing_direction` 6 values, `triggered_bit` 2 values
-- vanilla faces: north=`dropper_side`, east=`dropper_front_vertical`, south=`dropper_front_horizontal`, west=`dropper_side`, up=`dropper_top`, down=`dropper_top`
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- carried (held/framed) texture: {"down": "dropper_top", "east": "dropper_side", "north": "dropper_side", "south": "dropper_front_horizontal", "up": "dropper_top", "west": "dropper_side"}
-- mask skin slot: 383
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:exposed_copper_bulb`
-
-- states: `lit` 2 values, `powered_bit` 2 values
-- vanilla faces: north=`exposed_copper_bulb`, east=`exposed_copper_bulb`, south=`exposed_copper_bulb`, west=`exposed_copper_bulb`, up=`exposed_copper_bulb`, down=`exposed_copper_bulb`
-- vanilla faces: uniform (all six the same texture)
-- sound: `copper_bulb`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 397
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:frosted_ice`
-
-- states: `age` 16 values
-- vanilla faces: north=`frosted_ice`, east=`frosted_ice`, south=`frosted_ice`, west=`frosted_ice`, up=`frosted_ice`, down=`frosted_ice`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 391
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:gray_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`gray_shulker_box`, east=`gray_shulker_box`, south=`gray_shulker_box`, west=`gray_shulker_box`, up=`gray_shulker_box`, down=`gray_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 437
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:gray_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`gray_stained_glass`, east=`gray_stained_glass`, south=`gray_stained_glass`, west=`gray_stained_glass`, up=`gray_stained_glass`, down=`gray_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 343
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:green_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`green_shulker_box`, east=`green_shulker_box`, south=`green_shulker_box`, west=`green_shulker_box`, up=`green_shulker_box`, down=`green_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 443
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:green_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`green_stained_glass`, east=`green_stained_glass`, south=`green_stained_glass`, west=`green_stained_glass`, up=`green_stained_glass`, down=`green_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 349
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:jigsaw`
-
-- states: `facing_direction` 6 values, `rotation` 4 values
-- vanilla faces: north=`jigsaw_front`, east=`jigsaw_side`, south=`jigsaw_back`, west=`jigsaw_side`, up=`jigsaw_lock`, down=`jigsaw_side`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 449
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:light_blue_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`light_blue_shulker_box`, east=`light_blue_shulker_box`, south=`light_blue_shulker_box`, west=`light_blue_shulker_box`, up=`light_blue_shulker_box`, down=`light_blue_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 433
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:light_blue_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`light_blue_stained_glass`, east=`light_blue_stained_glass`, south=`light_blue_stained_glass`, west=`light_blue_stained_glass`, up=`light_blue_stained_glass`, down=`light_blue_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 339
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:light_gray_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`light_gray_shulker_box`, east=`light_gray_shulker_box`, south=`light_gray_shulker_box`, west=`light_gray_shulker_box`, up=`light_gray_shulker_box`, down=`light_gray_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 438
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:light_gray_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`light_gray_stained_glass`, east=`light_gray_stained_glass`, south=`light_gray_stained_glass`, west=`light_gray_stained_glass`, up=`light_gray_stained_glass`, down=`light_gray_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 344
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:lime_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`lime_shulker_box`, east=`lime_shulker_box`, south=`lime_shulker_box`, west=`lime_shulker_box`, up=`lime_shulker_box`, down=`lime_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 435
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:lime_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`lime_stained_glass`, east=`lime_stained_glass`, south=`lime_stained_glass`, west=`lime_stained_glass`, up=`lime_stained_glass`, down=`lime_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 341
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:lit_pumpkin`
-
-- states: `minecraft:cardinal_direction` 4 values
-- vanilla faces: north=`pumpkin_side`, east=`pumpkin_side`, south=`pumpkin_face`, west=`pumpkin_side`, up=`pumpkin_top`, down=`pumpkin_top`
-- sound: `wood`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 367
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:magenta_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`magenta_shulker_box`, east=`magenta_shulker_box`, south=`magenta_shulker_box`, west=`magenta_shulker_box`, up=`magenta_shulker_box`, down=`magenta_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 432
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:magenta_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`magenta_stained_glass`, east=`magenta_stained_glass`, south=`magenta_stained_glass`, west=`magenta_stained_glass`, up=`magenta_stained_glass`, down=`magenta_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 338
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:mushroom_stem`
-
-- states: `huge_mushroom_bits` 16 values
-- vanilla faces: north=`mushroom_stem_north`, east=`mushroom_stem_east`, south=`mushroom_stem_south`, west=`mushroom_stem_west`, up=`mushroom_stem_top`, down=`mushroom_stem_bottom`
-- sound: `wood`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 364
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:observer`
-
-- states: `minecraft:facing_direction` 6 values, `powered_bit` 2 values
-- vanilla faces: north=`observer_north`, east=`observer_east`, south=`observer_south`, west=`observer_west`, up=`observer_top`, down=`observer_bottom`
-- sound: `metal`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 384
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_native_observer_0`, `geometry.gg_native_observer_1`, `geometry.gg_native_observer_2`, `geometry.gg_native_observer_3`, `geometry.gg_native_observer_4`, `geometry.gg_native_observer_5`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:orange_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`orange_shulker_box`, east=`orange_shulker_box`, south=`orange_shulker_box`, west=`orange_shulker_box`, up=`orange_shulker_box`, down=`orange_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 431
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:orange_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`orange_stained_glass`, east=`orange_stained_glass`, south=`orange_stained_glass`, west=`orange_stained_glass`, up=`orange_stained_glass`, down=`orange_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 337
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:oxidized_copper_bulb`
-
-- states: `lit` 2 values, `powered_bit` 2 values
-- vanilla faces: north=`oxidized_copper_bulb`, east=`oxidized_copper_bulb`, south=`oxidized_copper_bulb`, west=`oxidized_copper_bulb`, up=`oxidized_copper_bulb`, down=`oxidized_copper_bulb`
-- vanilla faces: uniform (all six the same texture)
-- sound: `copper_bulb`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 399
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:pink_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`pink_shulker_box`, east=`pink_shulker_box`, south=`pink_shulker_box`, west=`pink_shulker_box`, up=`pink_shulker_box`, down=`pink_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 436
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:pink_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`pink_stained_glass`, east=`pink_stained_glass`, south=`pink_stained_glass`, west=`pink_stained_glass`, up=`pink_stained_glass`, down=`pink_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 342
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:piston`
-
-- states: `facing_direction` 6 values
-- vanilla faces: north=`piston_side`, east=`piston_side`, south=`piston_side`, west=`piston_side`, up=`piston_top`, down=`piston_bottom`
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- carried (held/framed) texture: {"down": "piston_bottom", "side": "piston_side", "up": "piston_top_normal"}
-- mask skin slot: 453
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_native_piston_0`, `geometry.gg_native_piston_1`, `geometry.gg_native_piston_2`, `geometry.gg_native_piston_3`, `geometry.gg_native_piston_4`, `geometry.gg_native_piston_5`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:pumpkin`
-
-- states: `minecraft:cardinal_direction` 4 values
-- vanilla faces: north=`pumpkin_side`, east=`pumpkin_side`, south=`pumpkin_face`, west=`pumpkin_side`, up=`pumpkin_top`, down=`pumpkin_top`
-- sound: `wood`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 365
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:purple_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`purple_shulker_box`, east=`purple_shulker_box`, south=`purple_shulker_box`, west=`purple_shulker_box`, up=`purple_shulker_box`, down=`purple_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 440
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:purple_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`purple_stained_glass`, east=`purple_stained_glass`, south=`purple_stained_glass`, west=`purple_stained_glass`, up=`purple_stained_glass`, down=`purple_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 346
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:red_mushroom_block`
-
-- states: `huge_mushroom_bits` 16 values
-- vanilla faces: north=`mushroom_red_north`, east=`mushroom_red_east`, south=`mushroom_red_south`, west=`mushroom_red_west`, up=`mushroom_red_top`, down=`mushroom_red_bottom`
-- sound: `wood`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 363
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:red_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`red_shulker_box`, east=`red_shulker_box`, south=`red_shulker_box`, west=`red_shulker_box`, up=`red_shulker_box`, down=`red_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 444
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:red_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`red_stained_glass`, east=`red_stained_glass`, south=`red_stained_glass`, west=`red_stained_glass`, up=`red_stained_glass`, down=`red_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 350
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:repeating_command_block`
-
-- states: `conditional_bit` 2 values, `facing_direction` 6 values
-- vanilla faces: north=`command_block_repeating_front`, east=`command_block_repeating_side`, south=`command_block_repeating_back`, west=`command_block_repeating_side`, up=`command_block_repeating_conditional_side`, down=`command_block_repeating_conditional_side`
-- sound: `metal`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 451
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:respawn_anchor`
-
-- states: `respawn_anchor_charge` 5 values
-- vanilla faces: north=`respawn_anchor_side`, east=`respawn_anchor_side`, south=`respawn_anchor_side`, west=`respawn_anchor_side`, up=`respawn_anchor_top`, down=`respawn_anchor_bottom`
-- sound: `metal`
-- isotropic: false
-- ambient occlusion: 2.0
-- mask skin slot: 392
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- material properties written: `ambient_occlusion`
-- **verdict: fault**
-
-### `minecraft:scaffolding`
-
-- states: `stability` 8 values, `stability_check` 2 values
-- vanilla faces: north=`scaffolding_side`, east=`scaffolding_side`, south=`scaffolding_side`, west=`scaffolding_side`, up=`scaffolding_top`, down=`scaffolding_bottom`
-- sound: `scaffolding`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 475
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_scaffolding`, `geometry.gg_scaffolding_unstable`
-- render methods: `alpha_test_single_sided`
-- material properties written: `ambient_occlusion`
-- **verdict: fault**
-
-### `minecraft:sculk_catalyst`
-
-- states: `bloom` 2 values
-- vanilla faces: north=`sculk_catalyst_side`, east=`sculk_catalyst_side`, south=`sculk_catalyst_side`, west=`sculk_catalyst_side`, up=`sculk_catalyst_top`, down=`sculk_catalyst_bottom`
-- sound: `sculk_catalyst`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 372
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:sticky_piston`
-
-- states: `facing_direction` 6 values
-- vanilla faces: north=`piston_side`, east=`piston_side`, south=`piston_side`, west=`piston_side`, up=`piston_top`, down=`piston_bottom`
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- carried (held/framed) texture: {"down": "piston_bottom", "side": "piston_side", "up": "piston_top_sticky"}
-- mask skin slot: 478
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_native_piston_0`, `geometry.gg_native_piston_1`, `geometry.gg_native_piston_2`, `geometry.gg_native_piston_3`, `geometry.gg_native_piston_4`, `geometry.gg_native_piston_5`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:structure_block`
-
-- states: `structure_block_type` 6 values
-- vanilla faces: north=`structure_block`, east=`structure_block`, south=`structure_block`, west=`structure_block`, up=`structure_block`, down=`structure_block`
-- vanilla faces: uniform (all six the same texture)
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 457
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:suspicious_gravel`
-
-- states: `brushed_progress` 4 values, `hanging` 2 values
-- vanilla faces: north=`suspicious_gravel`, east=`suspicious_gravel`, south=`suspicious_gravel`, west=`suspicious_gravel`, up=`suspicious_gravel`, down=`suspicious_gravel`
-- vanilla faces: uniform (all six the same texture)
-- sound: `suspicious_gravel`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 394
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:suspicious_sand`
-
-- states: `brushed_progress` 4 values, `hanging` 2 values
-- vanilla faces: north=`suspicious_sand`, east=`suspicious_sand`, south=`suspicious_sand`, west=`suspicious_sand`, up=`suspicious_sand`, down=`suspicious_sand`
-- vanilla faces: uniform (all six the same texture)
-- sound: `suspicious_sand`
-- isotropic: false
-- ambient occlusion: 0.55
-- mask skin slot: 393
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- material properties written: `ambient_occlusion`
-- **verdict: fault**
-
-### `minecraft:undyed_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`undyed_shulker_box_top`, east=`undyed_shulker_box_top`, south=`undyed_shulker_box_top`, west=`undyed_shulker_box_top`, up=`undyed_shulker_box_top`, down=`undyed_shulker_box_top`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 446
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:vault`
-
-- states: `minecraft:cardinal_direction` 4 values, `ominous` 2 values, `vault_state` 4 values
-- vanilla faces: north=`vault_front`, east=`vault_side`, south=`vault_side`, west=`vault_side`, up=`vault_top`, down=`vault_bottom`
-- sound: `vault`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 456
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `alpha_test_single_sided`
-- **verdict: fault**
-
-### `minecraft:waxed_copper_bulb`
-
-- states: `lit` 2 values, `powered_bit` 2 values
-- vanilla faces: north=`copper_bulb`, east=`copper_bulb`, south=`copper_bulb`, west=`copper_bulb`, up=`copper_bulb`, down=`copper_bulb`
-- vanilla faces: uniform (all six the same texture)
-- sound: `copper_bulb`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 400
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:waxed_exposed_copper_bulb`
-
-- states: `lit` 2 values, `powered_bit` 2 values
-- vanilla faces: north=`exposed_copper_bulb`, east=`exposed_copper_bulb`, south=`exposed_copper_bulb`, west=`exposed_copper_bulb`, up=`exposed_copper_bulb`, down=`exposed_copper_bulb`
-- vanilla faces: uniform (all six the same texture)
-- sound: `copper_bulb`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 401
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:waxed_oxidized_copper_bulb`
-
-- states: `lit` 2 values, `powered_bit` 2 values
-- vanilla faces: north=`oxidized_copper_bulb`, east=`oxidized_copper_bulb`, south=`oxidized_copper_bulb`, west=`oxidized_copper_bulb`, up=`oxidized_copper_bulb`, down=`oxidized_copper_bulb`
-- vanilla faces: uniform (all six the same texture)
-- sound: `copper_bulb`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 403
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:waxed_weathered_copper_bulb`
-
-- states: `lit` 2 values, `powered_bit` 2 values
-- vanilla faces: north=`weathered_copper_bulb`, east=`weathered_copper_bulb`, south=`weathered_copper_bulb`, west=`weathered_copper_bulb`, up=`weathered_copper_bulb`, down=`weathered_copper_bulb`
-- vanilla faces: uniform (all six the same texture)
-- sound: `copper_bulb`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 402
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:weathered_copper_bulb`
-
-- states: `lit` 2 values, `powered_bit` 2 values
-- vanilla faces: north=`weathered_copper_bulb`, east=`weathered_copper_bulb`, south=`weathered_copper_bulb`, west=`weathered_copper_bulb`, up=`weathered_copper_bulb`, down=`weathered_copper_bulb`
-- vanilla faces: uniform (all six the same texture)
-- sound: `copper_bulb`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 398
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:white_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`white_shulker_box`, east=`white_shulker_box`, south=`white_shulker_box`, west=`white_shulker_box`, up=`white_shulker_box`, down=`white_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 430
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:white_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`white_stained_glass`, east=`white_stained_glass`, south=`white_stained_glass`, west=`white_stained_glass`, up=`white_stained_glass`, down=`white_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 336
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-### `minecraft:yellow_shulker_box`
-
-- states: none (single state)
-- vanilla faces: north=`yellow_shulker_box`, east=`yellow_shulker_box`, south=`yellow_shulker_box`, west=`yellow_shulker_box`, up=`yellow_shulker_box`, down=`yellow_shulker_box`
-- vanilla faces: uniform (all six the same texture)
-- sound: `stone`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 434
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
-- render methods: `opaque`
-- **verdict: fault**
-
-### `minecraft:yellow_stained_glass`
-
-- states: none (single state)
-- vanilla faces: north=`yellow_stained_glass`, east=`yellow_stained_glass`, south=`yellow_stained_glass`, west=`yellow_stained_glass`, up=`yellow_stained_glass`, down=`yellow_stained_glass`
-- vanilla faces: uniform (all six the same texture)
-- sound: `glass`
-- isotropic: false
-- ambient occlusion: 1.0 (default)
-- mask skin slot: 340
-- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
-- render methods: `blend`
-- **verdict: fault**
-
-## ok — 703 blocks
+## ok — 772 blocks
 
 ### `minecraft:acacia_double_slab`
 
@@ -1346,6 +398,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:barrel`
+
+- states: `facing_direction` 6 values, `open_bit` 2 values
+- vanilla faces: north=`barrel_top`, east=`barrel_side`, south=`barrel_bottom`, west=`barrel_side`, up=`barrel_side`, down=`barrel_side`
+- sound: `wood`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 386
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:basalt`
 
 - states: `pillar_axis` 3 values
@@ -1368,6 +433,30 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 15
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:bee_nest`
+
+- states: `direction` 4 values, `honey_level` 6 values
+- vanilla faces: north=`bee_nest_side`, east=`bee_nest_side`, south=`bee_nest_front`, west=`bee_nest_side`, up=`bee_nest_top`, down=`bee_nest_bottom`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 454
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:beehive`
+
+- states: `direction` 4 values, `honey_level` 6 values
+- vanilla faces: north=`beehive_side`, east=`beehive_side`, south=`beehive_front`, west=`beehive_side`, up=`beehive_top`, down=`beehive_top`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 455
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -1569,6 +658,34 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_glazed_0`, `geometry.gg_glazed_180`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:black_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`black_shulker_box`, east=`black_shulker_box`, south=`black_shulker_box`, west=`black_shulker_box`, up=`black_shulker_box`, down=`black_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 445
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:black_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`black_stained_glass`, east=`black_stained_glass`, south=`black_stained_glass`, west=`black_stained_glass`, up=`black_stained_glass`, down=`black_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 351
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:black_terracotta`
@@ -1805,6 +922,34 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:blue_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`blue_shulker_box`, east=`blue_shulker_box`, south=`blue_shulker_box`, west=`blue_shulker_box`, up=`blue_shulker_box`, down=`blue_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 441
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:blue_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`blue_stained_glass`, east=`blue_stained_glass`, south=`blue_stained_glass`, west=`blue_stained_glass`, up=`blue_stained_glass`, down=`blue_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 347
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:blue_terracotta`
@@ -2055,6 +1200,47 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:brown_mushroom_block`
+
+- states: `huge_mushroom_bits` 16 values
+- vanilla faces: north=`mushroom_brown_north`, east=`mushroom_brown_east`, south=`mushroom_brown_south`, west=`mushroom_brown_west`, up=`mushroom_brown_top`, down=`mushroom_brown_bottom`
+- sound: `wood`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 362
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:brown_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`brown_shulker_box`, east=`brown_shulker_box`, south=`brown_shulker_box`, west=`brown_shulker_box`, up=`brown_shulker_box`, down=`brown_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 442
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:brown_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`brown_stained_glass`, east=`brown_stained_glass`, south=`brown_stained_glass`, west=`brown_stained_glass`, up=`brown_stained_glass`, down=`brown_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 348
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
+- **verdict: ok**
+
 ### `minecraft:brown_terracotta`
 
 - states: none (single state)
@@ -2193,6 +1379,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:chain_command_block`
+
+- states: `conditional_bit` 2 values, `facing_direction` 6 values
+- vanilla faces: north=`command_block_chain_front`, east=`command_block_chain_side`, south=`command_block_chain_back`, west=`command_block_chain_side`, up=`command_block_chain_conditional_side`, down=`command_block_chain_conditional_side`
+- sound: `metal`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 452
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:cherry_double_slab`
 
 - states: `minecraft:vertical_half` 2 values
@@ -2300,6 +1499,19 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 194
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:chiseled_bookshelf`
+
+- states: `books_stored` 64 values, `direction` 4 values
+- vanilla faces: north=`chiseled_bookshelf_front`, east=`chiseled_bookshelf_side`, south=`chiseled_bookshelf_side`, west=`chiseled_bookshelf_side`, up=`chiseled_bookshelf_top`, down=`chiseled_bookshelf_top`
+- sound: `chiseled_bookshelf`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 387
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -2752,6 +1964,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:command_block`
+
+- states: `conditional_bit` 2 values, `facing_direction` 6 values
+- vanilla faces: north=`command_block_front`, east=`command_block_side`, south=`command_block_back`, west=`command_block_side`, up=`command_block_conditional_side`, down=`command_block_conditional_side`
+- sound: `metal`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 450
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:copper_block`
 
 - states: none (single state)
@@ -2761,6 +1986,20 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 92
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:copper_bulb`
+
+- states: `lit` 2 values, `powered_bit` 2 values
+- vanilla faces: north=`copper_bulb`, east=`copper_bulb`, south=`copper_bulb`, west=`copper_bulb`, up=`copper_bulb`, down=`copper_bulb`
+- vanilla faces: uniform (all six the same texture)
+- sound: `copper_bulb`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 396
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -2864,6 +2103,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:crafter`
+
+- states: `crafting` 2 values, `orientation` 12 values, `triggered_bit` 2 values
+- vanilla faces: north=`crafter_north`, east=`crafter_east`, south=`crafter_south`, west=`crafter_west`, up=`crafter_top`, down=`crafter_bottom`
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 385
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:crafting_table`
 
 - states: none (single state)
@@ -2872,6 +2124,19 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 286
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:creaking_heart`
+
+- states: `creaking_heart_state` 3 values, `natural` 2 values, `pillar_axis` 3 values
+- vanilla faces: north=`creaking_heart_side`, east=`creaking_heart_side`, south=`creaking_heart_side`, west=`creaking_heart_side`, up=`creaking_heart_top`, down=`creaking_heart_top`
+- sound: `creaking_heart`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 373
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -3210,6 +2475,34 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_glazed_0`, `geometry.gg_glazed_180`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:cyan_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`cyan_shulker_box`, east=`cyan_shulker_box`, south=`cyan_shulker_box`, west=`cyan_shulker_box`, up=`cyan_shulker_box`, down=`cyan_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 439
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:cyan_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`cyan_stained_glass`, east=`cyan_stained_glass`, south=`cyan_stained_glass`, west=`cyan_stained_glass`, up=`cyan_stained_glass`, down=`cyan_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 345
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:cyan_terracotta`
@@ -3888,6 +3181,20 @@ contribute texture only).
 - material properties written: `isotropic`
 - **verdict: ok**
 
+### `minecraft:dispenser`
+
+- states: `facing_direction` 6 values, `triggered_bit` 2 values
+- vanilla faces: north=`dispenser_side`, east=`dispenser_front_vertical`, south=`dispenser_front_horizontal`, west=`dispenser_side`, up=`dispenser_top`, down=`dispenser_top`
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- carried (held/framed) texture: {"down": "dispenser_top", "east": "dispenser_side", "north": "dispenser_side", "south": "dispenser_front_horizontal", "up": "dispenser_top", "west": "dispenser_side"}
+- mask skin slot: 382
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:double_cut_copper_slab`
 
 - states: `minecraft:vertical_half` 2 values
@@ -3925,6 +3232,20 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 42
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:dropper`
+
+- states: `facing_direction` 6 values, `triggered_bit` 2 values
+- vanilla faces: north=`dropper_side`, east=`dropper_front_vertical`, south=`dropper_front_horizontal`, west=`dropper_side`, up=`dropper_top`, down=`dropper_top`
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- carried (held/framed) texture: {"down": "dropper_top", "east": "dropper_side", "north": "dropper_side", "south": "dropper_front_horizontal", "up": "dropper_top", "west": "dropper_side"}
+- mask skin slot: 383
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -4056,6 +3377,20 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:exposed_copper_bulb`
+
+- states: `lit` 2 values, `powered_bit` 2 values
+- vanilla faces: north=`exposed_copper_bulb`, east=`exposed_copper_bulb`, south=`exposed_copper_bulb`, west=`exposed_copper_bulb`, up=`exposed_copper_bulb`, down=`exposed_copper_bulb`
+- vanilla faces: uniform (all six the same texture)
+- sound: `copper_bulb`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 397
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:exposed_copper_grate`
 
 - states: none (single state)
@@ -4151,6 +3486,20 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:frosted_ice`
+
+- states: `age` 16 values
+- vanilla faces: north=`frosted_ice`, east=`frosted_ice`, south=`frosted_ice`, west=`frosted_ice`, up=`frosted_ice`, down=`frosted_ice`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 391
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:furnace`
@@ -4404,6 +3753,34 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:gray_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`gray_shulker_box`, east=`gray_shulker_box`, south=`gray_shulker_box`, west=`gray_shulker_box`, up=`gray_shulker_box`, down=`gray_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 437
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:gray_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`gray_stained_glass`, east=`gray_stained_glass`, south=`gray_stained_glass`, west=`gray_stained_glass`, up=`gray_stained_glass`, down=`gray_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 343
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
+- **verdict: ok**
+
 ### `minecraft:gray_terracotta`
 
 - states: none (single state)
@@ -4556,6 +3933,34 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_glazed_0`, `geometry.gg_glazed_180`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:green_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`green_shulker_box`, east=`green_shulker_box`, south=`green_shulker_box`, west=`green_shulker_box`, up=`green_shulker_box`, down=`green_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 443
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:green_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`green_stained_glass`, east=`green_stained_glass`, south=`green_stained_glass`, west=`green_stained_glass`, up=`green_stained_glass`, down=`green_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 349
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:green_terracotta`
@@ -4824,6 +4229,18 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:jigsaw`
+
+- states: `facing_direction` 6 values, `rotation` 4 values
+- vanilla faces: north=`jigsaw_front`, east=`jigsaw_side`, south=`jigsaw_back`, west=`jigsaw_side`, up=`jigsaw_lock`, down=`jigsaw_side`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 449
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:jukebox`
 
 - states: none (single state)
@@ -5063,6 +4480,34 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:light_blue_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`light_blue_shulker_box`, east=`light_blue_shulker_box`, south=`light_blue_shulker_box`, west=`light_blue_shulker_box`, up=`light_blue_shulker_box`, down=`light_blue_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 433
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:light_blue_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`light_blue_stained_glass`, east=`light_blue_stained_glass`, south=`light_blue_stained_glass`, west=`light_blue_stained_glass`, up=`light_blue_stained_glass`, down=`light_blue_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 339
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
+- **verdict: ok**
+
 ### `minecraft:light_blue_terracotta`
 
 - states: none (single state)
@@ -5201,6 +4646,34 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:light_gray_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`light_gray_shulker_box`, east=`light_gray_shulker_box`, south=`light_gray_shulker_box`, west=`light_gray_shulker_box`, up=`light_gray_shulker_box`, down=`light_gray_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 438
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:light_gray_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`light_gray_stained_glass`, east=`light_gray_stained_glass`, south=`light_gray_stained_glass`, west=`light_gray_stained_glass`, up=`light_gray_stained_glass`, down=`light_gray_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 344
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:light_gray_terracotta`
@@ -5357,6 +4830,34 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:lime_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`lime_shulker_box`, east=`lime_shulker_box`, south=`lime_shulker_box`, west=`lime_shulker_box`, up=`lime_shulker_box`, down=`lime_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 435
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:lime_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`lime_stained_glass`, east=`lime_stained_glass`, south=`lime_stained_glass`, west=`lime_stained_glass`, up=`lime_stained_glass`, down=`lime_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 341
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
+- **verdict: ok**
+
 ### `minecraft:lime_terracotta`
 
 - states: none (single state)
@@ -5462,6 +4963,19 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 377
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:lit_pumpkin`
+
+- states: `minecraft:cardinal_direction` 4 values
+- vanilla faces: north=`pumpkin_side`, east=`pumpkin_side`, south=`pumpkin_face`, west=`pumpkin_side`, up=`pumpkin_top`, down=`pumpkin_top`
+- sound: `wood`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 367
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -5616,6 +5130,34 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_glazed_0`, `geometry.gg_glazed_180`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:magenta_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`magenta_shulker_box`, east=`magenta_shulker_box`, south=`magenta_shulker_box`, west=`magenta_shulker_box`, up=`magenta_shulker_box`, down=`magenta_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 432
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:magenta_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`magenta_stained_glass`, east=`magenta_stained_glass`, south=`magenta_stained_glass`, west=`magenta_stained_glass`, up=`magenta_stained_glass`, down=`magenta_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 338
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:magenta_terracotta`
@@ -6065,6 +5607,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:mushroom_stem`
+
+- states: `huge_mushroom_bits` 16 values
+- vanilla faces: north=`mushroom_stem_north`, east=`mushroom_stem_east`, south=`mushroom_stem_south`, west=`mushroom_stem_west`, up=`mushroom_stem_top`, down=`mushroom_stem_bottom`
+- sound: `wood`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 364
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:mycelium`
 
 - states: none (single state)
@@ -6106,6 +5661,7 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- material properties written: `ambient_occlusion`
 - **verdict: ok**
 
 ### `minecraft:nether_brick_slab`
@@ -6365,6 +5921,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:observer`
+
+- states: `minecraft:facing_direction` 6 values, `powered_bit` 2 values
+- vanilla faces: north=`observer_north`, east=`observer_east`, south=`observer_south`, west=`observer_west`, up=`observer_top`, down=`observer_bottom`
+- sound: `metal`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 384
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_native_observer_0`, `geometry.gg_native_observer_1`, `geometry.gg_native_observer_2`, `geometry.gg_native_observer_3`, `geometry.gg_native_observer_4`, `geometry.gg_native_observer_5`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:obsidian`
 
 - states: none (single state)
@@ -6492,6 +6061,34 @@ contribute texture only).
 - material properties written: `ambient_occlusion`
 - **verdict: ok**
 
+### `minecraft:orange_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`orange_shulker_box`, east=`orange_shulker_box`, south=`orange_shulker_box`, west=`orange_shulker_box`, up=`orange_shulker_box`, down=`orange_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 431
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:orange_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`orange_stained_glass`, east=`orange_stained_glass`, south=`orange_stained_glass`, west=`orange_stained_glass`, up=`orange_stained_glass`, down=`orange_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 337
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
+- **verdict: ok**
+
 ### `minecraft:orange_terracotta`
 
 - states: none (single state)
@@ -6585,6 +6182,20 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 95
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:oxidized_copper_bulb`
+
+- states: `lit` 2 values, `powered_bit` 2 values
+- vanilla faces: north=`oxidized_copper_bulb`, east=`oxidized_copper_bulb`, south=`oxidized_copper_bulb`, west=`oxidized_copper_bulb`, up=`oxidized_copper_bulb`, down=`oxidized_copper_bulb`
+- vanilla faces: uniform (all six the same texture)
+- sound: `copper_bulb`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 399
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -6939,6 +6550,34 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:pink_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`pink_shulker_box`, east=`pink_shulker_box`, south=`pink_shulker_box`, west=`pink_shulker_box`, up=`pink_shulker_box`, down=`pink_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 436
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:pink_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`pink_stained_glass`, east=`pink_stained_glass`, south=`pink_stained_glass`, west=`pink_stained_glass`, up=`pink_stained_glass`, down=`pink_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 342
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
+- **verdict: ok**
+
 ### `minecraft:pink_terracotta`
 
 - states: none (single state)
@@ -7006,6 +6645,20 @@ contribute texture only).
 - mask skin slot: 216
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:piston`
+
+- states: `facing_direction` 6 values
+- vanilla faces: north=`piston_side`, east=`piston_side`, south=`piston_side`, west=`piston_side`, up=`piston_top`, down=`piston_bottom`
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- carried (held/framed) texture: {"down": "piston_bottom", "side": "piston_side", "up": "piston_top_normal"}
+- mask skin slot: 453
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_native_piston_0`, `geometry.gg_native_piston_1`, `geometry.gg_native_piston_2`, `geometry.gg_native_piston_3`, `geometry.gg_native_piston_4`, `geometry.gg_native_piston_5`, `minecraft:geometry.full_block`
 - render methods: `opaque`
 - **verdict: ok**
 
@@ -7777,6 +7430,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:pumpkin`
+
+- states: `minecraft:cardinal_direction` 4 values
+- vanilla faces: north=`pumpkin_side`, east=`pumpkin_side`, south=`pumpkin_face`, west=`pumpkin_side`, up=`pumpkin_top`, down=`pumpkin_top`
+- sound: `wood`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 365
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:purple_concrete`
 
 - states: none (single state)
@@ -7859,6 +7525,34 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_glazed_0`, `geometry.gg_glazed_180`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:purple_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`purple_shulker_box`, east=`purple_shulker_box`, south=`purple_shulker_box`, west=`purple_shulker_box`, up=`purple_shulker_box`, down=`purple_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 440
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:purple_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`purple_stained_glass`, east=`purple_stained_glass`, south=`purple_stained_glass`, west=`purple_stained_glass`, up=`purple_stained_glass`, down=`purple_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 346
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:purple_terracotta`
@@ -8217,6 +7911,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:red_mushroom_block`
+
+- states: `huge_mushroom_bits` 16 values
+- vanilla faces: north=`mushroom_red_north`, east=`mushroom_red_east`, south=`mushroom_red_south`, west=`mushroom_red_west`, up=`mushroom_red_top`, down=`mushroom_red_bottom`
+- sound: `wood`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 363
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:red_nether_brick`
 
 - states: none (single state)
@@ -8244,6 +7951,7 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- material properties written: `ambient_occlusion`
 - **verdict: ok**
 
 ### `minecraft:red_nether_brick_slab`
@@ -8359,6 +8067,34 @@ contribute texture only).
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
 - material properties written: `ambient_occlusion`, `isotropic`
+- **verdict: ok**
+
+### `minecraft:red_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`red_shulker_box`, east=`red_shulker_box`, south=`red_shulker_box`, west=`red_shulker_box`, up=`red_shulker_box`, down=`red_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 444
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:red_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`red_stained_glass`, east=`red_stained_glass`, south=`red_stained_glass`, west=`red_stained_glass`, up=`red_stained_glass`, down=`red_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 350
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:red_terracotta`
@@ -8486,6 +8222,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:repeating_command_block`
+
+- states: `conditional_bit` 2 values, `facing_direction` 6 values
+- vanilla faces: north=`command_block_repeating_front`, east=`command_block_repeating_side`, south=`command_block_repeating_back`, west=`command_block_repeating_side`, up=`command_block_repeating_conditional_side`, down=`command_block_repeating_conditional_side`
+- sound: `metal`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 451
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:resin_block`
 
 - states: none (single state)
@@ -8554,6 +8303,20 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:respawn_anchor`
+
+- states: `respawn_anchor_charge` 5 values
+- vanilla faces: north=`respawn_anchor_side`, east=`respawn_anchor_side`, south=`respawn_anchor_side`, west=`respawn_anchor_side`, up=`respawn_anchor_top`, down=`respawn_anchor_bottom`
+- sound: `metal`
+- isotropic: false
+- ambient occlusion: 2.0
+- mask skin slot: 392
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- material properties written: `ambient_occlusion`
 - **verdict: ok**
 
 ### `minecraft:sand`
@@ -8626,6 +8389,19 @@ contribute texture only).
 - material properties written: `ambient_occlusion`, `isotropic`
 - **verdict: ok**
 
+### `minecraft:scaffolding`
+
+- states: `stability` 8 values, `stability_check` 2 values
+- vanilla faces: north=`scaffolding_side`, east=`scaffolding_side`, south=`scaffolding_side`, west=`scaffolding_side`, up=`scaffolding_top`, down=`scaffolding_bottom`
+- sound: `scaffolding`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 475
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_scaffolding`, `geometry.gg_scaffolding_unstable`
+- render methods: `alpha_test_single_sided`
+- **verdict: ok**
+
 ### `minecraft:sculk`
 
 - states: none (single state)
@@ -8639,6 +8415,19 @@ contribute texture only).
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
 - material properties written: `isotropic`
+- **verdict: ok**
+
+### `minecraft:sculk_catalyst`
+
+- states: `bloom` 2 values
+- vanilla faces: north=`sculk_catalyst_side`, east=`sculk_catalyst_side`, south=`sculk_catalyst_side`, west=`sculk_catalyst_side`, up=`sculk_catalyst_top`, down=`sculk_catalyst_bottom`
+- sound: `sculk_catalyst`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 372
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
 - **verdict: ok**
 
 ### `minecraft:sea_lantern`
@@ -9106,6 +8895,20 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:sticky_piston`
+
+- states: `facing_direction` 6 values
+- vanilla faces: north=`piston_side`, east=`piston_side`, south=`piston_side`, west=`piston_side`, up=`piston_top`, down=`piston_bottom`
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- carried (held/framed) texture: {"down": "piston_bottom", "side": "piston_side", "up": "piston_top_sticky"}
+- mask skin slot: 478
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.gg_native_piston_0`, `geometry.gg_native_piston_1`, `geometry.gg_native_piston_2`, `geometry.gg_native_piston_3`, `geometry.gg_native_piston_4`, `geometry.gg_native_piston_5`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:stone`
 
 - states: none (single state)
@@ -9529,6 +9332,19 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:structure_block`
+
+- states: `structure_block_type` 6 values
+- vanilla faces: north=`structure_block`, east=`structure_block`, south=`structure_block`, west=`structure_block`, up=`structure_block`, down=`structure_block`
+- vanilla faces: uniform (all six the same texture)
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 457
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:sulfur`
 
 - states: none (single state)
@@ -9639,6 +9455,35 @@ contribute texture only).
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:suspicious_gravel`
+
+- states: `brushed_progress` 4 values, `hanging` 2 values
+- vanilla faces: north=`suspicious_gravel`, east=`suspicious_gravel`, south=`suspicious_gravel`, west=`suspicious_gravel`, up=`suspicious_gravel`, down=`suspicious_gravel`
+- vanilla faces: uniform (all six the same texture)
+- sound: `suspicious_gravel`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 394
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:suspicious_sand`
+
+- states: `brushed_progress` 4 values, `hanging` 2 values
+- vanilla faces: north=`suspicious_sand`, east=`suspicious_sand`, south=`suspicious_sand`, west=`suspicious_sand`, up=`suspicious_sand`, down=`suspicious_sand`
+- vanilla faces: uniform (all six the same texture)
+- sound: `suspicious_sand`
+- isotropic: false
+- ambient occlusion: 0.55
+- mask skin slot: 393
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- material properties written: `ambient_occlusion`
 - **verdict: ok**
 
 ### `minecraft:target`
@@ -9820,6 +9665,33 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:undyed_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`undyed_shulker_box_top`, east=`undyed_shulker_box_top`, south=`undyed_shulker_box_top`, west=`undyed_shulker_box_top`, up=`undyed_shulker_box_top`, down=`undyed_shulker_box_top`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 446
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:vault`
+
+- states: `minecraft:cardinal_direction` 4 values, `ominous` 2 values, `vault_state` 4 values
+- vanilla faces: north=`vault_front`, east=`vault_side`, south=`vault_side`, west=`vault_side`, up=`vault_top`, down=`vault_bottom`
+- sound: `vault`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 456
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `alpha_test_single_sided`
+- **verdict: ok**
+
 ### `minecraft:verdant_froglight`
 
 - states: `pillar_axis` 3 values
@@ -9985,6 +9857,20 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:waxed_copper_bulb`
+
+- states: `lit` 2 values, `powered_bit` 2 values
+- vanilla faces: north=`copper_bulb`, east=`copper_bulb`, south=`copper_bulb`, west=`copper_bulb`, up=`copper_bulb`, down=`copper_bulb`
+- vanilla faces: uniform (all six the same texture)
+- sound: `copper_bulb`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 400
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:waxed_copper_grate`
 
 - states: none (single state)
@@ -10078,6 +9964,20 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 93
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:waxed_exposed_copper_bulb`
+
+- states: `lit` 2 values, `powered_bit` 2 values
+- vanilla faces: north=`exposed_copper_bulb`, east=`exposed_copper_bulb`, south=`exposed_copper_bulb`, west=`exposed_copper_bulb`, up=`exposed_copper_bulb`, down=`exposed_copper_bulb`
+- vanilla faces: uniform (all six the same texture)
+- sound: `copper_bulb`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 401
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -10181,6 +10081,20 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:waxed_oxidized_copper_bulb`
+
+- states: `lit` 2 values, `powered_bit` 2 values
+- vanilla faces: north=`oxidized_copper_bulb`, east=`oxidized_copper_bulb`, south=`oxidized_copper_bulb`, west=`oxidized_copper_bulb`, up=`oxidized_copper_bulb`, down=`oxidized_copper_bulb`
+- vanilla faces: uniform (all six the same texture)
+- sound: `copper_bulb`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 403
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:waxed_oxidized_copper_grate`
 
 - states: none (single state)
@@ -10279,6 +10193,20 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:waxed_weathered_copper_bulb`
+
+- states: `lit` 2 values, `powered_bit` 2 values
+- vanilla faces: north=`weathered_copper_bulb`, east=`weathered_copper_bulb`, south=`weathered_copper_bulb`, west=`weathered_copper_bulb`, up=`weathered_copper_bulb`, down=`weathered_copper_bulb`
+- vanilla faces: uniform (all six the same texture)
+- sound: `copper_bulb`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 402
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
 ### `minecraft:waxed_weathered_copper_grate`
 
 - states: none (single state)
@@ -10372,6 +10300,20 @@ contribute texture only).
 - isotropic: false
 - ambient occlusion: 1.0 (default)
 - mask skin slot: 94
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:weathered_copper_bulb`
+
+- states: `lit` 2 values, `powered_bit` 2 values
+- vanilla faces: north=`weathered_copper_bulb`, east=`weathered_copper_bulb`, south=`weathered_copper_bulb`, west=`weathered_copper_bulb`, up=`weathered_copper_bulb`, down=`weathered_copper_bulb`
+- vanilla faces: uniform (all six the same texture)
+- sound: `copper_bulb`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 398
 - axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `opaque`
@@ -10546,6 +10488,34 @@ contribute texture only).
 - render methods: `opaque`
 - **verdict: ok**
 
+### `minecraft:white_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`white_shulker_box`, east=`white_shulker_box`, south=`white_shulker_box`, west=`white_shulker_box`, up=`white_shulker_box`, down=`white_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 430
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:white_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`white_stained_glass`, east=`white_stained_glass`, south=`white_stained_glass`, west=`white_stained_glass`, up=`white_stained_glass`, down=`white_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 336
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
+- **verdict: ok**
+
 ### `minecraft:white_terracotta`
 
 - states: none (single state)
@@ -10713,6 +10683,34 @@ contribute texture only).
 - geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
 - render methods: `alpha_test`
 - material properties written: `ambient_occlusion`
+- **verdict: ok**
+
+### `minecraft:yellow_shulker_box`
+
+- states: none (single state)
+- vanilla faces: north=`yellow_shulker_box`, east=`yellow_shulker_box`, south=`yellow_shulker_box`, west=`yellow_shulker_box`, up=`yellow_shulker_box`, down=`yellow_shulker_box`
+- vanilla faces: uniform (all six the same texture)
+- sound: `stone`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 434
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `minecraft:geometry.full_block`
+- render methods: `opaque`
+- **verdict: ok**
+
+### `minecraft:yellow_stained_glass`
+
+- states: none (single state)
+- vanilla faces: north=`yellow_stained_glass`, east=`yellow_stained_glass`, south=`yellow_stained_glass`, west=`yellow_stained_glass`, up=`yellow_stained_glass`, down=`yellow_stained_glass`
+- vanilla faces: uniform (all six the same texture)
+- sound: `glass`
+- isotropic: false
+- ambient occlusion: 1.0 (default)
+- mask skin slot: 340
+- axis slots used: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+- geometry: `geometry.gg_full_ax`, `geometry.gg_full_az`, `geometry.super_block_gg`
+- render methods: `blend`
 - **verdict: ok**
 
 ### `minecraft:yellow_terracotta`

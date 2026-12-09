@@ -2741,7 +2741,7 @@
    }
   },
   "type": "minecraft:barrel",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -2997,7 +2997,7 @@
    }
   },
   "type": "minecraft:bee_nest",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -3062,7 +3062,7 @@
    }
   },
   "type": "minecraft:beehive",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -4548,7 +4548,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:black_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -4593,7 +4593,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:black_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -5767,7 +5767,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:blue_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -5812,7 +5812,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:blue_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -7239,7 +7239,7 @@
    }
   },
   "type": "minecraft:brown_mushroom_block",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -7284,7 +7284,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:brown_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -7329,7 +7329,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:brown_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -8554,7 +8554,7 @@
    }
   },
   "type": "minecraft:chain_command_block",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -9650,7 +9650,7 @@
    }
   },
   "type": "minecraft:chiseled_bookshelf",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -11835,7 +11835,7 @@
    }
   },
   "type": "minecraft:command_block",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -12066,7 +12066,7 @@
    }
   },
   "type": "minecraft:copper_bulb",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -12720,7 +12720,7 @@
    }
   },
   "type": "minecraft:crafter",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -12833,7 +12833,7 @@
    }
   },
   "type": "minecraft:creaking_heart",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -14763,7 +14763,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:cyan_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -14808,7 +14808,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:cyan_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -18682,7 +18682,7 @@
    }
   },
   "type": "minecraft:dispenser",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -18991,7 +18991,7 @@
    }
   },
   "type": "minecraft:dropper",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -21195,7 +21195,7 @@
    }
   },
   "type": "minecraft:exposed_copper_bulb",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -22340,7 +22340,7 @@
    }
   },
   "type": "minecraft:frosted_ice",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -23714,7 +23714,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:gray_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -23759,7 +23759,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:gray_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -24531,7 +24531,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:green_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -24576,7 +24576,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:green_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -27002,7 +27002,7 @@
    }
   },
   "type": "minecraft:jigsaw",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -29045,7 +29045,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:light_blue_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -29090,7 +29090,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:light_blue_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -29803,7 +29803,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:light_gray_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -29848,7 +29848,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:light_gray_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -30749,7 +30749,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:lime_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -30794,7 +30794,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:lime_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -31317,7 +31317,7 @@
    }
   },
   "type": "minecraft:lit_pumpkin",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -32015,7 +32015,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:magenta_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -32060,7 +32060,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:magenta_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -34645,7 +34645,7 @@
    }
   },
   "type": "minecraft:mushroom_stem",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -34783,7 +34783,9 @@
   ],
   "short": "nether_brick_double_slab",
   "skin": 480,
-  "slot_props": [],
+  "slot_props": [
+   "ambient_occlusion"
+  ],
   "sound": "stone",
   "states": {
    "minecraft:vertical_half": {
@@ -36180,7 +36182,7 @@
    }
   },
   "type": "minecraft:observer",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": 2.0,
@@ -36820,7 +36822,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:orange_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -36865,7 +36867,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:orange_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -37420,7 +37422,7 @@
    }
   },
   "type": "minecraft:oxidized_copper_bulb",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -39782,7 +39784,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:pink_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -39827,7 +39829,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:pink_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -40230,7 +40232,7 @@
    }
   },
   "type": "minecraft:piston",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -44610,7 +44612,7 @@
    }
   },
   "type": "minecraft:pumpkin",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -45111,7 +45113,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:purple_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -45156,7 +45158,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:purple_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -46800,7 +46802,7 @@
    }
   },
   "type": "minecraft:red_mushroom_block",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": 1.0,
@@ -46888,7 +46890,9 @@
   ],
   "short": "red_nether_brick_double_slab",
   "skin": 481,
-  "slot_props": [],
+  "slot_props": [
+   "ambient_occlusion"
+  ],
   "sound": "stone",
   "states": {
    "minecraft:vertical_half": {
@@ -47557,7 +47561,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:red_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -47602,7 +47606,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:red_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -48329,7 +48333,7 @@
    }
   },
   "type": "minecraft:repeating_command_block",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -48804,7 +48808,7 @@
    }
   },
   "type": "minecraft:respawn_anchor",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -49223,9 +49227,7 @@
   ],
   "short": "scaffolding",
   "skin": 475,
-  "slot_props": [
-   "ambient_occlusion"
-  ],
+  "slot_props": [],
   "sound": "scaffolding",
   "states": {
    "stability": {
@@ -49250,7 +49252,7 @@
    }
   },
   "type": "minecraft:scaffolding",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -49350,7 +49352,7 @@
    }
   },
   "type": "minecraft:sculk_catalyst",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -52380,7 +52382,7 @@
    }
   },
   "type": "minecraft:sticky_piston",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -54353,7 +54355,7 @@
    }
   },
   "type": "minecraft:structure_block",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -55066,7 +55068,7 @@
    }
   },
   "type": "minecraft:suspicious_gravel",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": 0.55,
@@ -55130,7 +55132,7 @@
    }
   },
   "type": "minecraft:suspicious_sand",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -56556,7 +56558,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:undyed_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -56753,7 +56755,7 @@
    }
   },
   "type": "minecraft:vault",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -58117,7 +58119,7 @@
    }
   },
   "type": "minecraft:waxed_copper_bulb",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -58795,7 +58797,7 @@
    }
   },
   "type": "minecraft:waxed_exposed_copper_bulb",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -59551,7 +59553,7 @@
    }
   },
   "type": "minecraft:waxed_oxidized_copper_bulb",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -60268,7 +60270,7 @@
    }
   },
   "type": "minecraft:waxed_weathered_copper_bulb",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -60985,7 +60987,7 @@
    }
   },
   "type": "minecraft:weathered_copper_bulb",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -62111,7 +62113,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:white_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -62156,7 +62158,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:white_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -63237,7 +63239,7 @@
   "sound": "stone",
   "states": {},
   "type": "minecraft:yellow_shulker_box",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
@@ -63282,7 +63284,7 @@
   "sound": "glass",
   "states": {},
   "type": "minecraft:yellow_stained_glass",
-  "verdict": "fault"
+  "verdict": "ok"
  },
  {
   "ao": null,
