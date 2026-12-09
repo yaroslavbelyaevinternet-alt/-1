@@ -1,0 +1,58 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "gg:super_glass",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/blocks/gg_glass_slide",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "s0": "geometry.gg_super_glass_s0",
+        "s1": "geometry.gg_super_glass_s1",
+        "s2": "geometry.gg_super_glass_s2",
+        "s3": "geometry.gg_super_glass_s3",
+        "s4": "geometry.gg_super_glass_s4",
+        "s5": "geometry.gg_super_glass_s5",
+        "s6": "geometry.gg_super_glass_s6",
+        "s7": "geometry.gg_super_glass_s7",
+        "s8": "geometry.gg_super_glass_s8",
+        "s9": "geometry.gg_super_glass_s9",
+        "s10": "geometry.gg_super_glass_s10",
+        "s11": "geometry.gg_super_glass_s11",
+        "s12": "geometry.gg_super_glass_s12",
+        "s13": "geometry.gg_super_glass_s13",
+        "s14": "geometry.gg_super_glass_s14",
+        "s15": "geometry.gg_super_glass_s15",
+        "s16": "geometry.gg_super_glass_s16"
+      },
+      "animations": {
+        "hold_first_person": "animation.gg_super_glass.hold_first_person",
+        "hold_third_person": "animation.gg_super_glass.hold_third_person"
+      },
+      "scripts": {
+        "initialize": [
+          "v.slide = 0.0;"
+        ],
+        "pre_animation": [
+          "v.slide = math.clamp((v.slide ?? 0.0) + (q.is_sneaking ? 1.0 : -1.0) * math.min(q.delta_time, 0.05) * 6.5, 0.0, 1.0);"
+        ],
+        "animate": [
+          {
+            "hold_first_person": "c.is_first_person == 1.0"
+          },
+          {
+            "hold_third_person": "c.is_first_person == 0.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.gg_super_glass"
+      ]
+    }
+  }
+}

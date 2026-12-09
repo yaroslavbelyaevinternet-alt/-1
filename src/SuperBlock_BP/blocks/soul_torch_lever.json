@@ -1,0 +1,413 @@
+{
+  "format_version": "1.26.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "gg:soul_torch_lever",
+      "menu_category": {
+        "category": "construction",
+        "group": "gg:itemGroup.name.super_blocks"
+      },
+      "states": {
+        "gg:on": {
+          "values": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "gg:face": {
+          "values": {
+            "min": 0,
+            "max": 4
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.gg_torch_floor_off",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "gg_soul_torch_on",
+          "render_method": "alpha_test",
+          "face_dimming": false,
+          "ambient_occlusion": 0
+        }
+      },
+      "minecraft:light_emission": 10,
+      "minecraft:light_dampening": 0,
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -1.75,
+          0,
+          -1.75
+        ],
+        "size": [
+          3.5,
+          10,
+          3.5
+        ]
+      },
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "up",
+              "north",
+              "south",
+              "east",
+              "west"
+            ]
+          }
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0
+      },
+      "minecraft:friction": 0.6,
+      "minecraft:redstone_producer": {
+        "power": 0,
+        "strongly_powered_face": "down",
+        "connected_faces": [
+          "north",
+          "south",
+          "east",
+          "west",
+          "up",
+          "down"
+        ]
+      },
+      "gg:torch_lever": {
+        "remote": false,
+        "soul": true
+      },
+      "minecraft:loot": "loot_tables/blocks/soul_torch_lever.json",
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": false,
+            "liquid_type": "water",
+            "on_liquid_touches": "popped"
+          }
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('gg:face') == 0 && q.block_state('gg:on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_floor_off",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              -1.75,
+              0,
+              -1.75
+            ],
+            "size": [
+              3.5,
+              10,
+              3.5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 0,
+            "strongly_powered_face": "down",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 0 && q.block_state('gg:on') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_floor_on",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              -1.75,
+              0,
+              -1.75
+            ],
+            "size": [
+              3.5,
+              10,
+              3.5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 15,
+            "strongly_powered_face": "down",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 1 && q.block_state('gg:on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_wall_north_off",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              -2.5,
+              3,
+              -8
+            ],
+            "size": [
+              5,
+              9,
+              5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 0,
+            "strongly_powered_face": "north",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 1 && q.block_state('gg:on') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_wall_north_on",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              -2.5,
+              3,
+              -8
+            ],
+            "size": [
+              5,
+              9,
+              5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 15,
+            "strongly_powered_face": "north",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 2 && q.block_state('gg:on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_wall_east_off",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              3,
+              -2.5
+            ],
+            "size": [
+              5,
+              9,
+              5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 0,
+            "strongly_powered_face": "east",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 2 && q.block_state('gg:on') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_wall_east_on",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              3,
+              -2.5
+            ],
+            "size": [
+              5,
+              9,
+              5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 15,
+            "strongly_powered_face": "east",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 3 && q.block_state('gg:on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_wall_south_off",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              -2.5,
+              3,
+              3
+            ],
+            "size": [
+              5,
+              9,
+              5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 0,
+            "strongly_powered_face": "south",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 3 && q.block_state('gg:on') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_wall_south_on",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              -2.5,
+              3,
+              3
+            ],
+            "size": [
+              5,
+              9,
+              5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 15,
+            "strongly_powered_face": "south",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 4 && q.block_state('gg:on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_wall_west_off",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              3,
+              3,
+              -2.5
+            ],
+            "size": [
+              5,
+              9,
+              5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 0,
+            "strongly_powered_face": "west",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gg:face') == 4 && q.block_state('gg:on') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.gg_torch_wall_west_on",
+          "minecraft:collision_box": false,
+          "minecraft:selection_box": {
+            "origin": [
+              3,
+              3,
+              -2.5
+            ],
+            "size": [
+              5,
+              9,
+              5
+            ]
+          },
+          "minecraft:redstone_producer": {
+            "power": 15,
+            "strongly_powered_face": "west",
+            "connected_faces": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "up",
+              "down"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
