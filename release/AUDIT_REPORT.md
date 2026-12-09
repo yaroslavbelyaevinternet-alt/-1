@@ -326,3 +326,37 @@ disguised blocks.
 
 `2.9.5` in both manifests (header, modules, dependency), all four `.lang` files, `skin_table.js`, and
 `tools/package.py`. `release/Gloamguise_False_Facades_v2.9.5.mcaddon` rebuilt (447 files, 773.0 KiB).
+
+---
+
+## 9. Item icon (v2.9.5)
+
+`gg_item_marker_dirt` is the super block's inventory icon (`minecraft:item_visual`). It is drawn on a
+flat authoring-blue background, and the texture kept that background: `render_method: alpha_test` draws
+every opaque pixel, so the icon rendered with a solid blue frame around the dirt tile. The blue is a
+near-pure `(0–1, 52–53, 254–255)`; 644 of the icon's 4096 pixels were background.
+
+`tools/fix_item_icon.py` keys exactly those pixels to alpha 0 and touches nothing else. It is
+deliberately limited to `textures/{items,blocks}/gg_item*.png` — blue is genuine block art elsewhere in
+this pack (light blue glazed terracotta, the blue shulker box texture), so a blanket blue removal would
+be destructive.
+
+## 10. Left open, deliberately
+
+Two items are recorded rather than guessed at, because settling either needs the running game:
+
+1. **Oriented camo on doors / trapdoors / panes.** The 635 pre-turned `ORIENTED_CAMO` slots store their
+   art in the panel model's own frame, not the super block's `gg:axis` frame, so a direct comparison
+   between the two is not meaningful (base line: 635 / 635 slots "disagree", which is a statement about
+   the frames, not the art). A rewrite derived from the super block was implemented, measured, and found
+   to make agreement *worse* (24 → 601 slots), so it was discarded instead of shipped. What is verified
+   is that all three panel blocks agree with **each other** on every one of the 635 slots, and that no
+   oriented slot is missing.
+2. **The 63 chiselled-bookshelf content masks.** The pack ships `gg_bookcase_mask_01..63` and paints them
+   on the bookshelf's front; the super block exposes 12 of them (`gg_bookcase_mask_01..12`) across its
+   two content skins, so the front is always a bookshelf-with-books rather than vanilla's content-striped
+   front. The audit accepts it as a correct *layout* (`layout` verdict: same face grouping as vanilla).
+   Whether a given `books_stored` value should show a specific mask is a rendering question for 26.60.
+
+Both are listed in `release/BLOCK_DOSSIER.md` under their blocks (the bookshelf's six-face map, and the
+panel blocks' axis slots), so a visual pass can check them block by block.
