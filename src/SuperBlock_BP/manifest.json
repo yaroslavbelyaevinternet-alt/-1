@@ -1,0 +1,56 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "33099f0d-3792-5cf2-9ed8-371987003d93",
+    "version": [
+      2,
+      9,
+      4
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "description": "Gloamguise: False Facades BP v2.9.4 EXPERIMENTAL TEST",
+      "uuid": "38f28244-5f89-5c6d-aba6-a95180d5bad1",
+      "version": [
+        2,
+        9,
+        3
+      ]
+    },
+    {
+      "type": "script",
+      "description": "Gloamguise: False Facades BP script",
+      "language": "javascript",
+      "uuid": "5ad82677-cd59-5491-9379-595b9fc9a286",
+      "version": [
+        2,
+        9,
+        3
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "4d612f11-edb5-5007-a52c-0879aeef493d",
+      "version": [
+        2,
+        9,
+        4
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.11.0"
+    }
+  ]
+}

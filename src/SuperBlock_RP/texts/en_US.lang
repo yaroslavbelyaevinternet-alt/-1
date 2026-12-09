@@ -1,0 +1,57 @@
+pack.name=Gloamguise: False Facades — Resource Pack • v2.9.4 (test build)
+pack.description=Textures and models for decoy blocks, glass, doors, trapdoors and torch levers.
+
+itemGroup.name.gg:itemGroup.name.super_blocks=False Facades
+gg:itemGroup.name.super_glass=False Glass
+itemGroup.name.gg:itemGroup.name.super_glass=False Glass
+gg:itemGroup.name.super_blocks=False Facades
+
+tile.gg:super_block.name=Decoy Block~LINEBREAK~§dGhost Pass-Through
+tile.gg:super_glass.name=Decoy Spy Glass~LINEBREAK~§bOne-Way Vision
+tile.gg:super_door.name=Decoy Door~LINEBREAK~§eHand / Redstone / Wireless
+item.gg:super_door=Decoy Door~LINEBREAK~§eHand / Redstone / Wireless
+item.gg:super_door_rs=Decoy Door~LINEBREAK~§4Redstone / Wireless Only
+tile.gg:super_trapdoor.name=Decoy Trapdoor~LINEBREAK~§eHand / Redstone / Wireless
+tile.gg:torch_lever.name=Torch Lever~LINEBREAK~§4Redstone Trigger
+tile.gg:torch_lever_remote.name=Torch Lever~LINEBREAK~§bWireless Trigger
+tile.gg:soul_torch_lever.name=Soul Torch Lever~LINEBREAK~§4Redstone Trigger
+tile.gg:soul_torch_lever_remote.name=Soul Torch Lever~LINEBREAK~§bWireless Trigger
+item.gg:torch_lever=Torch Lever~LINEBREAK~§4Redstone Trigger
+item.gg:torch_lever_remote=Torch Lever~LINEBREAK~§bWireless Trigger
+item.gg:soul_torch_lever=Soul Torch Lever~LINEBREAK~§4Redstone Trigger
+item.gg:soul_torch_lever_remote=Soul Torch Lever~LINEBREAK~§bWireless Trigger
+
+item.gg:super_trapdoor_rs=Decoy Trapdoor~LINEBREAK~§4Redstone / Wireless Only
+
+gg.msg.bound=§aBound to §e%s§a: place the torch on a wall or floor§r
+gg.msg.linked=§aWireless torch linked to decoy door/trapdoor§r
+gg.msg.unlinked=§eTorch is not linked. Sneak and use it on a decoy door or trapdoor, then place the torch.§r
+
+gg.msg.bind.door=§aDoor selected: §e%s§a. Place the torch on any wall or floor.
+gg.msg.bind.pair=§aDouble door selected: §e%s§a. Place the torch on any wall or floor.
+gg.msg.bind.trapdoor=§aTrapdoor selected: §e%s§a. Place the torch on any wall or floor.
+gg.msg.bind.id=§7Link ID: §f%s
+gg.msg.bind.copy=§bLink copied from the torch at §e%s§b — place a new torch to share it.
+gg.msg.linked.id=§aTorch linked at §e%s
+gg.msg.unbound=§cLink removed: the torch at §e%s§c is free again.
+gg.msg.locked=§cThis door or trapdoor is controlled only by redstone or a wireless torch.
+gg.msg.link.gone=§cThat door no longer exists — the link was cleared.
+gg.msg.debug.on=§bPlacement debug: §aON
+gg.msg.debug.off=§bPlacement debug: §cOFF
+gg.msg.door_footing=§cA decoy door needs a full flat top under the closed panel (full block, top slab, upside-down stair or the high part of a stair).§r
+gg.rp.version=v2.9.4 EXPERIMENTAL
+
+gg.wall.version_hint= §7(if gg.rp.version appears instead of a version, the resource pack is missing or outdated)§r
+gg.wall.player_left=Player left; wall construction stopped.
+gg.wall.finished=§aFinished§r: %s columns, %s errors. Start: x=%s, y=%s, z=%s; eastward step: %s. Layers extend along Z.
+gg.wall.first_errors=First errors:~LINEBREAK~%s
+gg.wall.progress=Placed %s of %s columns (%s).
+gg.wall.error=§cWall construction error: %s§r
+gg.wall.look_at_block=Look at a block to use gg:wall info.
+gg.wall.stopped=Wall construction stopped.
+gg.wall.not_running=No wall is being built.
+gg.wall.help=§e/scriptevent gg:wall§r <G22 | G22.1 | group name or block ID | all | info | stop>
+gg.wall.groups=Groups: %s; last: %s.
+gg.wall.busy=A wall is already being built. Stop it with /scriptevent gg:wall stop.
+gg.wall.not_found=Nothing found for “%s”. List: /scriptevent gg:wall list
+gg.wall.building=Building wall: %s groups, %s columns, %s segments. Start X: %s; Z: %s…%s; Y: %s.

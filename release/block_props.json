@@ -1,0 +1,2210 @@
+{
+ "minecraft:acacia_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:acacia_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:acacia_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:acacia_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:acacia_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:allow": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:amethyst_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:ancient_debris": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:andesite": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:azalea_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:azalea_leaves_flowered": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bamboo_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bamboo_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bamboo_mosaic": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bamboo_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:barrel": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:basalt": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bedrock": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bee_nest": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:beehive": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:birch_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:birch_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:birch_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:birch_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:birch_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:black_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:black_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:black_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:black_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:black_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:black_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blackstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blackstone_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blast_furnace": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blue_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blue_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blue_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blue_ice": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blue_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blue_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:blue_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bone_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bookshelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brain_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brick_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brown_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brown_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brown_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brown_mushroom_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brown_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brown_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:brown_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:bubble_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:budding_amethyst": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:calcite": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cartography_table": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:carved_pumpkin": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chain_command_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cherry_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cherry_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cherry_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cherry_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cherry_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_bookshelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_cinnabar": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_deepslate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_nether_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_polished_blackstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_quartz_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_red_sandstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_resin_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_sandstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_stone_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_sulfur": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_tuff": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:chiseled_tuff_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cinnabar": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cinnabar_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:clay": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:coal_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:coal_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:coarse_dirt": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cobbled_deepslate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cobblestone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:command_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:copper_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:copper_bulb": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:copper_grate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:copper_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cracked_deepslate_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cracked_deepslate_tiles": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cracked_nether_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cracked_polished_blackstone_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cracked_stone_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:crafter": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:crafting_table": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:creaking_heart": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:crimson_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:crimson_hyphae": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:crimson_nylium": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:crimson_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:crimson_stem": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:crying_obsidian": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cut_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cut_red_sandstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cut_sandstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cyan_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cyan_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cyan_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cyan_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cyan_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:cyan_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dark_oak_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dark_oak_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dark_oak_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dark_oak_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dark_oak_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dark_prismarine": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dead_brain_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dead_bubble_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dead_fire_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dead_horn_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dead_tube_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_coal_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_copper_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_diamond_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_emerald_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_gold_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_iron_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_lapis_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_redstone_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deepslate_tile_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:deny": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:diamond_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:diamond_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:diorite": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dirt": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dirt_with_roots": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dispenser": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dried_kelp_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dripstone_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:dropper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:emerald_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:emerald_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:end_brick_stairs": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:end_stone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:exposed_chiseled_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:exposed_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:exposed_copper_bulb": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:exposed_copper_grate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:exposed_cut_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:fire_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:fletching_table": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:frosted_ice": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:furnace": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gilded_blackstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:glass": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:glowstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gold_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gold_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:granite": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gravel": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gray_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gray_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gray_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gray_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gray_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:gray_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:green_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:green_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:green_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:green_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:green_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:green_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:hardened_clay": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:hay_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:honeycomb_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:horn_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:ice": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:infested_mossy_stone_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:infested_stone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:infested_stone_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:iron_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:iron_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:jigsaw": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:jukebox": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:jungle_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:jungle_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:jungle_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:jungle_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:jungle_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lapis_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lapis_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_blue_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_blue_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_blue_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_blue_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_blue_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_blue_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_gray_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_gray_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_gray_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_gray_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:light_gray_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lime_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lime_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lime_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lime_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lime_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lime_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lit_blast_furnace": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lit_deepslate_redstone_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lit_furnace": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lit_pumpkin": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lit_redstone_lamp": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lit_redstone_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lit_smoker": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:lodestone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:loom": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:magenta_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:magenta_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:magenta_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:magenta_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:magenta_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:magenta_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:magma": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mangrove_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mangrove_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mangrove_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mangrove_roots": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mangrove_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mangrove_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:melon_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mob_spawner": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:moss_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mossy_cobblestone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mud": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mud_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:muddy_mangrove_roots": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mushroom_stem": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:mycelium": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:nether_brick": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:nether_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:nether_gold_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:nether_wart_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:netherite_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:netherrack": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:noteblock": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oak_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oak_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oak_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oak_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oak_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:observer": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:obsidian": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:ochre_froglight": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:orange_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:orange_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:orange_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:orange_poplar_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:orange_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:orange_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:orange_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oxidized_chiseled_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oxidized_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oxidized_copper_bulb": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oxidized_copper_grate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:oxidized_cut_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:packed_ice": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:packed_mud": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pale_moss_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pale_oak_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pale_oak_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pale_oak_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pale_oak_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pale_oak_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pearlescent_froglight": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:petrified_oak_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pink_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pink_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pink_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pink_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pink_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pink_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:piston": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:podzol": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_andesite": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_basalt": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_blackstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_blackstone_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_cinnabar": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_deepslate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_diorite": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_granite": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_sulfur": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:polished_tuff": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:poplar_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:poplar_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:poplar_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:poplar_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:potent_sulfur": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:powder_snow": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:prismarine": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:prismarine_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:pumpkin": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:purple_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:purple_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:purple_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:purple_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:purple_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:purple_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:purpur_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:purpur_pillar": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:quartz_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:quartz_bricks": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:quartz_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:quartz_pillar": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:raw_copper_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:raw_gold_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:raw_iron_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_mushroom_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_nether_brick": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_nether_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_poplar_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_sand": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_sandstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:red_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:redstone_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:redstone_lamp": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:redstone_ore": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:reinforced_deepslate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:repeating_command_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:resin_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:resin_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:respawn_anchor": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:sand": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:sandstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:scaffolding": {
+  "ao_bad": [
+   "('*', 1.0, 0)",
+   "('up', 1.0, 0)"
+  ],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:sculk": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:sculk_catalyst": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:shroomlight": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:silver_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:smithing_table": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:smoker": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:smooth_basalt": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:smooth_quartz": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:smooth_red_sandstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:smooth_sandstone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:smooth_stone": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:smooth_stone_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:snow": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:soul_sand": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:soul_soil": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:sponge": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:spruce_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:spruce_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:spruce_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:spruce_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:spruce_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:sticky_piston": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_acacia_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_acacia_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_bamboo_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_birch_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_birch_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_cherry_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_cherry_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_crimson_hyphae": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_crimson_stem": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_dark_oak_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_dark_oak_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_jungle_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_jungle_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_mangrove_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_mangrove_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_oak_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_oak_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_pale_oak_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_pale_oak_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_poplar_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_poplar_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_spruce_log": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_spruce_wood": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_warped_hyphae": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:stripped_warped_stem": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:structure_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:sulfur": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:sulfur_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:suspicious_gravel": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:suspicious_sand": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:target": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:tinted_glass": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:tnt": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:trial_spawner": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:tube_coral_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:tuff": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:tuff_brick_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:undyed_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:vault": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:verdant_froglight": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:warped_double_slab": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:warped_hyphae": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:warped_nylium": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:warped_shelf": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:warped_stem": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:warped_wart_block": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_copper_bulb": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_copper_grate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_exposed_copper_bulb": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_exposed_copper_grate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_oxidized_copper_bulb": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_oxidized_copper_grate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_weathered_chiseled_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_weathered_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_weathered_copper_bulb": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_weathered_copper_grate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:waxed_weathered_cut_copper": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:weathered_copper_bulb": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:weathered_copper_grate": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:wet_sponge": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:white_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:white_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:white_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:white_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:white_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:white_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:yellow_concrete": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:yellow_concrete_powder": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:yellow_glazed_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:yellow_poplar_leaves": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:yellow_shulker_box": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:yellow_terracotta": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ },
+ "minecraft:yellow_wool": {
+  "ao_bad": [],
+  "iso_extra": [],
+  "iso_missing": []
+ }
+}
