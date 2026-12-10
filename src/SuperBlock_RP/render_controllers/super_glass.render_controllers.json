@@ -1,0 +1,39 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.gg_super_glass": {
+      "arrays": {
+        "geometries": {
+          "Array.slides": [
+            "Geometry.s0",
+            "Geometry.s1",
+            "Geometry.s2",
+            "Geometry.s3",
+            "Geometry.s4",
+            "Geometry.s5",
+            "Geometry.s6",
+            "Geometry.s7",
+            "Geometry.s8",
+            "Geometry.s9",
+            "Geometry.s10",
+            "Geometry.s11",
+            "Geometry.s12",
+            "Geometry.s13",
+            "Geometry.s14",
+            "Geometry.s15",
+            "Geometry.s16"
+          ]
+        }
+      },
+      "geometry": "Array.slides[math.clamp(math.round((v.slide ?? 0.0) * 16.0), 0, 16)]",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ]
+    }
+  }
+}

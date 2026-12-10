@@ -1,0 +1,57 @@
+pack.name=Gloamguise: Ложные фасады — Набор ресурсов • v2.9.7 (тестовая версия)
+pack.description=Текстуры и модели блоков, стекла, дверей, люков и факелов-рычагов.
+
+itemGroup.name.gg:itemGroup.name.super_blocks=Ложные фасады
+gg:itemGroup.name.super_glass=Стёкла-обманки
+itemGroup.name.gg:itemGroup.name.super_glass=Стёкла-обманки
+gg:itemGroup.name.super_blocks=Ложные фасады
+
+tile.gg:super_block.name=Блок-обманка~LINEBREAK~§dПризрачный проход
+tile.gg:super_glass.name=Стекло-обманка~LINEBREAK~§bОдносторонний обзор
+tile.gg:super_door.name=Дверь-обманка~LINEBREAK~§eРучное, редстоуновое и дистанционное управление
+item.gg:super_door=Дверь-обманка~LINEBREAK~§eРучное, редстоуновое и дистанционное управление
+item.gg:super_door_rs=Дверь-обманка~LINEBREAK~§4Редстоуновое и дистанционное управление
+tile.gg:super_trapdoor.name=Люк-обманка~LINEBREAK~§eРучное, редстоуновое и дистанционное управление
+tile.gg:torch_lever.name=Факел-рычаг~LINEBREAK~§4Редстоуновый сигнал
+tile.gg:torch_lever_remote.name=Факел-рычаг~LINEBREAK~§bДистанционное управление
+tile.gg:soul_torch_lever.name=Факел душ — рычаг~LINEBREAK~§4Редстоуновый сигнал
+tile.gg:soul_torch_lever_remote.name=Факел душ — рычаг~LINEBREAK~§bДистанционное управление
+item.gg:torch_lever=Факел-рычаг~LINEBREAK~§4Редстоуновый сигнал
+item.gg:torch_lever_remote=Факел-рычаг~LINEBREAK~§bДистанционное управление
+item.gg:soul_torch_lever=Факел душ — рычаг~LINEBREAK~§4Редстоуновый сигнал
+item.gg:soul_torch_lever_remote=Факел душ — рычаг~LINEBREAK~§bДистанционное управление
+
+item.gg:super_trapdoor_rs=Люк-обманка~LINEBREAK~§4Редстоуновое и дистанционное управление
+
+gg.msg.bound=§aВыбрана связь §e%s§a. Установите факел на стену или пол.§r
+gg.msg.linked=§aДистанционный факел привязан к двери или люку.§r
+gg.msg.unlinked=§eФакел не привязан. Присядьте и нажмите им на дверь или люк-обманку, затем установите факел.§r
+
+gg.msg.bind.door=§aВыбрана дверь: §e%s§a. Установите факел на стену или пол.
+gg.msg.bind.pair=§aВыбрана двойная дверь: §e%s§a. Установите факел на стену или пол.
+gg.msg.bind.trapdoor=§aВыбран люк: §e%s§a. Установите факел на стену или пол.
+gg.msg.bind.id=§7Идентификатор связи: §f%s
+gg.msg.bind.copy=§bСвязь скопирована с факела §e%s§b. Установите новый факел, чтобы использовать её.
+gg.msg.linked.id=§aФакел привязан: §e%s
+gg.msg.unbound=§eСвязь удалена: факел §e%s§e больше не привязан.
+gg.msg.locked=§cЭта дверь или люк управляется только редстоуном либо дистанционным факелом.
+gg.msg.link.gone=§cСвязанный блок больше не существует. Связь удалена.
+gg.msg.debug.on=§bОтладка установки: §aвключена
+gg.msg.debug.off=§bОтладка установки: §cвыключена
+gg.msg.door_footing=§cДвери нужна ровная опора под закрытой створкой: полный блок, верхняя плита или подходящая часть лестницы.§r
+gg.rp.version=v2.9.7 ЭКСПЕРИМЕНТАЛЬНАЯ
+
+gg.wall.version_hint= §7(если вместо версии указан gg.rp.version, набор ресурсов не загружен или устарел)§r
+gg.wall.player_left=Игрок вышел; построение стены остановлено.
+gg.wall.finished=§aГотово§r: колонок %s, ошибок %s. Начало: x=%s, y=%s, z=%s; шаг на восток — %s. Слои идут по оси Z.
+gg.wall.first_errors=Первые ошибки:~LINEBREAK~%s
+gg.wall.progress=Размещено %s из %s колонок (%s).
+gg.wall.error=§cОшибка построения стены: %s§r
+gg.wall.look_at_block=Для gg:wall info наведитесь на блок.
+gg.wall.stopped=Построение стены остановлено.
+gg.wall.not_running=Стена сейчас не строится.
+gg.wall.help=§e/scriptevent gg:wall§r <G22 | G22.1 | название группы или ID блока | all | info | stop>
+gg.wall.groups=Групп: %s; последняя — %s.
+gg.wall.busy=Стена уже строится. Остановка: /scriptevent gg:wall stop
+gg.wall.not_found=Ничего не найдено: «%s». Список: /scriptevent gg:wall list
+gg.wall.building=Строится стена: групп %s, колонок %s, сегментов %s. Начало по X: %s; Z: %s…%s; Y: %s.

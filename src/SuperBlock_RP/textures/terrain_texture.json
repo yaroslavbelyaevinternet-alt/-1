@@ -1,0 +1,1543 @@
+{
+  "resource_pack_name": "gg_super_block",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "gg_super_block": {
+      "textures": "textures/blocks/super_block"
+    },
+    "gg_azalea_leaves": {
+      "textures": "textures/blocks/azalea_leaves"
+    },
+    "gg_azalea_leaves_flowers": {
+      "textures": "textures/blocks/azalea_leaves_flowers"
+    },
+    "gg_cherry_leaves": {
+      "textures": "textures/blocks/cherry_leaves"
+    },
+    "gg_dirt": {
+      "textures": "textures/blocks/dirt"
+    },
+    "gg_grass_side": {
+      "textures": "textures/blocks/grass_side"
+    },
+    "gg_grass_top": {
+      "textures": "textures/blocks/grass_top"
+    },
+    "gg_leaves_acacia": {
+      "textures": [
+        "textures/blocks/leaves_acacia",
+        "textures/blocks/leaves_acacia_opaque"
+      ]
+    },
+    "gg_leaves_big_oak": {
+      "textures": [
+        "textures/blocks/leaves_big_oak",
+        "textures/blocks/leaves_big_oak_opaque"
+      ]
+    },
+    "gg_leaves_birch": {
+      "textures": [
+        "textures/blocks/leaves_birch",
+        "textures/blocks/leaves_birch_opaque"
+      ]
+    },
+    "gg_leaves_jungle": {
+      "textures": [
+        "textures/blocks/leaves_jungle",
+        "textures/blocks/leaves_jungle_opaque"
+      ]
+    },
+    "gg_leaves_oak": {
+      "textures": [
+        "textures/blocks/leaves_oak",
+        "textures/blocks/leaves_oak_opaque"
+      ]
+    },
+    "gg_leaves_spruce": {
+      "textures": [
+        "textures/blocks/leaves_spruce",
+        "textures/blocks/leaves_spruce_opaque"
+      ]
+    },
+    "gg_mangrove_leaves": {
+      "textures": "textures/blocks/mangrove_leaves"
+    },
+    "gg_mycelium_side": {
+      "textures": "textures/blocks/mycelium_side"
+    },
+    "gg_mycelium_top": {
+      "textures": "textures/blocks/mycelium_top"
+    },
+    "gg_pale_oak_leaves": {
+      "textures": "textures/blocks/pale_oak_leaves"
+    },
+    "gg_torch_on": {
+      "textures": "textures/blocks/torch_on"
+    },
+    "gg_soul_torch_on": {
+      "textures": "textures/blocks/soul_torch"
+    },
+    "gg_grass_side_flat": {
+      "textures": "textures/blocks/gg_grass_side_flat"
+    },
+    "gg_grass_side_b1": {
+      "textures": "textures/blocks/gg_grass_side_b1"
+    },
+    "gg_grass_side_b2": {
+      "textures": "textures/blocks/gg_grass_side_b2"
+    },
+    "gg_grass_side_b3": {
+      "textures": "textures/blocks/gg_grass_side_b3"
+    },
+    "gg_grass_side_b4": {
+      "textures": "textures/blocks/gg_grass_side_b4"
+    },
+    "gg_grass_side_b5": {
+      "textures": "textures/blocks/gg_grass_side_b5"
+    },
+    "gg_grass_side_b6": {
+      "textures": "textures/blocks/gg_grass_side_b6"
+    },
+    "gg_grass_side_b7": {
+      "textures": "textures/blocks/gg_grass_side_b7"
+    },
+    "gg_grass_side_b8": {
+      "textures": "textures/blocks/gg_grass_side_b8"
+    },
+    "gg_grass_side_b9": {
+      "textures": "textures/blocks/gg_grass_side_b9"
+    },
+    "gg_grass_side_b10": {
+      "textures": "textures/blocks/gg_grass_side_b10"
+    },
+    "gg_grass_side_b11": {
+      "textures": "textures/blocks/gg_grass_side_b11"
+    },
+    "gg_grass_side_b12": {
+      "textures": "textures/blocks/gg_grass_side_b12"
+    },
+    "gg_grass_side_b13": {
+      "textures": "textures/blocks/gg_grass_side_b13"
+    },
+    "gg_grass_side_b14": {
+      "textures": "textures/blocks/gg_grass_side_b14"
+    },
+    "gg_grass_side_b15": {
+      "textures": "textures/blocks/gg_grass_side_b15"
+    },
+    "gg_grass_side_b16": {
+      "textures": "textures/blocks/gg_grass_side_b16"
+    },
+    "gg_grass_side_b17": {
+      "textures": "textures/blocks/gg_grass_side_b17"
+    },
+    "gg_grass_side_b18": {
+      "textures": "textures/blocks/gg_grass_side_b18"
+    },
+    "gg_item_marker_dirt": {
+      "textures": "textures/blocks/gg_item_marker_dirt"
+    },
+    "gg_item_glass": {
+      "textures": "textures/blocks/gg_item_glass"
+    },
+    "gg_glass_slide": {
+      "textures": "textures/blocks/gg_glass_slide"
+    },
+    "gg_item_trapdoor": {
+      "textures": "textures/blocks/gg_item_trapdoor"
+    },
+    "gg_item_trapdoor_rs": {
+      "textures": "textures/blocks/gg_item_trapdoor_rs"
+    },
+    "gg_mushroom_skin_brown": {
+      "textures": "textures/blocks/mushroom_block_skin_brown"
+    },
+    "gg_mushroom_skin_red": {
+      "textures": "textures/blocks/mushroom_block_skin_red"
+    },
+    "gg_pumpkin_face_off": {
+      "textures": "textures/blocks/pumpkin_face_off"
+    },
+    "gg_pumpkin_face_on": {
+      "textures": "textures/blocks/pumpkin_face_on"
+    },
+    "gg_grass_winter_snow": {
+      "textures": "textures/blocks/gg_grass_winter_snow"
+    },
+    "gg_grass_winter_ice": {
+      "textures": "textures/blocks/gg_grass_winter_ice"
+    },
+    "gg_shulker_white_side": {
+      "textures": "textures/blocks/gg_shulker_white_side"
+    },
+    "gg_shulker_white_bottom": {
+      "textures": "textures/blocks/gg_shulker_white_bottom"
+    },
+    "gg_shulker_orange_side": {
+      "textures": "textures/blocks/gg_shulker_orange_side"
+    },
+    "gg_shulker_orange_bottom": {
+      "textures": "textures/blocks/gg_shulker_orange_bottom"
+    },
+    "gg_shulker_magenta_side": {
+      "textures": "textures/blocks/gg_shulker_magenta_side"
+    },
+    "gg_shulker_magenta_bottom": {
+      "textures": "textures/blocks/gg_shulker_magenta_bottom"
+    },
+    "gg_shulker_light_blue_side": {
+      "textures": "textures/blocks/gg_shulker_light_blue_side"
+    },
+    "gg_shulker_light_blue_bottom": {
+      "textures": "textures/blocks/gg_shulker_light_blue_bottom"
+    },
+    "gg_shulker_yellow_side": {
+      "textures": "textures/blocks/gg_shulker_yellow_side"
+    },
+    "gg_shulker_yellow_bottom": {
+      "textures": "textures/blocks/gg_shulker_yellow_bottom"
+    },
+    "gg_shulker_lime_side": {
+      "textures": "textures/blocks/gg_shulker_lime_side"
+    },
+    "gg_shulker_lime_bottom": {
+      "textures": "textures/blocks/gg_shulker_lime_bottom"
+    },
+    "gg_shulker_pink_side": {
+      "textures": "textures/blocks/gg_shulker_pink_side"
+    },
+    "gg_shulker_pink_bottom": {
+      "textures": "textures/blocks/gg_shulker_pink_bottom"
+    },
+    "gg_shulker_gray_side": {
+      "textures": "textures/blocks/gg_shulker_gray_side"
+    },
+    "gg_shulker_gray_bottom": {
+      "textures": "textures/blocks/gg_shulker_gray_bottom"
+    },
+    "gg_shulker_light_gray_side": {
+      "textures": "textures/blocks/gg_shulker_light_gray_side"
+    },
+    "gg_shulker_light_gray_bottom": {
+      "textures": "textures/blocks/gg_shulker_light_gray_bottom"
+    },
+    "gg_shulker_cyan_side": {
+      "textures": "textures/blocks/gg_shulker_cyan_side"
+    },
+    "gg_shulker_cyan_bottom": {
+      "textures": "textures/blocks/gg_shulker_cyan_bottom"
+    },
+    "gg_shulker_purple_side": {
+      "textures": "textures/blocks/gg_shulker_purple_side"
+    },
+    "gg_shulker_purple_bottom": {
+      "textures": "textures/blocks/gg_shulker_purple_bottom"
+    },
+    "gg_shulker_blue_side": {
+      "textures": "textures/blocks/gg_shulker_blue_side"
+    },
+    "gg_shulker_blue_bottom": {
+      "textures": "textures/blocks/gg_shulker_blue_bottom"
+    },
+    "gg_shulker_brown_side": {
+      "textures": "textures/blocks/gg_shulker_brown_side"
+    },
+    "gg_shulker_brown_bottom": {
+      "textures": "textures/blocks/gg_shulker_brown_bottom"
+    },
+    "gg_shulker_green_side": {
+      "textures": "textures/blocks/gg_shulker_green_side"
+    },
+    "gg_shulker_green_bottom": {
+      "textures": "textures/blocks/gg_shulker_green_bottom"
+    },
+    "gg_shulker_red_side": {
+      "textures": "textures/blocks/gg_shulker_red_side"
+    },
+    "gg_shulker_red_bottom": {
+      "textures": "textures/blocks/gg_shulker_red_bottom"
+    },
+    "gg_shulker_black_side": {
+      "textures": "textures/blocks/gg_shulker_black_side"
+    },
+    "gg_shulker_black_bottom": {
+      "textures": "textures/blocks/gg_shulker_black_bottom"
+    },
+    "gg_shulker_undyed_side": {
+      "textures": "textures/blocks/gg_shulker_undyed_side"
+    },
+    "gg_shulker_undyed_bottom": {
+      "textures": "textures/blocks/gg_shulker_undyed_bottom"
+    },
+    "gg_grass_side_b21": {
+      "textures": "textures/blocks/gg_grass_side_b21"
+    },
+    "gg_grass_side_b22": {
+      "textures": "textures/blocks/gg_grass_side_b22"
+    },
+    "gg_grass_side_b23": {
+      "textures": "textures/blocks/gg_grass_side_b23"
+    },
+    "gg_grass_side_b24": {
+      "textures": "textures/blocks/gg_grass_side_b24"
+    },
+    "gg_grass_snow_side": {
+      "textures": "textures/blocks/gg_grass_snow_side"
+    },
+    "gg_piston_side_cw": {
+      "textures": "textures/blocks/gg_piston_side_cw"
+    },
+    "gg_piston_side_ccw": {
+      "textures": "textures/blocks/gg_piston_side_ccw"
+    },
+    "gg_piston_side_180": {
+      "textures": "textures/blocks/gg_piston_side_180"
+    },
+    "build_allow": {
+      "textures": "textures/blocks/build_allow"
+    },
+    "build_deny": {
+      "textures": "textures/blocks/build_deny"
+    },
+    "gg_rot_top_0a29f181ce772f": {
+      "textures": "textures/blocks/gg_topfix_29345c79901426"
+    },
+    "gg_rot_top_4cd913ff8d2e2e": {
+      "textures": "textures/blocks/gg_topfix_93836da41422fa"
+    },
+    "gg_rot_top_0953fa056eb2b1": {
+      "textures": "textures/blocks/gg_topfix_adafaab64f182b"
+    },
+    "gg_rot_top_6ee916dd5d4099": {
+      "textures": "textures/blocks/gg_topfix_326dfe68c327f6"
+    },
+    "gg_rot_top_027b77b1938a68": {
+      "textures": "textures/blocks/gg_topfix_50ead92ca7c042"
+    },
+    "gg_rot_top_5b13a247bce9fe": {
+      "textures": "textures/blocks/gg_topfix_da0654b485ec7e"
+    },
+    "gg_rot_top_cac484af976eaa": {
+      "textures": "textures/blocks/gg_topfix_be57cfb42412cf"
+    },
+    "gg_rot_top_387ed39a5adb19": {
+      "textures": "textures/blocks/gg_topfix_ca4ea10062d1c9"
+    },
+    "gg_rot_top_4dba0a02786a7c": {
+      "textures": "textures/blocks/gg_topfix_952dab09fc81e1"
+    },
+    "gg_rot_top_f4cb2e5b64ad6f": {
+      "textures": "textures/blocks/gg_topfix_b72776deb46a09"
+    },
+    "gg_rot_top_ccb7792241bf0d": {
+      "textures": "textures/blocks/gg_topfix_f1d9d83ad98ec3"
+    },
+    "gg_rot_top_e48f74f26019ad": {
+      "textures": "textures/blocks/gg_topfix_218bc86f1a16bc"
+    },
+    "gg_rot_top_1c21313742a81b": {
+      "textures": "textures/blocks/gg_topfix_bb8ddadb063aca"
+    },
+    "gg_rot_top_8b8c68e5cde1d3": {
+      "textures": "textures/blocks/gg_topfix_2e32ef05f22016"
+    },
+    "gg_rot_top_75da3f01bf481e": {
+      "textures": "textures/blocks/gg_topfix_1e87ef5c560136"
+    },
+    "gg_rot_top_027dc3c2e34449": {
+      "textures": "textures/blocks/gg_topfix_f79c6ff5023739"
+    },
+    "gg_rot_top_1fd79b6a1e6ea3": {
+      "textures": "textures/blocks/gg_topfix_9452c5c2d80e6e"
+    },
+    "gg_rot_top_aaf76d38c5ee99": {
+      "textures": "textures/blocks/gg_topfix_21cfdc52f14630"
+    },
+    "gg_rot_top_61092374f29b53": {
+      "textures": "textures/blocks/gg_topfix_2a8a1018d90d44"
+    },
+    "gg_rot_top_766a37145df6c1": {
+      "textures": "textures/blocks/gg_topfix_e92e45a2af6606"
+    },
+    "gg_rot_top_3e7861f3bc770d": {
+      "textures": "textures/blocks/gg_topfix_0f9e0f180ccf91"
+    },
+    "gg_rot_top_a83ab3d7280d22": {
+      "textures": "textures/blocks/gg_topfix_75dfcdefc17502"
+    },
+    "gg_rot_top_73108d9dd8a783": {
+      "textures": "textures/blocks/gg_topfix_538a6e3829b428"
+    },
+    "gg_rot_top_20ca778e9e6ce3": {
+      "textures": "textures/blocks/gg_topfix_468a3c5d3916d4"
+    },
+    "gg_rot_top_e0889cb1aa4640": {
+      "textures": "textures/blocks/gg_topfix_fa9e2061356bfb"
+    },
+    "gg_rot_top_2740760e5f5291": {
+      "textures": "textures/blocks/gg_topfix_38b0f86ffb0eab"
+    },
+    "gg_rot_top_12c65ad77c83c2": {
+      "textures": "textures/blocks/gg_topfix_5a8d766c476243"
+    },
+    "gg_rot_top_9d42e5fd547d88": {
+      "textures": "textures/blocks/gg_topfix_7b8eddc8ee1bad"
+    },
+    "gg_rot_top_c87fe8a72e5063": {
+      "textures": "textures/blocks/gg_topfix_d9a15e8541a357"
+    },
+    "gg_rot_top_477229359e0de8": {
+      "textures": "textures/blocks/gg_topfix_83f2b860f4e1be"
+    },
+    "gg_rot_top_138161ad5c2dd2": {
+      "textures": "textures/blocks/gg_topfix_0c865a4c01459e"
+    },
+    "gg_rot_top_1c6a2c91b34ecb": {
+      "textures": "textures/blocks/gg_topfix_e248d0b47ea919"
+    },
+    "gg_rot_top_b20cb1072acfd3": {
+      "textures": "textures/blocks/gg_topfix_648fd15cf8ea87"
+    },
+    "gg_rot_top_d105b35f4c47d6": {
+      "textures": "textures/blocks/gg_topfix_6ca045fc02a89d"
+    },
+    "gg_rot_top_8a448ee539406b": {
+      "textures": "textures/blocks/gg_topfix_6858294522ecb8"
+    },
+    "gg_rot_top_35d0cc07821e7b": {
+      "textures": "textures/blocks/gg_topfix_d25d4d31b40dbe"
+    },
+    "gg_rot_top_53c7b2fb805ca9": {
+      "textures": "textures/blocks/gg_topfix_d57da88c00964e"
+    },
+    "gg_rot_top_efd04bc32ffd7c": {
+      "textures": "textures/blocks/gg_topfix_abd743ac6bac17"
+    },
+    "gg_rot_top_91c227ae3464bd": {
+      "textures": "textures/blocks/gg_topfix_e28a47df7d7f99"
+    },
+    "gg_rot_top_16587c409c55e5": {
+      "textures": "textures/blocks/gg_topfix_f88e3aaae4b192"
+    },
+    "gg_rot_top_e9d911a5c8ac70": {
+      "textures": "textures/blocks/gg_topfix_026facee4414e3"
+    },
+    "gg_rot_top_18469870b2d76b": {
+      "textures": "textures/blocks/gg_topfix_9795b5ec47b353"
+    },
+    "gg_rot_top_a8a38b42cd1e7b": {
+      "textures": "textures/blocks/gg_topfix_0e20d3985c7318"
+    },
+    "gg_rot_top_d2488b5752fe1f": {
+      "textures": "textures/blocks/gg_topfix_b249ec0984e8cc"
+    },
+    "gg_rot_top_cdd6e00108f288": {
+      "textures": [
+        "textures/blocks/gg_topfix_9728fdba3ba027"
+      ]
+    },
+    "gg_rot_top_7a8ab27b9dad24": {
+      "textures": "textures/blocks/gg_topfix_4cde3e020668c1"
+    },
+    "gg_rot_top_60596026268da6": {
+      "textures": "textures/blocks/gg_topfix_0a4147aa395571"
+    },
+    "gg_rot_top_3a188cf5bb06ae": {
+      "textures": "textures/blocks/gg_topfix_65afab3530dd3b"
+    },
+    "gg_rot_top_886160f18e5aa8": {
+      "textures": "textures/blocks/gg_topfix_dd81a0a6ae986a"
+    },
+    "gg_rot_top_e77dc91e04cc03": {
+      "textures": "textures/blocks/gg_topfix_e6d58159f9aa59"
+    },
+    "gg_rot_top_fa79c5d0b6eb20": {
+      "textures": "textures/blocks/gg_topfix_1595a8df06a9dc"
+    },
+    "gg_rot_top_bab11b9dfe9bc9": {
+      "textures": "textures/blocks/gg_topfix_6475cdb2b550d5"
+    },
+    "gg_rot_top_c55ee9b9444a36": {
+      "textures": "textures/blocks/gg_topfix_50bfcd05ae77f3"
+    },
+    "gg_rot_top_bbd92175fc442e": {
+      "textures": [
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_d29ee4246c0252",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff",
+        "textures/blocks/gg_topfix_715aca985c54ff"
+      ]
+    },
+    "gg_rot_top_0a3e15b344e838": {
+      "textures": [
+        "textures/blocks/gg_topfix_293f91456e17e6",
+        "textures/blocks/gg_topfix_293f91456e17e6",
+        "textures/blocks/gg_topfix_293f91456e17e6"
+      ]
+    },
+    "gg_rot_top_ecea5815246943": {
+      "textures": [
+        "textures/blocks/gg_topfix_0cce34f4aeaa51"
+      ]
+    },
+    "gg_rot_top_87989fa5ca7371": {
+      "textures": [
+        "textures/blocks/gg_topfix_f2f2b8db017de3",
+        "textures/blocks/gg_topfix_c84c49c9db66f2",
+        "textures/blocks/gg_topfix_e286bd0bdf22cd"
+      ]
+    },
+    "gg_rot_top_216bb02bee3af9": {
+      "textures": [
+        "textures/blocks/gg_topfix_6142c1efb72e3f",
+        "textures/blocks/gg_topfix_e49f287111d9cd",
+        "textures/blocks/gg_topfix_1dafb0a0bab8c3",
+        "textures/blocks/gg_topfix_50fa24210e7b35"
+      ]
+    },
+    "gg_rot_top_1ccc8d2827c19b": {
+      "textures": [
+        "textures/blocks/gg_topfix_24e5b80f99854f",
+        "textures/blocks/gg_topfix_24e5b80f99854f"
+      ]
+    },
+    "gg_rot_top_cfd857ef42703d": {
+      "textures": [
+        "textures/blocks/gg_topfix_f0346b777097da",
+        "textures/blocks/gg_topfix_f0346b777097da"
+      ]
+    },
+    "gg_rot_top_9dfd2459150377": {
+      "textures": [
+        "textures/blocks/gg_topfix_7788e94ed52318",
+        "textures/blocks/gg_topfix_7788e94ed52318"
+      ]
+    },
+    "gg_rot_top_2d70a975b209ee": {
+      "textures": "textures/blocks/gg_topfix_24e5b80f99854f"
+    },
+    "gg_rot_top_a7eb9e9aa972da": {
+      "textures": "textures/blocks/gg_topfix_24e5b80f99854f"
+    },
+    "gg_rot_top_4d3ef9af7ea476": {
+      "textures": [
+        "textures/blocks/gg_topfix_4f0e900f167b1f",
+        "textures/blocks/gg_topfix_4f0e900f167b1f"
+      ]
+    },
+    "gg_rot_top_e926aa07283fa1": {
+      "textures": [
+        "textures/blocks/gg_topfix_2d5b9c0dcc8105",
+        "textures/blocks/gg_topfix_63274e222340a1",
+        "textures/blocks/gg_topfix_f2085ba2b354b8"
+      ]
+    },
+    "gg_rot_top_85a1e26ce14f51": {
+      "textures": [
+        "textures/blocks/gg_topfix_7847fa821bb4ca",
+        "textures/blocks/gg_topfix_b92adabff16962"
+      ]
+    },
+    "gg_rot_top_e8fb22af70e105": {
+      "textures": "textures/blocks/gg_topfix_d9b33ca8aac180"
+    },
+    "gg_rot_top_f02df3b23ef44e": {
+      "textures": [
+        "textures/blocks/gg_topfix_dc78ee78742b8b",
+        "textures/blocks/gg_topfix_08e4d5f5fe892f",
+        "textures/blocks/gg_topfix_08e4d5f5fe892f",
+        "textures/blocks/gg_topfix_2c5b26be06a294",
+        "textures/blocks/gg_topfix_2c5b26be06a294",
+        "textures/blocks/gg_topfix_dc78ee78742b8b",
+        "textures/blocks/gg_topfix_a7f9f58abd597b",
+        "textures/blocks/gg_topfix_5fd4fb97b36d17",
+        "textures/blocks/gg_topfix_5fd4fb97b36d17",
+        "textures/blocks/gg_topfix_fb35195b1cfa76",
+        "textures/blocks/gg_topfix_fb35195b1cfa76",
+        "textures/blocks/gg_topfix_a7f9f58abd597b"
+      ]
+    },
+    "gg_rot_top_107bbd12b98876": {
+      "textures": "textures/blocks/gg_topfix_058a2ace3da712"
+    },
+    "gg_rot_top_736ce888fa4aaf": {
+      "textures": "textures/blocks/gg_topfix_a9339bc0e05479"
+    },
+    "gg_rot_top_8829d253dfe6a4": {
+      "textures": "textures/blocks/gg_topfix_a63b73ee6c4ac7"
+    },
+    "gg_rot_top_a1ee31c94a3507": {
+      "textures": "textures/blocks/gg_topfix_a6061271b5ee9c"
+    },
+    "gg_rot_top_be8088afa357b8": {
+      "textures": "textures/blocks/gg_topfix_af9683c09b7842"
+    },
+    "gg_rot_top_23e4fe0af41650": {
+      "textures": "textures/blocks/gg_topfix_ddc7a4cef83761"
+    },
+    "gg_rot_top_4771f1118344e4": {
+      "textures": "textures/blocks/gg_topfix_c8c7643e3beb62"
+    },
+    "gg_rot_top_b28bd19cb0fbcb": {
+      "textures": "textures/blocks/gg_topfix_6493a96fa6331c"
+    },
+    "gg_rot_top_226fe5ffd8ce95": {
+      "textures": "textures/blocks/gg_topfix_d9a8c22ac4d9d8"
+    },
+    "gg_rot_top_1deb3bb53f4217": {
+      "textures": "textures/blocks/gg_topfix_fe72152c493227"
+    },
+    "gg_rot_top_a2a56b1e98f6b4": {
+      "textures": "textures/blocks/gg_topfix_4d16f367c089b3"
+    },
+    "gg_rot_top_a382d7d79bb406": {
+      "textures": "textures/blocks/gg_topfix_7817d0031e63cd"
+    },
+    "gg_rot_top_ec923a6580da5b": {
+      "textures": "textures/blocks/gg_topfix_66b92d64ece3ea"
+    },
+    "gg_rot_top_6f6b0d8f7dba73": {
+      "textures": "textures/blocks/gg_topfix_5cd00fc8f55f5d"
+    },
+    "gg_rot_top_d3882336daeb26": {
+      "textures": "textures/blocks/gg_topfix_bc64bad7d91fb0"
+    },
+    "gg_rot_top_15ea446c8119f7": {
+      "textures": "textures/blocks/gg_topfix_93e6ec28bda408"
+    },
+    "gg_rot_top_d58ad5edda3e64": {
+      "textures": "textures/blocks/gg_topfix_27dac516e22392"
+    },
+    "gg_rot_top_44013456fda360": {
+      "textures": "textures/blocks/gg_topfix_8416734f461720"
+    },
+    "gg_rot_top_1b4eb481c78727": {
+      "textures": "textures/blocks/gg_topfix_a78516fb47479f"
+    },
+    "gg_rot_top_0d240b3f292923": {
+      "textures": "textures/blocks/gg_topfix_468e20fa9d2ee3"
+    },
+    "gg_rot_top_131f827b0d4171": {
+      "textures": "textures/blocks/gg_topfix_28dc8fada8c1c9"
+    },
+    "gg_rot_top_3e020308ca5ee9": {
+      "textures": "textures/blocks/gg_topfix_62fb4e2d5104d8"
+    },
+    "gg_rot_top_8963e3bb1f394b": {
+      "textures": [
+        "textures/blocks/gg_topfix_1c92ee9d6ff33d"
+      ]
+    },
+    "gg_rot_top_9d9981757dfcc5": {
+      "textures": [
+        "textures/blocks/gg_topfix_7ada8becf6345c"
+      ]
+    },
+    "gg_rot_top_79d1d5d37e25c9": {
+      "textures": [
+        "textures/blocks/gg_topfix_0b702af026d538",
+        "textures/blocks/gg_topfix_0b702af026d538",
+        "textures/blocks/gg_topfix_0b702af026d538",
+        "textures/blocks/gg_topfix_3c19398e1811fe",
+        "textures/blocks/gg_topfix_24490632fa9c6d",
+        "textures/blocks/gg_topfix_24490632fa9c6d",
+        "textures/blocks/gg_topfix_24490632fa9c6d",
+        "textures/blocks/gg_topfix_61147ce9bb634c"
+      ]
+    },
+    "gg_rot_top_2ec6b02333f1d5": {
+      "textures": "textures/blocks/gg_topfix_a42442ef6c8324"
+    },
+    "gg_rot_top_f02b808c4fad5a": {
+      "textures": "textures/blocks/gg_topfix_a177347f5cb793"
+    },
+    "gg_rot_top_ed6e02f4f0ca0d": {
+      "textures": "textures/blocks/gg_topfix_dc762145797aef"
+    },
+    "gg_rot_top_6d3c7843c26902": {
+      "textures": "textures/blocks/gg_topfix_72e627c1399d1c"
+    },
+    "gg_rot_top_5f8a2caf991080": {
+      "textures": [
+        "textures/blocks/gg_topfix_b24ca89f26bb3d",
+        "textures/blocks/gg_topfix_e06c31e0e21459"
+      ]
+    },
+    "gg_rot_top_7cea5e179e8a43": {
+      "textures": [
+        "textures/blocks/gg_topfix_b4f3cb7af1f9fa",
+        "textures/blocks/gg_topfix_d7ba8f2a281606",
+        "textures/blocks/gg_topfix_d7ba8f2a281606",
+        "textures/blocks/gg_topfix_d7ba8f2a281606",
+        "textures/blocks/gg_topfix_d7ba8f2a281606"
+      ]
+    },
+    "gg_rot_top_f5f21e7ed2271d": {
+      "textures": [
+        "textures/blocks/gg_topfix_e4a6e8e7870383"
+      ]
+    },
+    "gg_rot_top_87a142e97f9661": {
+      "textures": [
+        "textures/blocks/gg_topfix_2b0f1b7bad91f9"
+      ]
+    },
+    "gg_audit_copper_bulb_0": {
+      "textures": "textures/blocks/copper_bulb"
+    },
+    "gg_audit_copper_bulb_3": {
+      "textures": "textures/blocks/copper_bulb_lit"
+    },
+    "gg_audit_copper_bulb_4": {
+      "textures": "textures/blocks/copper_bulb_powered"
+    },
+    "gg_audit_copper_bulb_5": {
+      "textures": "textures/blocks/copper_bulb_lit_powered"
+    },
+    "gg_audit_exposed_copper_bulb_0": {
+      "textures": "textures/blocks/exposed_copper_bulb"
+    },
+    "gg_audit_exposed_copper_bulb_3": {
+      "textures": "textures/blocks/exposed_copper_bulb_lit"
+    },
+    "gg_audit_exposed_copper_bulb_4": {
+      "textures": "textures/blocks/exposed_copper_bulb_powered"
+    },
+    "gg_audit_exposed_copper_bulb_5": {
+      "textures": "textures/blocks/exposed_copper_bulb_lit_powered"
+    },
+    "gg_audit_weathered_copper_bulb_0": {
+      "textures": "textures/blocks/weathered_copper_bulb"
+    },
+    "gg_audit_weathered_copper_bulb_3": {
+      "textures": "textures/blocks/weathered_copper_bulb_lit"
+    },
+    "gg_audit_weathered_copper_bulb_4": {
+      "textures": "textures/blocks/weathered_copper_bulb_powered"
+    },
+    "gg_audit_weathered_copper_bulb_5": {
+      "textures": "textures/blocks/weathered_copper_bulb_lit_powered"
+    },
+    "gg_audit_oxidized_copper_bulb_0": {
+      "textures": "textures/blocks/oxidized_copper_bulb"
+    },
+    "gg_audit_oxidized_copper_bulb_3": {
+      "textures": "textures/blocks/oxidized_copper_bulb_lit"
+    },
+    "gg_audit_oxidized_copper_bulb_4": {
+      "textures": "textures/blocks/oxidized_copper_bulb_powered"
+    },
+    "gg_audit_oxidized_copper_bulb_5": {
+      "textures": "textures/blocks/oxidized_copper_bulb_lit_powered"
+    },
+    "gg_state_mushroom_block_inside": {
+      "textures": "textures/blocks/mushroom_block_inside"
+    },
+    "gg_state_mushroom_block_skin_brown": {
+      "textures": "textures/blocks/mushroom_block_skin_brown"
+    },
+    "gg_state_mushroom_block_skin_red": {
+      "textures": "textures/blocks/mushroom_block_skin_red"
+    },
+    "gg_state_mushroom_block_skin_stem": {
+      "textures": "textures/blocks/mushroom_block_skin_stem"
+    },
+    "gg_observer_back_powered": {
+      "textures": "textures/blocks/observer_back_lit"
+    },
+    "gg_bee_nest_honey": {
+      "textures": "textures/blocks/bee_nest_front_honey"
+    },
+    "gg_beehive_honey": {
+      "textures": "textures/blocks/beehive_front_honey"
+    },
+    "gg_crafter_crafter_bottom_0": {
+      "textures": "textures/blocks/crafter_bottom"
+    },
+    "gg_crafter_crafter_bottom_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_bottom_90"
+    },
+    "gg_crafter_crafter_bottom_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_bottom_180"
+    },
+    "gg_crafter_crafter_bottom_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_bottom_270"
+    },
+    "gg_crafter_crafter_east_0": {
+      "textures": "textures/blocks/crafter_east"
+    },
+    "gg_crafter_crafter_east_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_90"
+    },
+    "gg_crafter_crafter_east_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_180"
+    },
+    "gg_crafter_crafter_east_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_270"
+    },
+    "gg_crafter_crafter_east_crafting_0": {
+      "textures": "textures/blocks/crafter_east_crafting"
+    },
+    "gg_crafter_crafter_east_crafting_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_crafting_90"
+    },
+    "gg_crafter_crafter_east_crafting_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_crafting_180"
+    },
+    "gg_crafter_crafter_east_crafting_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_crafting_270"
+    },
+    "gg_crafter_crafter_east_triggered_0": {
+      "textures": "textures/blocks/crafter_east_triggered"
+    },
+    "gg_crafter_crafter_east_triggered_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_triggered_90"
+    },
+    "gg_crafter_crafter_east_triggered_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_triggered_180"
+    },
+    "gg_crafter_crafter_east_triggered_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_east_triggered_270"
+    },
+    "gg_crafter_crafter_north_0": {
+      "textures": "textures/blocks/crafter_north"
+    },
+    "gg_crafter_crafter_north_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_north_90"
+    },
+    "gg_crafter_crafter_north_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_north_180"
+    },
+    "gg_crafter_crafter_north_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_north_270"
+    },
+    "gg_crafter_crafter_north_crafting_0": {
+      "textures": "textures/blocks/crafter_north_crafting"
+    },
+    "gg_crafter_crafter_north_crafting_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_north_crafting_90"
+    },
+    "gg_crafter_crafter_north_crafting_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_north_crafting_180"
+    },
+    "gg_crafter_crafter_north_crafting_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_north_crafting_270"
+    },
+    "gg_crafter_crafter_south_0": {
+      "textures": "textures/blocks/crafter_south"
+    },
+    "gg_crafter_crafter_south_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_south_90"
+    },
+    "gg_crafter_crafter_south_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_south_180"
+    },
+    "gg_crafter_crafter_south_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_south_270"
+    },
+    "gg_crafter_crafter_south_triggered_0": {
+      "textures": "textures/blocks/crafter_south_triggered"
+    },
+    "gg_crafter_crafter_south_triggered_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_south_triggered_90"
+    },
+    "gg_crafter_crafter_south_triggered_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_south_triggered_180"
+    },
+    "gg_crafter_crafter_south_triggered_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_south_triggered_270"
+    },
+    "gg_crafter_crafter_top_0": {
+      "textures": "textures/blocks/crafter_top"
+    },
+    "gg_crafter_crafter_top_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_90"
+    },
+    "gg_crafter_crafter_top_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_180"
+    },
+    "gg_crafter_crafter_top_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_270"
+    },
+    "gg_crafter_crafter_top_crafting_0": {
+      "textures": "textures/blocks/crafter_top_crafting"
+    },
+    "gg_crafter_crafter_top_crafting_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_crafting_90"
+    },
+    "gg_crafter_crafter_top_crafting_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_crafting_180"
+    },
+    "gg_crafter_crafter_top_crafting_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_crafting_270"
+    },
+    "gg_crafter_crafter_top_triggered_0": {
+      "textures": "textures/blocks/crafter_top_triggered"
+    },
+    "gg_crafter_crafter_top_triggered_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_triggered_90"
+    },
+    "gg_crafter_crafter_top_triggered_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_triggered_180"
+    },
+    "gg_crafter_crafter_top_triggered_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_top_triggered_270"
+    },
+    "gg_crafter_crafter_west_0": {
+      "textures": "textures/blocks/crafter_west"
+    },
+    "gg_crafter_crafter_west_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_90"
+    },
+    "gg_crafter_crafter_west_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_180"
+    },
+    "gg_crafter_crafter_west_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_270"
+    },
+    "gg_crafter_crafter_west_crafting_0": {
+      "textures": "textures/blocks/crafter_west_crafting"
+    },
+    "gg_crafter_crafter_west_crafting_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_crafting_90"
+    },
+    "gg_crafter_crafter_west_crafting_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_crafting_180"
+    },
+    "gg_crafter_crafter_west_crafting_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_crafting_270"
+    },
+    "gg_crafter_crafter_west_triggered_0": {
+      "textures": "textures/blocks/crafter_west_triggered"
+    },
+    "gg_crafter_crafter_west_triggered_90": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_triggered_90"
+    },
+    "gg_crafter_crafter_west_triggered_180": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_triggered_180"
+    },
+    "gg_crafter_crafter_west_triggered_270": {
+      "textures": "textures/blocks/gg_crafter_crafter_west_triggered_270"
+    },
+    "gg_anchor_side_0": {
+      "textures": "textures/blocks/respawn_anchor_side0"
+    },
+    "gg_anchor_top_0": {
+      "textures": "textures/blocks/respawn_anchor_top_off"
+    },
+    "gg_anchor_top_rot_0": {
+      "textures": "textures/blocks/gg_topfix_b4f3cb7af1f9fa"
+    },
+    "gg_anchor_side_1": {
+      "textures": "textures/blocks/respawn_anchor_side1"
+    },
+    "gg_anchor_top_1": {
+      "textures": "textures/blocks/respawn_anchor_top"
+    },
+    "gg_anchor_top_rot_1": {
+      "textures": "textures/blocks/gg_topfix_d7ba8f2a281606"
+    },
+    "gg_anchor_side_2": {
+      "textures": "textures/blocks/respawn_anchor_side2"
+    },
+    "gg_anchor_top_2": {
+      "textures": "textures/blocks/respawn_anchor_top"
+    },
+    "gg_anchor_top_rot_2": {
+      "textures": "textures/blocks/gg_topfix_d7ba8f2a281606"
+    },
+    "gg_anchor_side_3": {
+      "textures": "textures/blocks/respawn_anchor_side3"
+    },
+    "gg_anchor_top_3": {
+      "textures": "textures/blocks/respawn_anchor_top"
+    },
+    "gg_anchor_top_rot_3": {
+      "textures": "textures/blocks/gg_topfix_d7ba8f2a281606"
+    },
+    "gg_anchor_side_4": {
+      "textures": "textures/blocks/respawn_anchor_side4"
+    },
+    "gg_anchor_top_4": {
+      "textures": "textures/blocks/respawn_anchor_top"
+    },
+    "gg_anchor_top_rot_4": {
+      "textures": "textures/blocks/gg_topfix_d7ba8f2a281606"
+    },
+    "gg_bookcase_mask_01": {
+      "textures": "textures/blocks/gg_bookcase_mask_01"
+    },
+    "gg_bookcase_mask_02": {
+      "textures": "textures/blocks/gg_bookcase_mask_02"
+    },
+    "gg_bookcase_mask_03": {
+      "textures": "textures/blocks/gg_bookcase_mask_03"
+    },
+    "gg_bookcase_mask_04": {
+      "textures": "textures/blocks/gg_bookcase_mask_04"
+    },
+    "gg_bookcase_mask_05": {
+      "textures": "textures/blocks/gg_bookcase_mask_05"
+    },
+    "gg_bookcase_mask_06": {
+      "textures": "textures/blocks/gg_bookcase_mask_06"
+    },
+    "gg_bookcase_mask_07": {
+      "textures": "textures/blocks/gg_bookcase_mask_07"
+    },
+    "gg_bookcase_mask_08": {
+      "textures": "textures/blocks/gg_bookcase_mask_08"
+    },
+    "gg_bookcase_mask_09": {
+      "textures": "textures/blocks/gg_bookcase_mask_09"
+    },
+    "gg_bookcase_mask_10": {
+      "textures": "textures/blocks/gg_bookcase_mask_10"
+    },
+    "gg_bookcase_mask_11": {
+      "textures": "textures/blocks/gg_bookcase_mask_11"
+    },
+    "gg_bookcase_mask_12": {
+      "textures": "textures/blocks/gg_bookcase_mask_12"
+    },
+    "gg_bookcase_mask_13": {
+      "textures": "textures/blocks/gg_bookcase_mask_13"
+    },
+    "gg_bookcase_mask_14": {
+      "textures": "textures/blocks/gg_bookcase_mask_14"
+    },
+    "gg_bookcase_mask_15": {
+      "textures": "textures/blocks/gg_bookcase_mask_15"
+    },
+    "gg_bookcase_mask_16": {
+      "textures": "textures/blocks/gg_bookcase_mask_16"
+    },
+    "gg_bookcase_mask_17": {
+      "textures": "textures/blocks/gg_bookcase_mask_17"
+    },
+    "gg_bookcase_mask_18": {
+      "textures": "textures/blocks/gg_bookcase_mask_18"
+    },
+    "gg_bookcase_mask_19": {
+      "textures": "textures/blocks/gg_bookcase_mask_19"
+    },
+    "gg_bookcase_mask_20": {
+      "textures": "textures/blocks/gg_bookcase_mask_20"
+    },
+    "gg_bookcase_mask_21": {
+      "textures": "textures/blocks/gg_bookcase_mask_21"
+    },
+    "gg_bookcase_mask_22": {
+      "textures": "textures/blocks/gg_bookcase_mask_22"
+    },
+    "gg_bookcase_mask_23": {
+      "textures": "textures/blocks/gg_bookcase_mask_23"
+    },
+    "gg_bookcase_mask_24": {
+      "textures": "textures/blocks/gg_bookcase_mask_24"
+    },
+    "gg_bookcase_mask_25": {
+      "textures": "textures/blocks/gg_bookcase_mask_25"
+    },
+    "gg_bookcase_mask_26": {
+      "textures": "textures/blocks/gg_bookcase_mask_26"
+    },
+    "gg_bookcase_mask_27": {
+      "textures": "textures/blocks/gg_bookcase_mask_27"
+    },
+    "gg_bookcase_mask_28": {
+      "textures": "textures/blocks/gg_bookcase_mask_28"
+    },
+    "gg_bookcase_mask_29": {
+      "textures": "textures/blocks/gg_bookcase_mask_29"
+    },
+    "gg_bookcase_mask_30": {
+      "textures": "textures/blocks/gg_bookcase_mask_30"
+    },
+    "gg_bookcase_mask_31": {
+      "textures": "textures/blocks/gg_bookcase_mask_31"
+    },
+    "gg_bookcase_mask_32": {
+      "textures": "textures/blocks/gg_bookcase_mask_32"
+    },
+    "gg_bookcase_mask_33": {
+      "textures": "textures/blocks/gg_bookcase_mask_33"
+    },
+    "gg_bookcase_mask_34": {
+      "textures": "textures/blocks/gg_bookcase_mask_34"
+    },
+    "gg_bookcase_mask_35": {
+      "textures": "textures/blocks/gg_bookcase_mask_35"
+    },
+    "gg_bookcase_mask_36": {
+      "textures": "textures/blocks/gg_bookcase_mask_36"
+    },
+    "gg_bookcase_mask_37": {
+      "textures": "textures/blocks/gg_bookcase_mask_37"
+    },
+    "gg_bookcase_mask_38": {
+      "textures": "textures/blocks/gg_bookcase_mask_38"
+    },
+    "gg_bookcase_mask_39": {
+      "textures": "textures/blocks/gg_bookcase_mask_39"
+    },
+    "gg_bookcase_mask_40": {
+      "textures": "textures/blocks/gg_bookcase_mask_40"
+    },
+    "gg_bookcase_mask_41": {
+      "textures": "textures/blocks/gg_bookcase_mask_41"
+    },
+    "gg_bookcase_mask_42": {
+      "textures": "textures/blocks/gg_bookcase_mask_42"
+    },
+    "gg_bookcase_mask_43": {
+      "textures": "textures/blocks/gg_bookcase_mask_43"
+    },
+    "gg_bookcase_mask_44": {
+      "textures": "textures/blocks/gg_bookcase_mask_44"
+    },
+    "gg_bookcase_mask_45": {
+      "textures": "textures/blocks/gg_bookcase_mask_45"
+    },
+    "gg_bookcase_mask_46": {
+      "textures": "textures/blocks/gg_bookcase_mask_46"
+    },
+    "gg_bookcase_mask_47": {
+      "textures": "textures/blocks/gg_bookcase_mask_47"
+    },
+    "gg_bookcase_mask_48": {
+      "textures": "textures/blocks/gg_bookcase_mask_48"
+    },
+    "gg_bookcase_mask_49": {
+      "textures": "textures/blocks/gg_bookcase_mask_49"
+    },
+    "gg_bookcase_mask_50": {
+      "textures": "textures/blocks/gg_bookcase_mask_50"
+    },
+    "gg_bookcase_mask_51": {
+      "textures": "textures/blocks/gg_bookcase_mask_51"
+    },
+    "gg_bookcase_mask_52": {
+      "textures": "textures/blocks/gg_bookcase_mask_52"
+    },
+    "gg_bookcase_mask_53": {
+      "textures": "textures/blocks/gg_bookcase_mask_53"
+    },
+    "gg_bookcase_mask_54": {
+      "textures": "textures/blocks/gg_bookcase_mask_54"
+    },
+    "gg_bookcase_mask_55": {
+      "textures": "textures/blocks/gg_bookcase_mask_55"
+    },
+    "gg_bookcase_mask_56": {
+      "textures": "textures/blocks/gg_bookcase_mask_56"
+    },
+    "gg_bookcase_mask_57": {
+      "textures": "textures/blocks/gg_bookcase_mask_57"
+    },
+    "gg_bookcase_mask_58": {
+      "textures": "textures/blocks/gg_bookcase_mask_58"
+    },
+    "gg_bookcase_mask_59": {
+      "textures": "textures/blocks/gg_bookcase_mask_59"
+    },
+    "gg_bookcase_mask_60": {
+      "textures": "textures/blocks/gg_bookcase_mask_60"
+    },
+    "gg_bookcase_mask_61": {
+      "textures": "textures/blocks/gg_bookcase_mask_61"
+    },
+    "gg_bookcase_mask_62": {
+      "textures": "textures/blocks/gg_bookcase_mask_62"
+    },
+    "gg_bookcase_mask_63": {
+      "textures": "textures/blocks/gg_bookcase_mask_63"
+    },
+    "gg_vault_front_0": {
+      "textures": "textures/blocks/vault_front_off"
+    },
+    "gg_vault_side_0": {
+      "textures": "textures/blocks/vault_side_off"
+    },
+    "gg_vault_top_0": {
+      "textures": "textures/blocks/vault_top"
+    },
+    "gg_vault_top_rot_0": {
+      "textures": "textures/blocks/gg_vault_top_rot_0"
+    },
+    "gg_vault_bottom_0": {
+      "textures": "textures/blocks/vault_bottom"
+    },
+    "gg_vault_front_1": {
+      "textures": "textures/blocks/vault_front_on"
+    },
+    "gg_vault_side_1": {
+      "textures": "textures/blocks/vault_side_on"
+    },
+    "gg_vault_top_1": {
+      "textures": "textures/blocks/vault_top"
+    },
+    "gg_vault_top_rot_1": {
+      "textures": "textures/blocks/gg_vault_top_rot_1"
+    },
+    "gg_vault_bottom_1": {
+      "textures": "textures/blocks/vault_bottom"
+    },
+    "gg_vault_front_2": {
+      "textures": "textures/blocks/vault_front_ejecting"
+    },
+    "gg_vault_side_2": {
+      "textures": "textures/blocks/vault_side_on"
+    },
+    "gg_vault_top_2": {
+      "textures": "textures/blocks/vault_top"
+    },
+    "gg_vault_top_rot_2": {
+      "textures": "textures/blocks/gg_vault_top_rot_2"
+    },
+    "gg_vault_bottom_2": {
+      "textures": "textures/blocks/vault_bottom"
+    },
+    "gg_vault_front_3": {
+      "textures": "textures/blocks/vault_front_ejecting"
+    },
+    "gg_vault_side_3": {
+      "textures": "textures/blocks/vault_side_on"
+    },
+    "gg_vault_top_3": {
+      "textures": "textures/blocks/vault_top_ejecting"
+    },
+    "gg_vault_top_rot_3": {
+      "textures": "textures/blocks/gg_vault_top_rot_3"
+    },
+    "gg_vault_bottom_3": {
+      "textures": "textures/blocks/vault_bottom"
+    },
+    "gg_vault_front_4": {
+      "textures": "textures/blocks/vault_front_off_ominous"
+    },
+    "gg_vault_side_4": {
+      "textures": "textures/blocks/vault_side_off_ominous"
+    },
+    "gg_vault_top_4": {
+      "textures": "textures/blocks/vault_top_ominous"
+    },
+    "gg_vault_top_rot_4": {
+      "textures": "textures/blocks/gg_vault_top_rot_4"
+    },
+    "gg_vault_bottom_4": {
+      "textures": "textures/blocks/vault_bottom_ominous"
+    },
+    "gg_vault_front_5": {
+      "textures": "textures/blocks/vault_front_on_ominous"
+    },
+    "gg_vault_side_5": {
+      "textures": "textures/blocks/vault_side_on_ominous"
+    },
+    "gg_vault_top_5": {
+      "textures": "textures/blocks/vault_top_ominous"
+    },
+    "gg_vault_top_rot_5": {
+      "textures": "textures/blocks/gg_vault_top_rot_5"
+    },
+    "gg_vault_bottom_5": {
+      "textures": "textures/blocks/vault_bottom_ominous"
+    },
+    "gg_vault_front_6": {
+      "textures": "textures/blocks/vault_front_ejecting_ominous"
+    },
+    "gg_vault_side_6": {
+      "textures": "textures/blocks/vault_side_on_ominous"
+    },
+    "gg_vault_top_6": {
+      "textures": "textures/blocks/vault_top_ominous"
+    },
+    "gg_vault_top_rot_6": {
+      "textures": "textures/blocks/gg_vault_top_rot_6"
+    },
+    "gg_vault_bottom_6": {
+      "textures": "textures/blocks/vault_bottom_ominous"
+    },
+    "gg_vault_front_7": {
+      "textures": "textures/blocks/vault_front_ejecting_ominous"
+    },
+    "gg_vault_side_7": {
+      "textures": "textures/blocks/vault_side_on_ominous"
+    },
+    "gg_vault_top_7": {
+      "textures": "textures/blocks/vault_top_ejecting_ominous"
+    },
+    "gg_vault_top_rot_7": {
+      "textures": "textures/blocks/gg_vault_top_rot_7"
+    },
+    "gg_vault_bottom_7": {
+      "textures": "textures/blocks/vault_bottom_ominous"
+    },
+    "gg_glazed_334_90": {
+      "textures": "textures/blocks/gg_glazed_334_90"
+    },
+    "gg_glazed_322_90": {
+      "textures": "textures/blocks/gg_glazed_322_90"
+    },
+    "gg_glazed_332_90": {
+      "textures": "textures/blocks/gg_glazed_332_90"
+    },
+    "gg_glazed_324_90": {
+      "textures": "textures/blocks/gg_glazed_324_90"
+    },
+    "gg_glazed_322_180": {
+      "textures": "textures/blocks/gg_glazed_322_180"
+    },
+    "gg_glazed_332_180": {
+      "textures": "textures/blocks/gg_glazed_332_180"
+    },
+    "gg_glazed_334_180": {
+      "textures": "textures/blocks/gg_glazed_334_180"
+    },
+    "gg_glazed_324_180": {
+      "textures": "textures/blocks/gg_glazed_324_180"
+    },
+    "gg_glazed_332_270": {
+      "textures": "textures/blocks/gg_glazed_332_270"
+    },
+    "gg_glazed_322_270": {
+      "textures": "textures/blocks/gg_glazed_322_270"
+    },
+    "gg_glazed_334_270": {
+      "textures": "textures/blocks/gg_glazed_334_270"
+    },
+    "gg_glazed_324_270": {
+      "textures": "textures/blocks/gg_glazed_324_270"
+    },
+    "gg_glazed_328_90": {
+      "textures": "textures/blocks/gg_glazed_328_90"
+    },
+    "gg_glazed_325_90": {
+      "textures": "textures/blocks/gg_glazed_325_90"
+    },
+    "gg_glazed_328_180": {
+      "textures": "textures/blocks/gg_glazed_328_180"
+    },
+    "gg_glazed_328_270": {
+      "textures": "textures/blocks/gg_glazed_328_270"
+    },
+    "gg_glazed_325_180": {
+      "textures": "textures/blocks/gg_glazed_325_180"
+    },
+    "gg_glazed_329_90": {
+      "textures": "textures/blocks/gg_glazed_329_90"
+    },
+    "gg_glazed_329_180": {
+      "textures": "textures/blocks/gg_glazed_329_180"
+    },
+    "gg_glazed_329_270": {
+      "textures": "textures/blocks/gg_glazed_329_270"
+    },
+    "gg_glazed_325_270": {
+      "textures": "textures/blocks/gg_glazed_325_270"
+    },
+    "gg_glazed_321_90": {
+      "textures": "textures/blocks/gg_glazed_321_90"
+    },
+    "gg_glazed_321_180": {
+      "textures": "textures/blocks/gg_glazed_321_180"
+    },
+    "gg_glazed_321_270": {
+      "textures": "textures/blocks/gg_glazed_321_270"
+    },
+    "gg_glazed_320_90": {
+      "textures": "textures/blocks/gg_glazed_320_90"
+    },
+    "gg_glazed_323_90": {
+      "textures": "textures/blocks/gg_glazed_323_90"
+    },
+    "gg_glazed_335_90": {
+      "textures": "textures/blocks/gg_glazed_335_90"
+    },
+    "gg_glazed_320_180": {
+      "textures": "textures/blocks/gg_glazed_320_180"
+    },
+    "gg_glazed_335_180": {
+      "textures": "textures/blocks/gg_glazed_335_180"
+    },
+    "gg_glazed_323_180": {
+      "textures": "textures/blocks/gg_glazed_323_180"
+    },
+    "gg_glazed_320_270": {
+      "textures": "textures/blocks/gg_glazed_320_270"
+    },
+    "gg_glazed_335_270": {
+      "textures": "textures/blocks/gg_glazed_335_270"
+    },
+    "gg_glazed_323_270": {
+      "textures": "textures/blocks/gg_glazed_323_270"
+    },
+    "gg_glazed_331_90": {
+      "textures": "textures/blocks/gg_glazed_331_90"
+    },
+    "gg_glazed_331_180": {
+      "textures": "textures/blocks/gg_glazed_331_180"
+    },
+    "gg_glazed_331_270": {
+      "textures": "textures/blocks/gg_glazed_331_270"
+    },
+    "gg_glazed_330_90": {
+      "textures": "textures/blocks/gg_glazed_330_90"
+    },
+    "gg_glazed_330_180": {
+      "textures": "textures/blocks/gg_glazed_330_180"
+    },
+    "gg_glazed_330_270": {
+      "textures": "textures/blocks/gg_glazed_330_270"
+    },
+    "gg_glazed_326_90": {
+      "textures": "textures/blocks/gg_glazed_326_90"
+    },
+    "gg_glazed_326_180": {
+      "textures": "textures/blocks/gg_glazed_326_180"
+    },
+    "gg_glazed_326_270": {
+      "textures": "textures/blocks/gg_glazed_326_270"
+    },
+    "gg_glazed_327_90": {
+      "textures": "textures/blocks/gg_glazed_327_90"
+    },
+    "gg_glazed_327_180": {
+      "textures": "textures/blocks/gg_glazed_327_180"
+    },
+    "gg_glazed_327_270": {
+      "textures": "textures/blocks/gg_glazed_327_270"
+    },
+    "gg_glazed_333_90": {
+      "textures": "textures/blocks/gg_glazed_333_90"
+    },
+    "gg_glazed_333_180": {
+      "textures": "textures/blocks/gg_glazed_333_180"
+    },
+    "gg_glazed_333_270": {
+      "textures": "textures/blocks/gg_glazed_333_270"
+    },
+    "barrel_top_open": {
+      "textures": "textures/blocks/barrel_top_open"
+    },
+    "frosted_ice_0": {
+      "textures": "textures/blocks/frosted_ice_0"
+    },
+    "frosted_ice_1": {
+      "textures": "textures/blocks/frosted_ice_1"
+    },
+    "frosted_ice_2": {
+      "textures": "textures/blocks/frosted_ice_2"
+    },
+    "frosted_ice_3": {
+      "textures": "textures/blocks/frosted_ice_3"
+    },
+    "suspicious_sand_1": {
+      "textures": "textures/blocks/suspicious_sand_1"
+    },
+    "suspicious_sand_2": {
+      "textures": "textures/blocks/suspicious_sand_2"
+    },
+    "suspicious_sand_3": {
+      "textures": "textures/blocks/suspicious_sand_3"
+    },
+    "suspicious_gravel_1": {
+      "textures": "textures/blocks/suspicious_gravel_1"
+    },
+    "suspicious_gravel_2": {
+      "textures": "textures/blocks/suspicious_gravel_2"
+    },
+    "suspicious_gravel_3": {
+      "textures": "textures/blocks/suspicious_gravel_3"
+    },
+    "sculk_catalyst_side_bloom": {
+      "textures": "textures/blocks/sculk_catalyst_side_bloom"
+    },
+    "sculk_catalyst_top_bloom": {
+      "textures": "textures/blocks/sculk_catalyst_top_bloom"
+    },
+    "creaking_heart_side_active": {
+      "textures": "textures/blocks/creaking_heart_side_active"
+    },
+    "creaking_heart_side_dormant": {
+      "textures": "textures/blocks/creaking_heart_side_dormant"
+    },
+    "creaking_heart_side_inactive": {
+      "textures": "textures/blocks/creaking_heart_side_inactive"
+    },
+    "creaking_heart_top_active": {
+      "textures": "textures/blocks/creaking_heart_top_active"
+    },
+    "creaking_heart_top_dormant": {
+      "textures": "textures/blocks/creaking_heart_top_dormant"
+    },
+    "creaking_heart_top_inactive": {
+      "textures": "textures/blocks/creaking_heart_top_inactive"
+    },
+    "structure_block_corner": {
+      "textures": "textures/blocks/structure_block_corner"
+    },
+    "structure_block_data": {
+      "textures": "textures/blocks/structure_block_data"
+    },
+    "structure_block_export": {
+      "textures": "textures/blocks/structure_block_export"
+    },
+    "structure_block_load": {
+      "textures": "textures/blocks/structure_block_load"
+    },
+    "structure_block_save": {
+      "textures": "textures/blocks/structure_block_save"
+    },
+    "trial_spawner_top_open": {
+      "textures": "textures/blocks/trial_spawner_top_open"
+    },
+    "trial_spawner_side_active": {
+      "textures": "textures/blocks/trial_spawner_side_active"
+    },
+    "trial_spawner_side_inactive": {
+      "textures": "textures/blocks/trial_spawner_side_inactive"
+    },
+    "trial_spawner_side_active_ominous": {
+      "textures": "textures/blocks/trial_spawner_side_active_ominous"
+    },
+    "trial_spawner_side_inactive_ominous": {
+      "textures": "textures/blocks/trial_spawner_side_inactive_ominous"
+    },
+    "trial_spawner_top_active": {
+      "textures": "textures/blocks/trial_spawner_top_active"
+    },
+    "trial_spawner_top_active_ominous": {
+      "textures": "textures/blocks/trial_spawner_top_active_ominous"
+    },
+    "trial_spawner_top_inactive": {
+      "textures": "textures/blocks/trial_spawner_top_inactive"
+    },
+    "trial_spawner_top_inactive_ominous": {
+      "textures": "textures/blocks/trial_spawner_top_inactive_ominous"
+    },
+    "trial_spawner_top_ejecting_reward": {
+      "textures": "textures/blocks/trial_spawner_top_ejecting_reward"
+    },
+    "trial_spawner_top_ejecting_reward_ominous": {
+      "textures": "textures/blocks/trial_spawner_top_ejecting_reward_ominous"
+    },
+    "command_block_conditional": {
+      "textures": "textures/blocks/command_block_conditional"
+    }
+  }
+}
