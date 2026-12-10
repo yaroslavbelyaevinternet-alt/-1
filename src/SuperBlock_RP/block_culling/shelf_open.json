@@ -1,0 +1,130 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block_culling_rules": {
+    "description": {
+      "identifier": "gg:culling.shelf_open"
+    },
+    "rules": [
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "down",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 0,
+          "face": "down"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "east",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 0,
+          "face": "east"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "up",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 0,
+          "face": "up"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "west",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 0,
+          "face": "west"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "down",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 1,
+          "face": "down"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "east",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 1,
+          "face": "east"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "north",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 1,
+          "face": "north"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "west",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 1,
+          "face": "west"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "east",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 2,
+          "face": "east"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "north",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 2,
+          "face": "north"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "up",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 2,
+          "face": "up"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "west",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 2,
+          "face": "west"
+        }
+      }
+    ]
+  }
+}

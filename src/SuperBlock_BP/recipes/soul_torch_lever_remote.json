@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "gg:soul_torch_lever_remote"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "gg:soul_torch_lever"
+      },
+      {
+        "item": "minecraft:copper_ingot"
+      },
+      {
+        "item": "minecraft:redstone"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "gg:soul_torch_lever"
+      }
+    ],
+    "result": {
+      "item": "gg:soul_torch_lever_remote",
+      "count": 1
+    }
+  }
+}

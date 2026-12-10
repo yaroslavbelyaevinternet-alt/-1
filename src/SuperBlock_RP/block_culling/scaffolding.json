@@ -1,0 +1,180 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block_culling_rules": {
+    "description": {
+      "identifier": "gg:culling.scaffolding"
+    },
+    "rules": [
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "up",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 0,
+          "face": "up"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "down",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 1,
+          "face": "down"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "north",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 1,
+          "face": "north"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "west",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 1,
+          "face": "west"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "down",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 2,
+          "face": "down"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "south",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 2,
+          "face": "south"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "west",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 2,
+          "face": "west"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "down",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 3,
+          "face": "down"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "east",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 3,
+          "face": "east"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "south",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 3,
+          "face": "south"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "down",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 4,
+          "face": "down"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "east",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 4,
+          "face": "east"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "north",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 4,
+          "face": "north"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "north",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 5,
+          "face": "north"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "south",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 6,
+          "face": "south"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "east",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 7,
+          "face": "east"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "west",
+        "geometry_part": {
+          "bone": "block",
+          "cube": 8,
+          "face": "west"
+        }
+      }
+    ]
+  }
+}
