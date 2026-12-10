@@ -185,7 +185,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "west": {
                   "uv": [
@@ -196,7 +196,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "up": {
                   "uv": [
@@ -207,7 +207,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 },
                 "down": {
                   "uv": [
@@ -218,7 +218,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -304,7 +304,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "east": {
                   "uv": [
@@ -337,7 +337,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 },
                 "down": {
                   "uv": [
@@ -348,7 +348,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -575,7 +575,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "west": {
                   "uv": [
@@ -586,7 +586,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "up": {
                   "uv": [
@@ -597,7 +597,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 },
                 "down": {
                   "uv": [
@@ -608,7 +608,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -694,7 +694,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "east": {
                   "uv": [
@@ -727,7 +727,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 },
                 "down": {
                   "uv": [
@@ -738,7 +738,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -976,7 +976,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "up": {
                   "uv": [
@@ -987,7 +987,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 },
                 "down": {
                   "uv": [
@@ -998,7 +998,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -1084,7 +1084,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "south": {
                   "uv": [
@@ -1095,7 +1095,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "west": {
                   "uv": [
@@ -1117,7 +1117,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 },
                 "down": {
                   "uv": [
@@ -1128,7 +1128,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -1366,7 +1366,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "up": {
                   "uv": [
@@ -1377,7 +1377,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 },
                 "down": {
                   "uv": [
@@ -1388,7 +1388,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -1474,7 +1474,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "south": {
                   "uv": [
@@ -1485,7 +1485,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "east": {
                   "uv": [
@@ -1507,7 +1507,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 },
                 "down": {
                   "uv": [
@@ -1518,7 +1518,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -1756,7 +1756,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "west": {
                   "uv": [
@@ -1767,7 +1767,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "down": {
                   "uv": [
@@ -1778,7 +1778,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -1864,7 +1864,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "south": {
                   "uv": [
@@ -1875,7 +1875,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "east": {
                   "uv": [
@@ -1908,7 +1908,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -2146,7 +2146,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "west": {
                   "uv": [
@@ -2157,7 +2157,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "up": {
                   "uv": [
@@ -2168,7 +2168,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 }
               }
             }
@@ -2254,7 +2254,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 },
                 "south": {
                   "uv": [
@@ -2265,7 +2265,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 },
                 "east": {
                   "uv": [
@@ -2298,7 +2298,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 }
               }
             }
@@ -2644,7 +2644,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 }
               }
             }
@@ -3034,7 +3034,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 }
               }
             }
@@ -3294,7 +3294,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "bottom"
+                  "material_instance": "*"
                 }
               }
             }
@@ -3684,7 +3684,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "top"
+                  "material_instance": "*"
                 }
               }
             }
@@ -4074,7 +4074,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 }
               }
             }
@@ -4204,7 +4204,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "top"
                 }
               }
             }
@@ -4464,7 +4464,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }
@@ -4594,7 +4594,7 @@
                     16,
                     16
                   ],
-                  "material_instance": "*"
+                  "material_instance": "bottom"
                 }
               }
             }

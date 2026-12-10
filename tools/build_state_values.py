@@ -1,6 +1,6 @@
 """Enrich tools/data/blockdb.json with authoritative vanilla state value lists.
 
-Source of truth (ships with the game build we target, v1.26.60.5):
+Source of truth (ships with the game build we target, v1.26.70.3):
   metadata/vanilladata_modules/mojang-blocks.json -> "block_properties"
 
 That module lists every vanilla block state and *every* legal value, keyed by the

@@ -12,7 +12,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 BP = os.path.join(SRC, 'SuperBlock_BP')
 RP = os.path.join(SRC, 'SuperBlock_RP')
-VANILLA = '/tmp/bedrock-samples'
+
+# The vanilla data checkout the audits read. Pinned to the release the pack targets:
+# every edit of `VANILLA_TAG` (and the `git clone --branch` that populates the
+# directory) re-derives the palette, the face databases and the culling rules from
+# that version, which is what makes a version bump a data change rather than a
+# hunt through the pack.
+VANILLA_TAG = 'v1.26.70.3'
+VANILLA = os.environ.get('GG_VANILLA', '/tmp/bedrock-samples')
 
 CAMO_ORDER = ['gg:camo_rot', 'gg:s2', 'gg:s1', 'gg:s0']
 

@@ -87,7 +87,7 @@ def own_geometries():
     return out
 
 
-def expected_parts(geo):
+def expected_parts(geo, key=None):
     """The (bone, cube, face) rules this geometry needs, as a sorted tuple.
 
     A part qualifies only if the face is drawn and flush on the cell boundary.
@@ -96,6 +96,8 @@ def expected_parts(geo):
     """
     parts = []
     for bname, cubes in geo['bones']:
+        if key is not None and not key(bname):
+            continue          # this bone is switched off for the block asking
         for ci, cube in enumerate(cubes):
             o, s = cube['origin'], cube['size']
             for face, (axis, plane, edge) in AXES.items():
@@ -173,6 +175,22 @@ def main(argv):
     geoms = own_geometries()
     expect = {gid: expected_parts(geoms[gid]) for gid in geoms}
 
+    def expect_for(gid, holder):
+        """Parts that are both flush and actually drawn for this placement.
+
+        `bone_visibility` switches a bone off entirely (the glass decoy hides its
+        `shell` bone); a rule naming a hidden part would describe something the
+        engine never draws, so it is not expected.
+        """
+        hidden = set()
+        if isinstance(holder, dict):
+            for bone, expr in (holder.get('bone_visibility') or {}).items():
+                if expr is False or str(expr).strip().lower() in ('false', '0'):
+                    hidden.add(bone)
+        if not hidden:
+            return expect[gid]
+        return expected_parts(geoms[gid], key=lambda b: b not in hidden)
+
     # ---- load the four decoys and collect every geometry slot ------------
     blocks, slots = {}, []
     for name in BLOCKS:
@@ -205,14 +223,15 @@ def main(argv):
 
     # ---- decide one body name per geometry, keyed by its content --------
     desired, report, changed = {}, [], 0
-    for gid in sorted({geometry_key(g) for _, _, g in slots}):
-        parts = expect[gid]
+    for holder, pc, g in slots:
+        gid = geometry_key(g)
+        parts = expect_for(gid, g)
         ident = by_parts.get(parts)
         if ident is None:
             ident = 'gg:culling.' + gid.rsplit('.', 1)[-1].replace('gg_', '')
             by_parts[parts] = ident
             report.append((ident, 'new body from geometry', '%d face(s)' % len(parts)))
-        desired[gid] = ident
+        desired[(gid, parts)] = ident
         if existing.get(ident, (None, None))[1] != canonical(parts):
             changed += 1
             if not check:
@@ -225,7 +244,7 @@ def main(argv):
     for holder, pc, g in slots:
         gid = geometry_key(g)
         rotated = rotation_of(pc) != (0, 0, 0)
-        want = None if rotated else desired[gid]
+        want = None if rotated else desired[(gid, expect_for(gid, g))]
         if holder == 'base':
             store = blocks_slot = blocks  # noqa: F841  (kept for readability)
         if want is None:
@@ -262,9 +281,10 @@ def main(argv):
     # A body is live when some geometry was *derived to* it, even if every slot
     # for that geometry is currently rotated (and therefore unculled): the file is
     # the geometry's rule, and dropping it would make the next edit re-derive it.
-    live_parts = {expect[g] for g in desired}
+    live_parts = set(desired)          # (geometry, visible parts) pairs
+    live_bodies = {parts for _gid, parts in live_parts}
     for ident, parts in sorted(fresh.items()):
-        if parts in live_parts:
+        if parts in live_bodies:
             continue          # some decoy geometry needs exactly these parts
         report.append((ident, 'orphan: no geometry references this rule', ''))
 

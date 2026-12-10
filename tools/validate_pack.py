@@ -1,4 +1,4 @@
-"""Static validation of the Gloamguise packs against 1.26.60 vanilla data."""
+"""Static validation of the Gloamguise packs against 1.26.70 vanilla data."""
 import glob
 import json
 import os

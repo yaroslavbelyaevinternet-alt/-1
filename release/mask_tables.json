@@ -22121,5 +22121,198 @@
    }
   ]
  },
- "forbidden_art": []
+ "forbidden_art": [
+  {
+   "block": "super_glass",
+   "perm": 1209,
+   "slot": "top",
+   "texture": "white_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1209,
+   "slot": "bottom",
+   "texture": "white_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1210,
+   "slot": "top",
+   "texture": "orange_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1210,
+   "slot": "bottom",
+   "texture": "orange_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1211,
+   "slot": "top",
+   "texture": "magenta_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1211,
+   "slot": "bottom",
+   "texture": "magenta_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1212,
+   "slot": "top",
+   "texture": "light_blue_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1212,
+   "slot": "bottom",
+   "texture": "light_blue_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1213,
+   "slot": "top",
+   "texture": "yellow_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1213,
+   "slot": "bottom",
+   "texture": "yellow_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1214,
+   "slot": "top",
+   "texture": "lime_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1214,
+   "slot": "bottom",
+   "texture": "lime_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1215,
+   "slot": "top",
+   "texture": "pink_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1215,
+   "slot": "bottom",
+   "texture": "pink_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1216,
+   "slot": "top",
+   "texture": "gray_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1216,
+   "slot": "bottom",
+   "texture": "gray_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1217,
+   "slot": "top",
+   "texture": "light_gray_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1217,
+   "slot": "bottom",
+   "texture": "light_gray_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1218,
+   "slot": "top",
+   "texture": "cyan_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1218,
+   "slot": "bottom",
+   "texture": "cyan_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1219,
+   "slot": "top",
+   "texture": "purple_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1219,
+   "slot": "bottom",
+   "texture": "purple_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1220,
+   "slot": "top",
+   "texture": "blue_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1220,
+   "slot": "bottom",
+   "texture": "blue_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1221,
+   "slot": "top",
+   "texture": "brown_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1221,
+   "slot": "bottom",
+   "texture": "brown_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1222,
+   "slot": "top",
+   "texture": "green_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1222,
+   "slot": "bottom",
+   "texture": "green_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1223,
+   "slot": "top",
+   "texture": "red_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1223,
+   "slot": "bottom",
+   "texture": "red_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1224,
+   "slot": "top",
+   "texture": "black_stained_glass"
+  },
+  {
+   "block": "super_glass",
+   "perm": 1224,
+   "slot": "bottom",
+   "texture": "black_stained_glass"
+  }
+ ]
 }

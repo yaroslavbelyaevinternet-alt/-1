@@ -1,5 +1,5 @@
 {
-  "format_version": "1.26.40",
+  "format_version": "1.26.70",
   "minecraft:block": {
     "description": {
       "identifier": "gg:super_trapdoor",
@@ -3202,8 +3202,26 @@
         "condition": "(q.block_state('gg:s0')==0&&q.block_state('gg:s1')==2&&q.block_state('gg:s2')==2)&&q.block_state('gg:camo_rot')==0",
         "components": {
           "minecraft:material_instances": {
-            "*": {
-              "texture": "gg_grass_side_flat",
+            "north": {
+              "texture": "gg_grass_side",
+              "render_method": "opaque",
+              "tint_method": "grass",
+              "alpha_masked_tint": true
+            },
+            "east": {
+              "texture": "gg_grass_side",
+              "render_method": "opaque",
+              "tint_method": "grass",
+              "alpha_masked_tint": true
+            },
+            "south": {
+              "texture": "gg_grass_side",
+              "render_method": "opaque",
+              "tint_method": "grass",
+              "alpha_masked_tint": true
+            },
+            "west": {
+              "texture": "gg_grass_side",
               "render_method": "opaque",
               "tint_method": "grass",
               "alpha_masked_tint": true
@@ -3211,11 +3229,13 @@
             "up": {
               "texture": "gg_grass_top",
               "render_method": "opaque",
-              "tint_method": "grass"
+              "tint_method": "grass",
+              "isotropic": true
             },
             "down": {
               "texture": "gg_dirt",
-              "render_method": "opaque"
+              "render_method": "opaque",
+              "isotropic": true
             }
           },
           "minecraft:light_dampening": 15,

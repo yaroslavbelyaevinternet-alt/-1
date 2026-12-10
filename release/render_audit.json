@@ -1,17 +1,13 @@
 {
  "summary": {
   "blocks_evaluated": 435,
-  "exact_match": 409,
-  "pixels_total": 13664,
-  "diff_total": 13664,
+  "exact_match": 410,
+  "pixels_total": 12640,
+  "diff_total": 12640,
   "cover_total": 0,
   "flip_total": 3464,
-  "alias_clean": 409,
+  "alias_clean": 410,
   "worst": [
-   [
-    1024,
-    "minecraft:grass_block"
-   ],
    [
     800,
     "minecraft:scaffolding"
@@ -107,6 +103,10 @@
    [
     104,
     "minecraft:lit_pumpkin"
+   ],
+   [
+    56,
+    "minecraft:beehive"
    ]
   ]
  },
@@ -1664,6 +1664,7 @@
   "minecraft:gold_block",
   "minecraft:gold_ore",
   "minecraft:granite",
+  "minecraft:grass_block",
   "minecraft:gravel",
   "minecraft:gray_concrete",
   "minecraft:gray_concrete_powder",
@@ -88170,28 +88171,28 @@
    "axis": 0,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1024,
+   "diff": 0,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
@@ -88214,7 +88215,7 @@
    "axis": 1,
    "geom": "geometry.gg_full_ax",
    "reference": "primary",
-   "diff": 1461,
+   "diff": 1523,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
@@ -88245,7 +88246,7 @@
      "flip": 0
     },
     "down": {
-     "diff": 194,
+     "diff": 256,
      "cover": 0,
      "flip": 0
     }
@@ -88258,7 +88259,7 @@
    "axis": 2,
    "geom": "geometry.gg_full_az",
    "reference": "primary",
-   "diff": 1462,
+   "diff": 1523,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
@@ -88289,7 +88290,7 @@
      "flip": 0
     },
     "down": {
-     "diff": 195,
+     "diff": 256,
      "cover": 0,
      "flip": 0
     }
@@ -88302,28 +88303,28 @@
    "axis": 3,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1024,
+   "diff": 0,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
@@ -88346,28 +88347,28 @@
    "axis": 4,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1024,
+   "diff": 0,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
@@ -88390,28 +88391,28 @@
    "axis": 5,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1024,
+   "diff": 0,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
@@ -88434,7 +88435,7 @@
    "axis": 6,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1328,
+   "diff": 998,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
@@ -88450,22 +88451,22 @@
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "up": {
-     "diff": 256,
+     "diff": 243,
      "cover": 0,
      "flip": 0
     },
     "down": {
-     "diff": 61,
+     "diff": 256,
      "cover": 0,
      "flip": 0
     }
@@ -88478,7 +88479,7 @@
    "axis": 7,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1328,
+   "diff": 998,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
@@ -88494,22 +88495,22 @@
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "up": {
-     "diff": 256,
+     "diff": 243,
      "cover": 0,
      "flip": 0
     },
     "down": {
-     "diff": 61,
+     "diff": 256,
      "cover": 0,
      "flip": 0
     }
@@ -88522,7 +88523,7 @@
    "axis": 8,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1328,
+   "diff": 998,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
@@ -88538,22 +88539,22 @@
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "up": {
-     "diff": 256,
+     "diff": 243,
      "cover": 0,
      "flip": 0
     },
     "down": {
-     "diff": 61,
+     "diff": 256,
      "cover": 0,
      "flip": 0
     }
@@ -88566,7 +88567,7 @@
    "axis": 9,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1328,
+   "diff": 998,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
@@ -88582,22 +88583,22 @@
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "up": {
-     "diff": 256,
+     "diff": 243,
      "cover": 0,
      "flip": 0
     },
     "down": {
-     "diff": 61,
+     "diff": 256,
      "cover": 0,
      "flip": 0
     }
@@ -88610,18 +88611,18 @@
    "axis": 10,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1328,
+   "diff": 998,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
@@ -88636,12 +88637,12 @@
      "flip": 0
     },
     "up": {
-     "diff": 256,
+     "diff": 243,
      "cover": 0,
      "flip": 0
     },
     "down": {
-     "diff": 61,
+     "diff": 256,
      "cover": 0,
      "flip": 0
     }
@@ -88654,18 +88655,18 @@
    "axis": 11,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1328,
+   "diff": 998,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
@@ -88680,12 +88681,12 @@
      "flip": 0
     },
     "up": {
-     "diff": 256,
+     "diff": 243,
      "cover": 0,
      "flip": 0
     },
     "down": {
-     "diff": 61,
+     "diff": 256,
      "cover": 0,
      "flip": 0
     }
@@ -88698,28 +88699,28 @@
    "axis": 12,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1536,
+   "diff": 512,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
@@ -88742,28 +88743,28 @@
    "axis": 13,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",
-   "diff": 1024,
+   "diff": 0,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "east": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 256,
+     "diff": 0,
      "cover": 0,
      "flip": 0
     },
@@ -181230,18 +181231,18 @@
    "axis": 1,
    "geom": "geometry.gg_full_ax",
    "reference": "primary",
-   "diff": 904,
+   "diff": 1108,
    "cover": 0,
    "flip": 0,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 168,
+     "diff": 230,
      "cover": 0,
      "flip": 0
     },
     "south": {
-     "diff": 168,
+     "diff": 230,
      "cover": 0,
      "flip": 0
     },
@@ -181251,17 +181252,17 @@
      "flip": 0
     },
     "west": {
-     "diff": 199,
+     "diff": 209,
      "cover": 0,
      "flip": 0
     },
     "up": {
-     "diff": 201,
+     "diff": 209,
      "cover": 0,
      "flip": 0
     },
     "down": {
-     "diff": 168,
+     "diff": 230,
      "cover": 0,
      "flip": 0
     }
@@ -181274,13 +181275,13 @@
    "axis": 2,
    "geom": "geometry.gg_full_az",
    "reference": "primary",
-   "diff": 864,
+   "diff": 1066,
    "cover": 0,
-   "flip": 130,
+   "flip": 188,
    "art_ok": false,
    "faces": {
     "north": {
-     "diff": 199,
+     "diff": 209,
      "cover": 0,
      "flip": 0
     },
@@ -181290,24 +181291,24 @@
      "flip": 0
     },
     "east": {
-     "diff": 168,
+     "diff": 230,
      "cover": 0,
      "flip": 0
     },
     "west": {
-     "diff": 168,
+     "diff": 230,
      "cover": 0,
      "flip": 0
     },
     "up": {
-     "diff": 199,
+     "diff": 209,
      "cover": 0,
      "flip": 0
     },
     "down": {
-     "diff": 130,
+     "diff": 188,
      "cover": 0,
-     "flip": 130
+     "flip": 188
     }
    },
    "reachable": true

@@ -1,4 +1,4 @@
-"""Build a per-block 'what does it look like in each state' database from 1.26.60 vanilla data.
+"""Build a per-block 'what does it look like in each state' database from 1.26.70 vanilla data.
 
 Output: tools/data/blockdb.json
   {
