@@ -1,12 +1,12 @@
 {
  "summary": {
-  "blocks_evaluated": 437,
-  "exact_match": 411,
+  "blocks_evaluated": 435,
+  "exact_match": 409,
   "pixels_total": 13664,
   "diff_total": 13664,
   "cover_total": 0,
   "flip_total": 3464,
-  "alias_clean": 411,
+  "alias_clean": 409,
   "worst": [
    [
     1024,
@@ -1232,6 +1232,146 @@
    "block": "minecraft:black_stained_glass"
   },
   {
+   "skin": 352,
+   "axis": 0,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 1,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 2,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 3,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 4,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 5,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 6,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 7,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 8,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 9,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 10,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 11,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 12,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 352,
+   "axis": 13,
+   "block": "minecraft:glass"
+  },
+  {
+   "skin": 353,
+   "axis": 0,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 1,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 2,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 3,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 4,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 5,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 6,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 7,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 8,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 9,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 10,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 11,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 12,
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "skin": 353,
+   "axis": 13,
+   "block": "minecraft:tinted_glass"
+  },
+  {
    "skin": 370,
    "axis": 0,
    "block": "minecraft:barrel"
@@ -1520,7 +1660,6 @@
   "minecraft:fletching_table",
   "minecraft:frosted_ice",
   "minecraft:gilded_blackstone",
-  "minecraft:glass",
   "minecraft:glowstone",
   "minecraft:gold_block",
   "minecraft:gold_ore",
@@ -1743,7 +1882,6 @@
   "minecraft:suspicious_gravel",
   "minecraft:suspicious_sand",
   "minecraft:target",
-  "minecraft:tinted_glass",
   "minecraft:tnt",
   "minecraft:trial_spawner",
   "minecraft:tube_coral_block",
@@ -205025,1238 +205163,6 @@
   "335/13": {
    "ident": "minecraft:black_glazed_terracotta",
    "skin": 335,
-   "axis": 13,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/0": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 0,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/1": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 1,
-   "geom": "geometry.gg_full_ax",
-   "reference": "primary",
-   "diff": 184,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 46,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 46,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 46,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 46,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/2": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 2,
-   "geom": "geometry.gg_full_az",
-   "reference": "primary",
-   "diff": 158,
-   "cover": 0,
-   "flip": 66,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 46,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 46,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 66,
-     "cover": 0,
-     "flip": 66
-    }
-   },
-   "reachable": true
-  },
-  "352/3": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 3,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/4": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 4,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/5": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 5,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/6": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 6,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/7": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 7,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/8": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 8,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/9": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 9,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/10": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 10,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/11": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 11,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/12": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 12,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "352/13": {
-   "ident": "minecraft:glass",
-   "skin": 352,
-   "axis": 13,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/0": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 0,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/1": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 1,
-   "geom": "geometry.gg_full_ax",
-   "reference": "primary",
-   "diff": 284,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 71,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 71,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 71,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 71,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/2": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 2,
-   "geom": "geometry.gg_full_az",
-   "reference": "primary",
-   "diff": 182,
-   "cover": 0,
-   "flip": 40,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 71,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 71,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 40,
-     "cover": 0,
-     "flip": 40
-    }
-   },
-   "reachable": true
-  },
-  "353/3": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 3,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/4": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 4,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/5": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 5,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/6": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 6,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/7": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 7,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/8": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 8,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/9": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 9,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/10": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 10,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/11": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 11,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/12": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
-   "axis": 12,
-   "geom": "minecraft:geometry.full_block",
-   "reference": "primary",
-   "diff": 0,
-   "cover": 0,
-   "flip": 0,
-   "art_ok": false,
-   "faces": {
-    "north": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "south": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "east": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "west": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "up": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    },
-    "down": {
-     "diff": 0,
-     "cover": 0,
-     "flip": 0
-    }
-   },
-   "reachable": true
-  },
-  "353/13": {
-   "ident": "minecraft:tinted_glass",
-   "skin": 353,
    "axis": 13,
    "geom": "minecraft:geometry.full_block",
    "reference": "primary",

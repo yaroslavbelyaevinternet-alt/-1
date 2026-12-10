@@ -2751,7 +2751,7 @@ on(system.beforeEvents.startup, ({ blockComponentRegistry }) => {
 // ====================================================================================================================
 import { WALL_DATA } from "./wall_data.js";
 
-const BP_VERSION = "2.9.8 EXPERIMENTAL";
+const BP_VERSION = "2.9.9 EXPERIMENTAL";
 const WALL_PITCH = 2;          // one exhibit per 2 blocks along X
 const WALL_ROWS = 4;           // rows of exhibits along Z behind the player
 const WALL_VPITCH = 4;         // vertical pitch inside a slot: original, decoy(+1 for the door top), barrier+sign

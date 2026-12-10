@@ -83,7 +83,8 @@ def predicates():
         'super_block': lambda s: s not in reserved and s not in glass,
         'super_glass': lambda s: s not in reserved and s not in glass and normal(s),
         'super_door': lambda s: s not in reserved,
-        'super_trapdoor': lambda s: s not in reserved and normal(s) and s not in glass,
+        # the trapdoor is a thin form like the door, so it carries glass too
+        'super_trapdoor': lambda s: s not in reserved and normal(s),
     }, pairs, glass
 
 

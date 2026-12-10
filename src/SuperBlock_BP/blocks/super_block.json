@@ -12374,7 +12374,8 @@
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==12&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12416,7 +12417,8 @@
         "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==12&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12458,7 +12460,8 @@
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12500,7 +12503,8 @@
         "condition": "q.block_state('gg:s0')==1&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12542,7 +12546,8 @@
         "condition": "q.block_state('gg:s0')==2&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12580,7 +12585,8 @@
         "condition": "q.block_state('gg:s0')==3&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12622,7 +12628,8 @@
         "condition": "q.block_state('gg:s0')==4&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12664,7 +12671,8 @@
         "condition": "q.block_state('gg:s0')==5&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12706,7 +12714,8 @@
         "condition": "q.block_state('gg:s0')==6&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12748,7 +12757,8 @@
         "condition": "q.block_state('gg:s0')==7&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12790,7 +12800,8 @@
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12832,7 +12843,8 @@
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12874,7 +12886,8 @@
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:selection_box": {
             "origin": [
@@ -12912,7 +12925,8 @@
         "condition": "q.block_state('gg:s0')==11&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_scaffolding"
+            "identifier": "geometry.gg_scaffolding",
+            "culling": "gg:culling.scaffolding"
           },
           "minecraft:material_instances": {
             "*": {
@@ -13192,7 +13206,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_full_az",
-            "culling": "gg:culling.full_az"
+            "culling": "gg:culling.full_ax"
           }
         }
       },
@@ -13320,7 +13334,8 @@
         "condition": "q.block_state('gg:s0')==11&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==13",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_scaffolding_unstable"
+            "identifier": "geometry.gg_scaffolding_unstable",
+            "culling": "gg:culling.scaffolding_unstable"
           }
         }
       },
@@ -15828,7 +15843,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==7",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_0",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -15871,7 +15889,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==6",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_1",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_1",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -15914,7 +15935,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_2",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_2",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -15957,7 +15981,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==4",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_3",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_3",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16000,7 +16027,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==3",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_4",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_4",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16043,7 +16073,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==5",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_5",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_5",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16086,7 +16119,10 @@
       {
         "condition": "q.block_state('gg:s0')==5&&q.block_state('gg:s1')==12&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==12",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_0",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16129,7 +16165,10 @@
       {
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==12",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_0",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16172,7 +16211,10 @@
       {
         "condition": "q.block_state('gg:s0')==5&&q.block_state('gg:s1')==12&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_1",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_1",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16215,7 +16257,10 @@
       {
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_1",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_1",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16258,7 +16303,10 @@
       {
         "condition": "q.block_state('gg:s0')==5&&q.block_state('gg:s1')==12&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==9",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_2",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_2",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16301,7 +16349,10 @@
       {
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==9",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_2",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_2",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16344,7 +16395,10 @@
       {
         "condition": "q.block_state('gg:s0')==5&&q.block_state('gg:s1')==12&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==8",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_3",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_3",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16387,7 +16441,10 @@
       {
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==8",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_3",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_3",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16430,7 +16487,10 @@
       {
         "condition": "q.block_state('gg:s0')==5&&q.block_state('gg:s1')==12&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==11",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_4",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_4",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16473,7 +16533,10 @@
       {
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==11",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_4",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_4",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16516,7 +16579,10 @@
       {
         "condition": "q.block_state('gg:s0')==5&&q.block_state('gg:s1')==12&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==10",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_5",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_5",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -16559,7 +16625,10 @@
       {
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==10",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_piston_5",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_piston_5",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -19166,7 +19235,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==8",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_2",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_2",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -19209,7 +19281,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==9",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_4",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_4",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -19252,7 +19327,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==10",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_3",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_3",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -19295,7 +19373,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==11",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_5",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_5",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -19338,7 +19419,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==12",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_1",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_1",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -19381,7 +19465,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==8&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==13",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_observer_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_observer_0",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:transformation": {
             "rotation": [
               0,
@@ -19768,7 +19855,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_0",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_0",
@@ -19823,7 +19913,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==1",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_1",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_1",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_0",
@@ -19878,7 +19971,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==2",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_2",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_2",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_0",
@@ -19933,7 +20029,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==3",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_3",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_3",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_0",
@@ -19988,7 +20087,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==4",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_4",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_4",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_0",
@@ -20043,7 +20145,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==5",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_5",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_5",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_0",
@@ -20098,7 +20203,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==6",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_6",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_6",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_0",
@@ -20153,7 +20261,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==7",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_7",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_7",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_0",
@@ -20208,7 +20319,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==8",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_8",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_8",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -20263,7 +20377,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==9",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_9",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_9",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -20318,7 +20435,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==10",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_10",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_10",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -20373,7 +20493,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==11",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_11",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_11",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -20428,7 +20551,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_0",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_0",
@@ -20483,7 +20609,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==1",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_1",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_1",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_0",
@@ -20538,7 +20667,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==2",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_2",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_2",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_0",
@@ -20593,7 +20725,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==3",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_3",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_3",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_0",
@@ -20648,7 +20783,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==4",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_4",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_4",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_triggered_0",
@@ -20703,7 +20841,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==5",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_5",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_5",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_triggered_0",
@@ -20758,7 +20899,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==6",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_6",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_6",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_triggered_0",
@@ -20813,7 +20957,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==7",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_7",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_7",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_triggered_0",
@@ -20868,7 +21015,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==8",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_8",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_8",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -20923,7 +21073,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==9",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_9",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_9",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -20978,7 +21131,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==10",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_10",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_10",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -21033,7 +21189,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==11",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_11",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_11",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -21088,7 +21247,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_0",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_crafting_0",
@@ -21143,7 +21305,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==1",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_1",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_1",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_crafting_0",
@@ -21198,7 +21363,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==2",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_2",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_2",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_crafting_0",
@@ -21253,7 +21421,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==3",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_3",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_3",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_north_crafting_0",
@@ -21308,7 +21479,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==4",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_4",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_4",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_triggered_0",
@@ -21363,7 +21537,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==5",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_5",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_5",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_triggered_0",
@@ -21418,7 +21595,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==6",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_6",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_6",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_triggered_0",
@@ -21473,7 +21653,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==7",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_7",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_7",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_south_triggered_0",
@@ -21528,7 +21711,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==8",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_8",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_8",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -21583,7 +21769,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==9",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_9",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_9",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -21638,7 +21827,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==10",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_10",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_10",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -21693,7 +21885,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==5&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==11",
         "components": {
-          "minecraft:geometry": "geometry.gg_native_crafter_11",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_native_crafter_11",
+            "culling": "gg:culling.native_crafter_0"
+          },
           "minecraft:material_instances": {
             "g_down": {
               "texture": "gg_crafter_crafter_bottom_0",
@@ -35823,7 +36018,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_vault_shell",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_vault_shell",
+            "culling": "gg:culling.vault_shell"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gg_vault_side_0",
@@ -36239,7 +36437,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_vault_shell",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_vault_shell",
+            "culling": "gg:culling.vault_shell"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gg_vault_side_1",
@@ -36655,7 +36856,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_vault_shell",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_vault_shell",
+            "culling": "gg:culling.vault_shell"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gg_vault_side_2",
@@ -37071,7 +37275,10 @@
       {
         "condition": "q.block_state('gg:s0')==11&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_vault_shell",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_vault_shell",
+            "culling": "gg:culling.vault_shell"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gg_vault_side_3",
@@ -37487,7 +37694,10 @@
       {
         "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_vault_shell",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_vault_shell",
+            "culling": "gg:culling.vault_shell"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gg_vault_side_4",
@@ -37903,7 +38113,10 @@
       {
         "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_vault_shell",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_vault_shell",
+            "culling": "gg:culling.vault_shell"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gg_vault_side_5",
@@ -38319,7 +38532,10 @@
       {
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_vault_shell",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_vault_shell",
+            "culling": "gg:culling.vault_shell"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gg_vault_side_6",
@@ -38735,7 +38951,10 @@
       {
         "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==7&&q.block_state('gg:s2')==2&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_vault_shell",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_vault_shell",
+            "culling": "gg:culling.vault_shell"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gg_vault_side_7",
@@ -39151,7 +39370,10 @@
       {
         "condition": "q.block_state('gg:s0')==5&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "lime_glazed_terracotta",
@@ -39275,7 +39497,10 @@
       {
         "condition": "q.block_state('gg:s0')==4&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "yellow_glazed_terracotta",
@@ -39399,7 +39624,10 @@
       {
         "condition": "q.block_state('gg:s0')==2&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "magenta_glazed_terracotta",
@@ -39523,7 +39751,10 @@
       {
         "condition": "q.block_state('gg:s0')==1&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "orange_glazed_terracotta",
@@ -39647,7 +39878,10 @@
       {
         "condition": "q.block_state('gg:s0')==8&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "silver_glazed_terracotta",
@@ -39771,7 +40005,10 @@
       {
         "condition": "q.block_state('gg:s0')==12&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "brown_glazed_terracotta",
@@ -39895,7 +40132,10 @@
       {
         "condition": "q.block_state('gg:s0')==14&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "red_glazed_terracotta",
@@ -40019,7 +40259,10 @@
       {
         "condition": "q.block_state('gg:s0')==9&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "cyan_glazed_terracotta",
@@ -40143,7 +40386,10 @@
       {
         "condition": "q.block_state('gg:s0')==11&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "blue_glazed_terracotta",
@@ -40267,7 +40513,10 @@
       {
         "condition": "q.block_state('gg:s0')==3&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "light_blue_glazed_terracotta",
@@ -40391,7 +40640,10 @@
       {
         "condition": "q.block_state('gg:s0')==0&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "white_glazed_terracotta",
@@ -40515,7 +40767,10 @@
       {
         "condition": "q.block_state('gg:s0')==15&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "black_glazed_terracotta",
@@ -40639,7 +40894,10 @@
       {
         "condition": "q.block_state('gg:s0')==6&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "pink_glazed_terracotta",
@@ -40763,7 +41021,10 @@
       {
         "condition": "q.block_state('gg:s0')==13&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "green_glazed_terracotta",
@@ -40887,7 +41148,10 @@
       {
         "condition": "q.block_state('gg:s0')==10&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "purple_glazed_terracotta",
@@ -41011,7 +41275,10 @@
       {
         "condition": "q.block_state('gg:s0')==7&&q.block_state('gg:s1')==4&&q.block_state('gg:s2')==1&&q.block_state('gg:axis')==0",
         "components": {
-          "minecraft:geometry": "geometry.gg_glazed_0",
+          "minecraft:geometry": {
+            "identifier": "geometry.gg_glazed_0",
+            "culling": "gg:culling.glazed_0"
+          },
           "minecraft:material_instances": {
             "*": {
               "texture": "gray_glazed_terracotta",
@@ -45607,7 +45874,8 @@
         "condition": "q.block_state('gg:axis')==6&&(q.block_state('gg:s0')==11&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1)",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_scaffolding"
+            "identifier": "geometry.gg_scaffolding",
+            "culling": "gg:culling.scaffolding"
           },
           "minecraft:material_instances": {
             "north": {
@@ -45657,7 +45925,8 @@
         "condition": "q.block_state('gg:axis')==7&&(q.block_state('gg:s0')==11&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1)",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_scaffolding"
+            "identifier": "geometry.gg_scaffolding",
+            "culling": "gg:culling.scaffolding"
           },
           "minecraft:material_instances": {
             "north": {
@@ -45707,7 +45976,8 @@
         "condition": "q.block_state('gg:axis')==8&&(q.block_state('gg:s0')==11&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1)",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_scaffolding"
+            "identifier": "geometry.gg_scaffolding",
+            "culling": "gg:culling.scaffolding"
           },
           "minecraft:material_instances": {
             "north": {
@@ -45757,7 +46027,8 @@
         "condition": "q.block_state('gg:axis')==9&&(q.block_state('gg:s0')==11&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1)",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_scaffolding"
+            "identifier": "geometry.gg_scaffolding",
+            "culling": "gg:culling.scaffolding"
           },
           "minecraft:material_instances": {
             "north": {
@@ -45807,7 +46078,8 @@
         "condition": "q.block_state('gg:axis')==10&&(q.block_state('gg:s0')==11&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1)",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_scaffolding"
+            "identifier": "geometry.gg_scaffolding",
+            "culling": "gg:culling.scaffolding"
           },
           "minecraft:material_instances": {
             "north": {
@@ -45857,7 +46129,8 @@
         "condition": "q.block_state('gg:axis')==11&&(q.block_state('gg:s0')==11&&q.block_state('gg:s1')==13&&q.block_state('gg:s2')==1)",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_scaffolding"
+            "identifier": "geometry.gg_scaffolding",
+            "culling": "gg:culling.scaffolding"
           },
           "minecraft:material_instances": {
             "north": {

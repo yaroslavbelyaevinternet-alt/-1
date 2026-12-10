@@ -59,7 +59,10 @@
       }
     },
     "components": {
-      "minecraft:geometry": "geometry.gg_slab_bottom",
+      "minecraft:geometry": {
+        "identifier": "geometry.gg_slab_bottom",
+        "culling": "gg:culling.slab_bottom"
+      },
       "minecraft:collision_box": {
         "origin": [
           -8,
@@ -137,7 +140,10 @@
       "minecraft:movable": {
         "movement_type": "immovable"
       },
-      "minecraft:loot": "loot_tables/blocks/super_trapdoor.json"
+      "minecraft:loot": "loot_tables/blocks/super_trapdoor.json",
+      "minecraft:connection_rule": {
+        "accepts_connections_from": "none"
+      }
     },
     "permutations": [
       {
@@ -13686,7 +13692,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           },
           "minecraft:collision_box": {
             "origin": [
@@ -13752,7 +13758,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           },
           "minecraft:collision_box": {
             "origin": [
@@ -13812,7 +13818,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east_ax",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           }
         }
       },
@@ -13830,7 +13836,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west_ax",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           }
         }
       },
@@ -13866,7 +13872,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east_az",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           }
         }
       },
@@ -13884,7 +13890,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west_az",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           }
         }
       },

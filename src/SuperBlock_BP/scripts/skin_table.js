@@ -1,4 +1,4 @@
-// Gloamguise: False Facades 2.9.8 - generated registry (do not edit by hand).
+// Gloamguise: False Facades 2.9.9 - generated registry (do not edit by hand).
 export const SUPER_BLOCK_ID = "gg:super_block";
 export const STATE_S0 = "gg:s0";
 export const STATE_S1 = "gg:s1";
@@ -1035,9 +1035,13 @@ const GLASS_SET = new Set(
     .map(([, skin]) => skin)
 );
 export const doorSkinOk = (skin) => !RESERVED_SET.has(skin);
-// ловушки и стекло НЕ должны маскироваться стеклом -- у них другая форма
-export const trapdoorSkinOk = (skin) => !RESERVED_SET.has(skin) && skinKind(skin) === "normal" && !GLASS_SET.has(skin);
-export const glassSkinOk = (skin) => trapdoorSkinOk(skin);
+// Люк -- ВТОРАЯ форма, которой разрешено стекло (вместе с дверью). Ограничение
+// здесь только по форме: полки и строительные леса не изображают стекло, потому
+// что их модель - не панель. Сам стеклянный скин для люка разрешён.
+export const trapdoorSkinOk = (skin) => !RESERVED_SET.has(skin) && skinKind(skin) === "normal";
+export const glassSkinOk = (skin) => trapdoorSkinOk(skin) && !GLASS_SET.has(skin);
+// Супер-блок и стекло-обманка не изображают стекло вообще: у них нет ни панели,
+// ни прозрачности настоящего стекла. Это единственное место, где стекло запрещено.
 export const superSkinOk = (skin) => !RESERVED_SET.has(skin) && !GLASS_SET.has(skin);
 
 /** true для любого скина, изображающего стекло (обычное, тонированное, цветное) */

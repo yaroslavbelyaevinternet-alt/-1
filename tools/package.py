@@ -9,7 +9,7 @@ import zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gg_common as G
 
-VERSION = "2.9.8"
+VERSION = "2.9.9"
 OUT = os.path.join(G.ROOT, 'release', 'Gloamguise_False_Facades_v%s.mcaddon' % VERSION)
 PACKS = [('SuperBlock_BP', 'Gloamguise_False_Facades_BP'),
          ('SuperBlock_RP', 'Gloamguise_False_Facades_RP')]

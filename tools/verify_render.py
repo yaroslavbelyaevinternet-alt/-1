@@ -124,8 +124,9 @@ def super_skin_ok(skin):
     """Mirror of skin_table.js `superSkinOk`, which is the engine's own guard.
 
     A skin the script refuses can never be set on the super block, so judging its
-    raster measures a state that does not exist. Coloured glass (336-351) is
-    refused here on purpose: those disguises live on separate glass blocks.
+    raster measures a state that does not exist. Glass -- plain, tinted and all
+    sixteen coloured kinds -- is refused here on purpose: those disguises belong
+    to the door and the trapdoor, which are the two thin forms.
     Reserved slots are refused as ghost-only. Reproducing this predicate is the
     difference between auditing the pack and auditing an impossible world.
     """
@@ -135,7 +136,7 @@ def super_skin_ok(skin):
     stained = set()
     m = re.search(r'export const SKIN_BY_TYPE = \{(.*?)\n\};', src, re.S)
     for k, v in re.findall(r'"([^"]+)"\s*:\s*(\d+)', m.group(1)):
-        if k.endswith('_stained_glass'):
+        if 'glass' in k:
             stained.add(int(v))
     return skin not in reserved and skin not in stained
 

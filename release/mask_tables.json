@@ -3,7 +3,7 @@
   "super_block": 766,
   "super_glass": 765,
   "super_door": 784,
-  "super_trapdoor": 765
+  "super_trapdoor": 783
  },
  "per_block": {
   "super_block": [
@@ -21065,6 +21065,132 @@
    {
     "type": "minecraft:black_glazed_terracotta",
     "skin": 335,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:white_stained_glass",
+    "skin": 336,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:orange_stained_glass",
+    "skin": 337,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:magenta_stained_glass",
+    "skin": 338,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:light_blue_stained_glass",
+    "skin": 339,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:yellow_stained_glass",
+    "skin": 340,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:lime_stained_glass",
+    "skin": 341,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:pink_stained_glass",
+    "skin": 342,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:gray_stained_glass",
+    "skin": 343,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:light_gray_stained_glass",
+    "skin": 344,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:cyan_stained_glass",
+    "skin": 345,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:purple_stained_glass",
+    "skin": 346,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:blue_stained_glass",
+    "skin": 347,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:brown_stained_glass",
+    "skin": 348,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:green_stained_glass",
+    "skin": 349,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:red_stained_glass",
+    "skin": 350,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:black_stained_glass",
+    "skin": 351,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:glass",
+    "skin": 352,
+    "allowed": true,
+    "reason": null,
+    "status": "ok"
+   },
+   {
+    "type": "minecraft:tinted_glass",
+    "skin": 353,
     "allowed": true,
     "reason": null,
     "status": "ok"

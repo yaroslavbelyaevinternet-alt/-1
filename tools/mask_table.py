@@ -99,9 +99,7 @@ def why_refused(block, skin):
     if skin in reserved:
         return 'reserved (ghost slot)'
     if block in ('super_block', 'super_glass') and skin in stained:
-        return 'glass: doors only'
-    if block == 'super_trapdoor' and skin in stained:
-        return 'glass: doors only'
+        return 'glass: door and trapdoor only'
     if block == 'super_glass' and (skin in shelf or skin == scaffold):
         return 'special form: not a glass disguise'
     if block == 'super_trapdoor' and (skin in shelf or skin == scaffold):

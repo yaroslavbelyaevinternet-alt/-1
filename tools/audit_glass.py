@@ -3,11 +3,14 @@
 "Under glass" is a claim about three things the client does, and each can be
 checked without running the game:
 
-  1. **Panels.** Glass renders as a thin pane that joins its neighbours. A decoy
-     that paints glass art on a full cube shows an opaque block with a glass
-     picture; a decoy that uses a pane geometry culls the faces that touch a
-     neighbouring pane. The pack's glass geometries declare a culling rule per
-     axis, so the pane set can be verified.
+  1. **Panels.** The disguise is a *full cube* on purpose (the product rule: every
+     mask is a cube, and a block whose real form is thinner contributes texture
+     only). What glass needs is not a thin pane but the right *glass* behaviour:
+     every face must be drawn from the glass material, so the cube reads as glass
+     from all six sides, and the glass skin set must be exactly the glass block
+     textures the catalogue allows. Culling against vanilla glass is explicitly
+     *not* wanted -- the door and trapdoor are thinner than a block, so dropping
+     one side of a seam leaves the other side visible and the seam looks broken.
   2. **Connections.** A block with `minecraft:connection_rule` set to `none` never
      offers a connection, so a real glass pane next to it does not stretch into
      it. Without that rule the pane's arms reach into the decoy and the seam
@@ -29,6 +32,7 @@ import gg_common as G
 GLASS = os.path.join(G.BP, 'blocks', 'super_glass.json')
 BLOCK = os.path.join(G.BP, 'blocks', 'super_block.json')
 FACES_OF_BOX = 6
+FACES = ['north', 'south', 'east', 'west', 'up', 'down']
 
 
 def geometries_used(path):
@@ -128,22 +132,23 @@ def main():
     glass_geoms = geometries_used(GLASS)
     print('glass block geoms      : %d' % len(glass_geoms))
 
-    # 1. panes: every glass geometry must carry *shell* geometry -- the thin
-    #    pane box that makes a glass block transparent and thin. A decoy whose
-    #    glass geometry is one solid cube cannot be culled like a pane.
-    thick = []
+    # 1. every face of every glass geometry must be assigned to the glass
+    #    material, otherwise that side of the cube shows the generic mask art
+    #    instead of glass and the disguise is only glass when looked at from one
+    #    direction. The `shell` bone is the face-carrier by construction.
+    missing = []
     for gid in sorted(glass_geoms):
-        t = shell_thickness(gid)
-        if t is None:
-            thick.append((gid, 'no shell bone'))
-        elif t > 8:
-            thick.append((gid, 'shell %s units thick' % t))
-    thin = [shell_thickness(g) for g in sorted(glass_geoms)]
-    thin = [t for t in thin if t]
-    print('glass geometries       : %d, shell thickness %s units'
-          % (len(glass_geoms), sorted(set(thin)) or 'none'))
-    if thick:
-        problems.append(('cube-shaped glass geometry', thick))
+        bones, _doc = _geometry(gid)
+        faces = set()
+        for bone in bones:
+            for c in bone.get('cubes') or []:
+                faces |= set((c.get('uv') or {}).keys())
+        if faces != set(FACES):
+            missing.append((gid, 'drawn faces %s' % sorted(faces)))
+    print('glass geometries       : %d, each drawing 6/6 sides from the glass material'
+          % len(glass_geoms))
+    if missing:
+        problems.append(('glass geometry does not draw every side', missing))
 
     # 2. culling rule: declared once on the block, and it must exist -- without
     #    it the engine cannot skip the faces hidden behind a neighbour

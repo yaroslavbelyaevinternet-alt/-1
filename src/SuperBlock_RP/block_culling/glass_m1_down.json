@@ -6,27 +6,17 @@
     },
     "rules": [
       {
-        "condition": "same_block",
+        "condition": "same_block_permutation",
         "cull_against_full_and_opaque": true,
-        "direction": "north",
+        "direction": "down",
         "geometry_part": {
-          "bone": "shell",
+          "bone": "panel",
           "cube": 0,
-          "face": "north"
+          "face": "down"
         }
       },
       {
-        "condition": "same_block",
-        "cull_against_full_and_opaque": true,
-        "direction": "south",
-        "geometry_part": {
-          "bone": "shell",
-          "cube": 0,
-          "face": "south"
-        }
-      },
-      {
-        "condition": "same_block",
+        "condition": "same_block_permutation",
         "cull_against_full_and_opaque": true,
         "direction": "east",
         "geometry_part": {
@@ -36,17 +26,27 @@
         }
       },
       {
-        "condition": "same_block",
+        "condition": "same_block_permutation",
         "cull_against_full_and_opaque": true,
-        "direction": "west",
+        "direction": "north",
         "geometry_part": {
           "bone": "shell",
           "cube": 0,
-          "face": "west"
+          "face": "north"
         }
       },
       {
-        "condition": "same_block",
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "south",
+        "geometry_part": {
+          "bone": "shell",
+          "cube": 0,
+          "face": "south"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
         "cull_against_full_and_opaque": true,
         "direction": "up",
         "geometry_part": {
@@ -56,13 +56,13 @@
         }
       },
       {
-        "condition": "same_block",
+        "condition": "same_block_permutation",
         "cull_against_full_and_opaque": true,
-        "direction": "down",
+        "direction": "west",
         "geometry_part": {
-          "bone": "panel",
+          "bone": "shell",
           "cube": 0,
-          "face": "down"
+          "face": "west"
         }
       }
     ]

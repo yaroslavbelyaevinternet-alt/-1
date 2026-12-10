@@ -53,7 +53,10 @@
       }
     },
     "components": {
-      "minecraft:geometry": "geometry.gg_leaf_north",
+      "minecraft:geometry": {
+        "identifier": "geometry.gg_leaf_north",
+        "culling": "gg:culling.leaf_north"
+      },
       "minecraft:collision_box": {
         "origin": [
           -8,
@@ -121,7 +124,10 @@
         "open_sound": "open.wooden_door",
         "close_sound": "close.wooden_door"
       },
-      "minecraft:loot": "loot_tables/blocks/empty.json"
+      "minecraft:loot": "loot_tables/blocks/empty.json",
+      "minecraft:connection_rule": {
+        "accepts_connections_from": "none"
+      }
     },
     "permutations": [
       {
@@ -13943,7 +13949,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           },
           "minecraft:collision_box": {
             "origin": [
@@ -14009,7 +14015,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           },
           "minecraft:collision_box": {
             "origin": [
@@ -14075,7 +14081,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           },
           "minecraft:collision_box": {
             "origin": [
@@ -14141,7 +14147,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           },
           "minecraft:collision_box": {
             "origin": [
@@ -14183,7 +14189,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east_ax",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           }
         }
       },
@@ -14201,7 +14207,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west_ax",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           }
         }
       },
@@ -14219,7 +14225,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east_ax",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           }
         }
       },
@@ -14237,7 +14243,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west_ax",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           }
         }
       },
@@ -14255,7 +14261,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east_az",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           }
         }
       },
@@ -14273,7 +14279,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west_az",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           }
         }
       },
@@ -14291,7 +14297,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_east_az",
-            "culling": "gg:culling.leaf_east"
+            "culling": "gg:culling.leaf_west"
           }
         }
       },
@@ -14309,7 +14315,7 @@
         "components": {
           "minecraft:geometry": {
             "identifier": "geometry.gg_leaf_west_az",
-            "culling": "gg:culling.leaf_west"
+            "culling": "gg:culling.leaf_east"
           }
         }
       },
@@ -14447,7 +14453,8 @@
         "condition": "(q.block_state('gg:open')==0&&(q.block_state('gg:variant')==0||q.block_state('gg:variant')==1)&&((q.block_state('gg:s2')==7&&q.block_state('gg:s1')==1&&q.block_state('gg:s0')>=6&&q.block_state('gg:s0')<=7)||(q.block_state('gg:s2')==7&&q.block_state('gg:s1')==2)||(q.block_state('gg:s2')==7&&q.block_state('gg:s1')==3&&q.block_state('gg:s0')>=0&&q.block_state('gg:s0')<=2)))&&q.block_state('gg:camo_rot')==0",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf"
+            "identifier": "geometry.gg_shelf",
+            "culling": "gg:culling.shelf"
           },
           "minecraft:collision_box": [
             {
@@ -14577,7 +14584,8 @@
         "condition": "(q.block_state('gg:open')==1&&(q.block_state('gg:variant')==3||q.block_state('gg:variant')==6)&&((q.block_state('gg:s2')==7&&q.block_state('gg:s1')==1&&q.block_state('gg:s0')>=6&&q.block_state('gg:s0')<=7)||(q.block_state('gg:s2')==7&&q.block_state('gg:s1')==2)||(q.block_state('gg:s2')==7&&q.block_state('gg:s1')==3&&q.block_state('gg:s0')>=0&&q.block_state('gg:s0')<=2)))&&q.block_state('gg:camo_rot')==0",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.gg_shelf_open"
+            "identifier": "geometry.gg_shelf_open",
+            "culling": "gg:culling.shelf_open"
           },
           "minecraft:collision_box": [
             {

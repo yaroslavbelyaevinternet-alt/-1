@@ -8,16 +8,6 @@
       {
         "condition": "same_block_permutation",
         "cull_against_full_and_opaque": true,
-        "direction": "east",
-        "geometry_part": {
-          "bone": "panel",
-          "cube": 0,
-          "face": "east"
-        }
-      },
-      {
-        "condition": "same_block",
-        "cull_against_full_and_opaque": true,
         "direction": "down",
         "geometry_part": {
           "bone": "panel",
@@ -26,13 +16,13 @@
         }
       },
       {
-        "condition": "same_block",
+        "condition": "same_block_permutation",
         "cull_against_full_and_opaque": true,
-        "direction": "up",
+        "direction": "east",
         "geometry_part": {
           "bone": "panel",
           "cube": 0,
-          "face": "up"
+          "face": "east"
         }
       },
       {
@@ -53,6 +43,16 @@
           "bone": "panel",
           "cube": 0,
           "face": "south"
+        }
+      },
+      {
+        "condition": "same_block_permutation",
+        "cull_against_full_and_opaque": true,
+        "direction": "up",
+        "geometry_part": {
+          "bone": "panel",
+          "cube": 0,
+          "face": "up"
         }
       }
     ]

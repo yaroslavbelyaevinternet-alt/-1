@@ -1,4 +1,4 @@
-pack.name=Gloamguise: Ложные фасады — Набор ресурсов • v2.9.8 (тестовая версия)
+pack.name=Gloamguise: Ложные фасады — Набор ресурсов • v2.9.9 (тестовая версия)
 pack.description=Текстуры и модели блоков, стекла, дверей, люков и факелов-рычагов.
 
 itemGroup.name.gg:itemGroup.name.super_blocks=Ложные фасады
@@ -39,7 +39,7 @@ gg.msg.link.gone=§cСвязанный блок больше не существ
 gg.msg.debug.on=§bОтладка установки: §aвключена
 gg.msg.debug.off=§bОтладка установки: §cвыключена
 gg.msg.door_footing=§cДвери нужна ровная опора под закрытой створкой: полный блок, верхняя плита или подходящая часть лестницы.§r
-gg.rp.version=v2.9.8 ЭКСПЕРИМЕНТАЛЬНАЯ
+gg.rp.version=v2.9.9 ЭКСПЕРИМЕНТАЛЬНАЯ
 
 gg.wall.usage=§e/scriptevent gg:wall§r <super_block|door|trapdoor|glass> [all | блок | 1-20 | list] | stop | info
 gg.wall.player_left=Игрок вышел; построение стены остановлено.

@@ -233,6 +233,13 @@ def main():
             if isinstance(g, dict) and 'culling' in g and g['culling'] not in culling:
                 add('ERROR', rel, 'culling rule not defined: %s' % g['culling'])
             if isinstance(g, dict) and 'culling' not in g:
+                # A deliberately unculled placement -- a geometry installed under a
+                # rotated `minecraft:transformation`, where a rule's direction no
+                # longer matches the face. `tools/audit_cull.py` proves those are
+                # the only ones; here they are merely counted.
+                rot = (perm['components'].get('minecraft:transformation') or {}).get('rotation')
+                if rot and any(v % 360 for v in rot):
+                    continue
                 add('INFO', rel, 'geometry has no culling rule: %s' % g.get('identifier'))
 
     # RP blocks.json / terrain_texture sanity
