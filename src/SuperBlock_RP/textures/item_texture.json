@@ -1,0 +1,33 @@
+{
+  "resource_pack_name": "SuperBlock_RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "gg_soul_torch_lever": {
+      "textures": "textures/items/gg_soul_torch_lever"
+    },
+    "gg_soul_torch_lever_remote": {
+      "textures": "textures/items/gg_soul_torch_lever_remote"
+    },
+    "gg_super_door": {
+      "textures": "textures/items/gg_super_door"
+    },
+    "gg_super_door_rs": {
+      "textures": "textures/items/gg_super_door_rs"
+    },
+    "gg_super_trapdoor": {
+      "textures": "textures/items/gg_super_trapdoor"
+    },
+    "gg_super_trapdoor_rs": {
+      "textures": "textures/items/gg_super_trapdoor_rs"
+    },
+    "gg_torch_lever": {
+      "textures": "textures/items/gg_torch_lever"
+    },
+    "gg_torch_lever_remote": {
+      "textures": "textures/items/gg_torch_lever_remote"
+    },
+    "gg_item_glass": {
+      "textures": "textures/blocks/gg_item_glass"
+    }
+  }
+}

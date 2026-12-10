@@ -1,0 +1,39 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gg:super_glass"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "GIG",
+      "GSG",
+      "GIG"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "S": {
+        "item": "gg:super_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "gg:super_block"
+      },
+      {
+        "item": "minecraft:glass"
+      }
+    ],
+    "result": {
+      "item": "gg:super_glass",
+      "count": 4
+    }
+  }
+}

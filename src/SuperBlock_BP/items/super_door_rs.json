@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "gg:super_door_rs",
+      "menu_category": {
+        "category": "construction",
+        "group": "gg:itemGroup.name.super_blocks"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "gg_super_door_rs"
+        }
+      },
+      "minecraft:block_placer": {
+        "block": "gg:super_door",
+        "aligned_placement": false,
+        "replace_block_item": false
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}
