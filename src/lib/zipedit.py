@@ -31,8 +31,11 @@ def _deflate(data):
     return c.compress(data) + c.flush()
 
 
-def read_entries(buf):
-    """Parse local headers -> list of dicts with offsets."""
+def read_entries(buf, only=None):
+    """Parse local headers -> list of dicts with offsets.
+
+    Returns a dict {name: raw_payload} when *only* is given, a list otherwise.
+    """
     out = []
     off = 0
     while buf[off:off + 4] == LFH:
@@ -57,11 +60,16 @@ def read_entries(buf):
                 raw = payload
         else:
             raw = payload
+        if only is not None and name not in only:
+            off = end
+            continue
         out.append(dict(off=off, name=name, flags=flags, method=method, mtime=mtime,
                         mdate=mdate, nlen=nlen, elen=elen, data_off=data_off,
                         payload=raw, comp=payload, end=end, crc=real_crc,
                         csize=real_csize, usize=real_usize, is_dir=name.endswith('/')))
         off = end
+    if only is not None:
+        return {e['name']: e['payload'] for e in out}
     return out
 
 
