@@ -18,8 +18,11 @@ from lib.util import ensure, copy, dump_json
 PACK = os.path.join(util.WORK, 'build', 'DarkClientPvP')
 NAME = 'Dark Mode + Client PvP'
 DESC = 'Dark Mode (1.26.60 rebuild) fused with CLIENT PVP items, UI and sounds'
-UUID_HEADER = '6f65081e-54cc-4405-8260-d8d8c6f6c429'   # new identity, Dark Mode line
-UUID_MODULE = 'd153a43f-e957-48c8-83eb-cf2926b71cea'
+# own identity: it must differ from the standalone Dark Mode pack, otherwise
+# the game treats both as the same pack and the second import silently
+# replaces / refuses the first one
+UUID_HEADER = '88589377-13a5-4647-97e6-2d6ee0888c8d'
+UUID_MODULE = '7142cc09-7ff5-4646-a66b-7970ad2e9054'
 VERSION = [1, 0, 0]
 MIN_ENGINE = [1, 26, 0]
 
@@ -82,16 +85,29 @@ def texts():
         f.write('pack.name=%s\n' % NAME)
         f.write('pack.description=%s\n' % DESC)
     dump_json(os.path.join(PACK, 'texts', 'languages.json'), ['en_US'], indent=None)
-    copy(os.path.join(util.WORK, 'src_dark_splashes.json'), os.path.join(PACK, 'splashes.json'))
+    # NOTE: no splashes.json - that file does not exist in a resource pack,
+    # it belongs to behaviour/pack settings. Shipping it made some clients
+    # refuse the .mcpack on import.
 
 
 def build_ui_from_dark():
-    """Reuse the exact Dark Mode output for all UI art (crosshair/hotbar excluded)."""
-    dark = os.path.join(util.WORK, 'build', 'DarkModeV2', 'textures')
+    """Reuse the exact Dark Mode output: UI art *and* the UI patch json.
+
+    The json is what turns the interface dark (panel colours, text colours,
+    toggle states).  Shipping only the png turned the pack into "dark art on
+    a still-light UI", which is why text vanished against light panels.
+    """
+    root = os.path.join(util.WORK, 'build', 'DarkModeV2')
+    dark = os.path.join(root, 'textures')
     for dp, _, fs in os.walk(dark):
         rel = os.path.relpath(dp, dark)
         for f in fs:
             copy(os.path.join(dp, f), os.path.join(PACK, 'textures', rel, f))
+    src_ui = os.path.join(root, 'ui')
+    dst_ui = ensure(os.path.join(PACK, 'ui'))
+    for f in sorted(os.listdir(src_ui)):
+        if f.endswith('.json'):
+            copy(os.path.join(src_ui, f), os.path.join(dst_ui, f))
 
 
 def overlay_pvp_ui():
@@ -195,7 +211,9 @@ def main():
         shutil.rmtree(PACK)
     ensure(PACK)
     dump_json(os.path.join(PACK, 'manifest.json'), manifest())
-    copy(pak.vanilla('pack_icon.png'), os.path.join(PACK, 'pack_icon.png'))
+    icon = os.path.join(util.ROOT, 'assets', 'pack_icon_darkpvp.png')
+    copy(icon if os.path.exists(icon) else pak.vanilla('pack_icon.png'),
+         os.path.join(PACK, 'pack_icon.png'))
     texts()
     build_ui_from_dark()
     hpvp = overlay_pvp_ui()

@@ -187,7 +187,9 @@ def main():
         shutil.rmtree(PACK)
     ensure(PACK)
     dump_json(os.path.join(PACK, 'manifest.json'), manifest())
-    copy(os.path.join(SRC, 'pack_icon.png'), os.path.join(PACK, 'pack_icon.png'))
+    icon = os.path.join(util.ROOT, 'assets', 'pack_icon_darkpvp.png')
+    copy(icon if os.path.exists(icon) else os.path.join(SRC, 'pack_icon.png'),
+         os.path.join(PACK, 'pack_icon.png'))
 
     # art is shipped verbatim - it is open PNG, no brarchive anywhere.
     # everything the author did NOT touch is darkened with the same recipe

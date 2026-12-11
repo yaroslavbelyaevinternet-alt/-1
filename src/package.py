@@ -7,8 +7,7 @@ from lib import util
 from lib.util import ensure, zip_pack, sha
 
 TARGETS = [
-    ('DarkModeV2', 'Dark.UI.Mode.1.1.7.mcpack'),
-    ('DarkModeV2', 'Dark.Mode.1.26.60.mcpack'),
+    ('DarkModeV2', 'Dark.UI.Mode.v1.1.7.mcpack'),
     ('DarkClientPvP', 'Dark.Mode.Client.PvP.1.26.60.mcpack'),
     ('NoblePVP', 'Noble.PVP.1.26.60.mcpack'),
 ]
