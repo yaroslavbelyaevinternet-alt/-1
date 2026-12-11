@@ -3,7 +3,7 @@
 import json, os, sys, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib import util
+from lib import util, zipsafe
 from lib.util import ensure, zip_pack, sha
 
 TARGETS = [
@@ -22,7 +22,9 @@ def main():
             print('missing build:', src)
             continue
         dst = os.path.join(out, name)
-        zip_pack(src, dst)
+        # container layout must match the donated pack, or the game refuses
+        # the file on import (see lib/zipsafe.py)
+        zipsafe.repack(src, dst)
         n = sum(1 for _ in util.rel_files(src))
         rows.append({'pack': name, 'files': n, 'bytes': os.path.getsize(dst),
                      'sha256': sha(dst)})
