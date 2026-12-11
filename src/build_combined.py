@@ -87,7 +87,7 @@ def texts():
 
 def build_ui_from_dark():
     """Reuse the exact Dark Mode output for all UI art (crosshair/hotbar excluded)."""
-    dark = os.path.join(util.WORK, 'build', 'DarkMode', 'textures')
+    dark = os.path.join(util.WORK, 'build', 'DarkModeV2', 'textures')
     for dp, _, fs in os.walk(dark):
         rel = os.path.relpath(dp, dark)
         for f in fs:

@@ -18,9 +18,9 @@ multi-kilobyte iTXt/zTXt blobs; those are rebuilt with critical chunks only.
 import colorsys, io, struct
 from PIL import Image
 
-PIVOT = 17.0          # black point for panels
-GAIN = 0.36
-ACCENT_GAIN = 0.66
+PIVOT = 8.0           # black point for panels
+GAIN = 0.26
+ACCENT_GAIN = 0.58
 NEUTRAL_S = 0.30      # saturation below this counts as "neutral"
 ICON_FLOOR = 0.45     # darkest a neutral glyph pixel may get
 
@@ -76,6 +76,14 @@ def _icon_px(r, g, b, a):
     nv = ICON_FLOOR + (1.0 - ICON_FLOOR) * (v ** 0.7)
     q = int(round(nv * 255))
     return (q, q, q, a)
+
+
+def set_profile(strength=1.0):
+    """Scale the panel mapping. 0 = author's art untouched, 1 = our recipe."""
+    global GAIN, ACCENT_GAIN, PIVOT
+    GAIN = 0.26 * strength
+    ACCENT_GAIN = 0.58 * strength
+    PIVOT = 8.0 * strength
 
 
 def darken_image(im, mode='panel'):
