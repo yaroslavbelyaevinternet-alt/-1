@@ -1,61 +1,92 @@
 #!/usr/bin/env python3
-"""Noble PVP: fix the UI overrides I broke, and drop the netherite art.
+"""Noble PVP for 1.26.60: fix the UI overrides, drop the banned art.
 
-Two independent jobs:
+Three separate jobs, each driven by an explicit rule:
 
-1. ui/inventory_screen.json in each subpack carried keys like
-   "player_armor_panel/controls/player_bg".  That is not valid UI syntax --
-   the game treats it as a literal control name, fails to find it and rejects
-   the pack.  The original author's file had an empty override; I invented
-   those two keys, so they are simply removed.
+1. UI overrides written as dash paths ("player_armor_panel/controls/player_bg")
+   are rebuilt as a "modifications" block on the parent control.  They are NOT
+   dropped: player_bg holds the live_player_renderer that draws the character
+   preview in the inventory, and the author cleared it on purpose.  Dropping
+   the file brings that opaque background back.
 
-2. Netherite gear must fall back to vanilla textures: every netherite item
-   and armour-layer PNG is dropped from all three subpacks.  The netherite
-   sword is kept -- it is the one thing the user asked to leave alone.
+2. Netherite gear falls back to vanilla: every netherite texture goes except
+   the sword and the spear.  The mace and the custom crosshair
+   (textures/ui/rainbow/cursor.png) are removed outright.
+
+3. textures_list.json is pruned of whatever was removed, otherwise it points at
+   art that is no longer in the pack, which is an error in its own right.
 """
-import json, os, sys, zipfile, shutil
+import json, os, sys, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import util, uicheck, zipedit
 
 SRC = os.path.join(util.WORK, 'noble_build.mcpack')
 OUT = os.path.join(util.OUT, 'NoblePVP.mcpack')
+VANILLA_UI = os.path.join(util.WORK, 'vanilla_rp/ui')
 
-SUBPACKS = ('d', 'o', 'p')
-
-# netherite art that must go; the sword stays
-# netherite gear falls back to vanilla; only the sword and the spear stay.
-# The spear lives in textures/items/spear/ (that is where vanilla has it too),
-# so it is matched by full stored name, not by bare file name.
-# matched by bare file name: the subpacks do not lay these out identically
-# ("entity/spear" in d and p, "entity/entity/spear" in o)
+# netherite that stays; matched by bare file name because the subpacks do not
+# lay these out identically ("entity/spear" in d and p, "entity/entity/spear" in o)
 KEEP_NETHERITE = {'netherite_sword.png', 'netherite_spear.png'}
-# removed outright, as asked: the mace, and the custom crosshair, which this
-# pack ships as textures/ui/rainbow/cursor.png -- it replaces the aiming dot
+
+# removed outright: the mace, and the custom crosshair this pack ships as
+# textures/ui/rainbow/cursor.png (it replaces the aiming dot)
 DENY_ANY = {'mace.png', 'cursor.png'}
 
 
+def bare_name(name):
+    return name.rsplit('/', 1)[-1].lower()
+
+
 def is_denied(name):
-    return name.rsplit('/', 1)[-1].lower() in DENY_ANY
+    return bare_name(name) in DENY_ANY
 
 
 def is_netherite(name):
     low = name.lower()
     if 'netherite' not in low:
         return False
-    if low.rsplit('/', 1)[-1] in KEEP_NETHERITE:
+    if bare_name(name) in KEEP_NETHERITE:
         return False
-    # everything else netherite goes: armour, tools, ingot, scrap, block,
-    # horse/nautilus armour and the trim palettes -- all fall back to vanilla
     return low.endswith('.png') or low.endswith('.tga')
 
 
-def prune_texture_list(doc, present):
-    """Drop entries whose PNG we removed: a stale textures_list is an error."""
+def dashpatches_to_mods(doc, van_doc):
+    """`"parent/controls/child": {prop: value}` -> a modifications block.
+
+    The child already exists in vanilla, so nothing is added: each changed
+    property is set explicitly.  Returns {} when a path does not resolve.
+    """
+    top = {}
+    for key, props in doc.items():
+        if key == 'namespace':
+            continue
+        if not isinstance(props, dict):
+            return {}
+        if uicheck.resolve_path(van_doc, key) is None:
+            return {}
+        segs = [s for s in key.split('/') if s != 'controls']
+        if len(segs) != 2:
+            return {}
+        parent, child = segs
+        entry = top.setdefault(parent, {'modifications': []})
+        for prop, value in props.items():
+            entry['modifications'].append({
+                'control_name': child,
+                'operation': 'insert',
+                'property_name': prop,
+                'value': value,
+            })
+    if 'namespace' in doc:
+        top['namespace'] = doc['namespace']
+    return top
+
+
+def prune_texture_list(doc):
     out, removed = [], []
     for item in doc:
-        stem = item if isinstance(item, str) else str(item)
-        if stem.rsplit('/', 1)[-1].lower() in ('mace', 'cursor'):
+        stem = str(item)
+        if bare_name(stem).rsplit('.', 1)[0] in ('mace', 'cursor'):
             removed.append(stem)
             continue
         if ('netherite' in stem.lower()
@@ -71,24 +102,18 @@ def main():
     if not os.path.exists(SRC):
         raise SystemExit('нет %s' % SRC)
 
-    src = zipfile.ZipFile(SRC)
-    entries = {n: src.read(n) for n in src.namelist() if not n.endswith('/')}
+    z = zipfile.ZipFile(SRC)
+    entries = {n: z.read(n) for n in z.namelist() if not n.endswith('/')}
 
     repl = {}
-    dropped_netherite = []
-    dropped_mace = []
-    fixed_ui = []
-
-    vanilla = os.path.join(util.WORK, 'vanilla_rp/ui')
+    dropped_netherite, dropped_mace, fixed_ui = [], [], []
 
     for name in sorted(entries):
-        # --- 0. mace -------------------------------------------------------
+        # --- 1. banned art ------------------------------------------------
         if is_denied(name):
             repl[name] = None
             dropped_mace.append(name)
             continue
-
-        # --- 1. netherite art -> vanilla ---------------------------------
         if is_netherite(name):
             repl[name] = None
             dropped_netherite.append(name)
@@ -97,46 +122,53 @@ def main():
         # --- 2. UI overrides ---------------------------------------------
         if '/ui/' in name and name.endswith('.json'):
             base = name.rsplit('/', 1)[-1]
-            van = os.path.join(vanilla, base)
+            van = os.path.join(VANILLA_UI, base)
             if not os.path.exists(van):
                 continue
+            van_doc = uicheck.load_jsonc(van)
+            known = {uicheck.bare(k): k for k in van_doc if k != 'namespace'}
             doc = json.loads(entries[name].decode('utf-8-sig'))
-            known = uicheck.control_names(van)
-            bad = [k for k in doc if k != 'namespace' and k not in known]
-            if not bad:
-                continue
-            for k in bad:
-                del doc[k]
-            # an override that no longer says anything is dropped entirely:
-            # an empty/nacked namespace file is itself an error
-            if not [k for k in doc if k != 'namespace']:
-                repl[name] = None
-                fixed_ui.append((name, bad + ['<файл удалён: пустой оверрайд>']))
-            else:
-                repl[name] = json.dumps(doc, indent=2, ensure_ascii=False).encode()
-                fixed_ui.append((name, bad))
 
-    # textures_list.json must not point at art that is no longer shipped
-    pruned_total = 0
+            # dash paths -> modifications on the parent
+            if all('/' in k for k in doc if k != 'namespace'):
+                rebuilt = dashpatches_to_mods(doc, van_doc)
+                if rebuilt:
+                    repl[name] = json.dumps(rebuilt, indent=2, ensure_ascii=False).encode()
+                    fixed_ui.append((name, ['modifications: ' + ', '.join(
+                        k for k in doc if k != 'namespace')]))
+                    continue
+
+            bad = [k for k in doc if k != 'namespace'
+                   and '/' not in k and k not in known]
+            if bad:
+                for k in bad:
+                    del doc[k]
+                if not [k for k in doc if k != 'namespace']:
+                    repl[name] = None
+                    fixed_ui.append((name, bad + ['<файл удалён: патчей не осталось>']))
+                else:
+                    repl[name] = json.dumps(doc, indent=2, ensure_ascii=False).encode()
+                    fixed_ui.append((name, bad))
+
+    # --- 3. textures_list.json must not point at removed art --------------
     for name in sorted(entries):
         if not name.endswith('textures_list.json'):
             continue
         doc = json.loads(entries[name].decode('utf-8-sig'))
-        kept, removed = prune_texture_list(doc, entries)
+        kept, removed = prune_texture_list(doc)
         if removed:
             repl[name] = json.dumps(kept, indent=2, ensure_ascii=False).encode()
-            pruned_total += len(removed)
             print('  %-46s убрано %d ссылок' % (name, len(removed)))
 
     os.makedirs(util.OUT, exist_ok=True)
     zipedit.apply_to_file(SRC, OUT, repl)
 
     print('=> %s (%.1f МБ)' % (os.path.basename(OUT), os.path.getsize(OUT) / 1e6))
-    print('\nUI: убрано выдуманных ключей в %d файлах' % len(fixed_ui))
-    for n, bad in fixed_ui:
-        print('  %-44s %s' % (n, bad))
-    print('\nнезерит: удалено %d текстур (меч оставлен)' % len(dropped_netherite))
-    print('булава: удалено %d' % len(dropped_mace))
+    print('\nUI: %d файлов' % len(fixed_ui))
+    for n, notes in fixed_ui:
+        print('  %-44s %s' % (n, notes))
+    print('\nнезерит: удалено %d (меч и копьё остаются)' % len(dropped_netherite))
+    print('булава/прицел: удалено %d' % len(dropped_mace))
     return OUT
 
 
