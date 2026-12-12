@@ -1,0 +1,37 @@
+name: publish-packs
+
+on:
+  push:
+    branches: ['arena/8ecf1704-1']
+    paths: ['packs/**']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Проверка архивов
+        run: |
+          for f in packs/*.mcpack; do
+            unzip -t "$f" >/dev/null || { echo "битый: $f"; exit 1; }
+            echo "$(basename "$f") — $(stat -c%s "$f") байт — OK"
+          done
+
+      - name: Загрузить в релиз
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG=packs-latest
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
+            || gh release create "$TAG" -R "$GITHUB_REPOSITORY" \
+                 --title "Паки для Bedrock 1.26.60" \
+                 --notes "DarkMode, DarkClientPvP, NoblePVP"
+          for f in packs/*.mcpack; do
+            gh release upload "$TAG" "$f" -R "$GITHUB_REPOSITORY" --clobber
+          done
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets \
+            --jq '.assets[] | "\(.name) \(.size) \(.browser_download_url)"'
