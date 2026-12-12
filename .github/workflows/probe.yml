@@ -6,18 +6,42 @@ on:
     paths: ['.github/workflows/probe.yml']
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Скачать и напечатать размер
+      - uses: actions/checkout@v4
+
+      - name: Скачать ассеты и записать отчёт
         run: |
           R="$GITHUB_REPOSITORY"
+          {
+            echo "# Результат проверки ссылок"
+            echo ""
+            echo "| файл | http | байт на диске | zip валиден |"
+            echo "|---|---|---|---|"
+          } > PROBE_RESULT.md
+          fail=0
           for name in DarkMode.mcpack DarkClientPvP.mcpack NoblePVP.mcpack; do
             url="https://github.com/$R/releases/download/packs-latest/$name"
-            curl -sL --retry 3 -o "/tmp/$name" "$url"
-            got=$(stat -c%s "/tmp/$name" 2>/dev/null || echo MISSING)
-            printf 'ASSET %s -> %s bytes\n' "$name" "$got"
+            code=$(curl -sL --retry 3 --retry-delay 2 -o "/tmp/$name" -w '%{http_code}' "$url")
+            size=$(stat -c%s "/tmp/$name" 2>/dev/null || echo 0)
+            if unzip -t "/tmp/$name" >/dev/null 2>&1; then zipok="да"; else zipok="НЕТ"; fail=1; fi
+            [ "$code" = "200" ] || fail=1
+            [ "$size" -gt 1000 ] || fail=1
+            echo "| $name | $code | $size | $zipok |" >> PROBE_RESULT.md
           done
+          echo "" >> PROBE_RESULT.md
+          if [ "$fail" = "0" ]; then echo "**Итог: все три ссылки отдают валидные файлы.**" >> PROBE_RESULT.md
+          else echo "**Итог: есть проблемы.**" >> PROBE_RESULT.md; fi
+          cat PROBE_RESULT.md
+
+      - name: Закоммитить отчёт
+        run: |
+          git config user.name "probe-bot"
+          git config user.email "probe-bot@users.noreply.github.com"
+          git add PROBE_RESULT.md
+          git commit -m "probe: результат проверки ссылок" || true
+          git push
