@@ -3,7 +3,7 @@ name: publish-packs
 on:
   push:
     branches: ['arena/8ecf1704-1']
-    paths: ['packs/**']
+  workflow_dispatch:
 
 permissions:
   contents: write
