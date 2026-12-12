@@ -3,7 +3,7 @@ name: probe-download
 on:
   push:
     branches: ['arena/8ecf1704-1']
-    paths: ['.github/workflows/probe.yml']
+  workflow_dispatch:
 
 permissions:
   contents: write
