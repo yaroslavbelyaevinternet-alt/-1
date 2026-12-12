@@ -24,7 +24,14 @@ OUT = os.path.join(util.OUT, 'NoblePVP.mcpack')
 SUBPACKS = ('d', 'o', 'p')
 
 # netherite art that must go; the sword stays
-KEEP_NETHERITE = {'netherite_sword.png'}   # the only netherite thing kept
+# netherite gear falls back to vanilla; the sword is the one exception
+KEEP_NETHERITE = {'netherite_sword.png'}
+# the mace is removed outright, as asked
+DENY_ANY = {'mace.png'}
+
+
+def is_denied(name):
+    return name.rsplit('/', 1)[-1].lower() in DENY_ANY
 
 
 def is_netherite(name):
@@ -44,6 +51,9 @@ def prune_texture_list(doc, present):
     out, removed = [], []
     for item in doc:
         stem = item if isinstance(item, str) else str(item)
+        if stem.rsplit('/', 1)[-1].lower() == 'mace':
+            removed.append(stem)
+            continue
         if ('netherite' in stem.lower() and not stem.endswith('netherite_sword')):
             removed.append(stem)
             continue
@@ -60,11 +70,18 @@ def main():
 
     repl = {}
     dropped_netherite = []
+    dropped_mace = []
     fixed_ui = []
 
     vanilla = os.path.join(util.WORK, 'vanilla_rp/ui')
 
     for name in sorted(entries):
+        # --- 0. mace -------------------------------------------------------
+        if is_denied(name):
+            repl[name] = None
+            dropped_mace.append(name)
+            continue
+
         # --- 1. netherite art -> vanilla ---------------------------------
         if is_netherite(name):
             repl[name] = None
@@ -112,7 +129,8 @@ def main():
     print('\nUI: убрано выдуманных ключей в %d файлах' % len(fixed_ui))
     for n, bad in fixed_ui:
         print('  %-44s %s' % (n, bad))
-    print('\nнезерит: удалено %d текстур (меч и копьё оставлены)' % len(dropped_netherite))
+    print('\nнезерит: удалено %d текстур (меч оставлен)' % len(dropped_netherite))
+    print('булава: удалено %d' % len(dropped_mace))
     return OUT
 
 
