@@ -1,0 +1,23 @@
+name: probe-download
+
+on:
+  push:
+    branches: ['arena/8ecf1704-1']
+    paths: ['.github/workflows/probe.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачать и напечатать размер
+        run: |
+          R="$GITHUB_REPOSITORY"
+          for name in DarkMode.mcpack DarkClientPvP.mcpack NoblePVP.mcpack; do
+            url="https://github.com/$R/releases/download/packs-latest/$name"
+            curl -sL --retry 3 -o "/tmp/$name" "$url"
+            got=$(stat -c%s "/tmp/$name" 2>/dev/null || echo MISSING)
+            printf 'ASSET %s -> %s bytes\n' "$name" "$got"
+          done
