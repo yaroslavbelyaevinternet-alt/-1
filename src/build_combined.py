@@ -1,13 +1,23 @@
 #!/usr/bin/env python3
-"""Dark Mode + Client PVP, built on the working Dark pack.
+"""Dark Mode as the base, with only the Client PVP files asked for on top.
 
-"Everything from Client PVP except the swords" -- all tools, shears, armour
-(item art + wear layers), wool, glass/panes, hotbar pieces and sounds.
+The base is the finished Dark pack.  Exactly those files are taken from
+Client PVP and nothing else; anything Dark already ships wins over the
+client's copy, so Dark stays the base and the client only fills in.
 
-Netherite is excluded everywhere: those slots are supposed to fall back to
-vanilla, which is how the user wants it.
+Included (the list the user gave):
+  * all tools: pickaxe, axe, shovel, hoe x wood, stone, copper, iron, gold,
+    diamond -- swords are excluded
+  * shears
+  * armour: item art for leather/chainmail/iron/gold/diamond/turtle + wolf,
+    and the wear layers
+  * wool (16) and glass + panes (34)
+  * hotbar 0-8, end caps, slot highlight
+  * sounds (they sit on vanilla event paths, so no definitions file is needed)
+
+Excluded: swords, mace, crosshair, netherite (falls back to vanilla).
 """
-import json, os, re, sys
+import json, os, sys, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import util, zipedit
@@ -19,7 +29,7 @@ ICON = os.path.join(util.ROOT, 'assets/pack_icon_darkpvp.png')
 
 UUID_HEADER = '88589377-13a5-4647-97e6-2d6ee0888c8d'
 UUID_MODULE = '7142cc09-7ff5-4646-a66b-1970ad2e9054'
-VERSION = [1, 2, 1]
+VERSION = [1, 2, 2]
 
 TIERS = ['wood', 'stone', 'copper', 'iron', 'gold', 'diamond']
 TOOLS = ['pickaxe', 'axe', 'shovel', 'hoe']
@@ -27,7 +37,6 @@ ARMOR_SETS = ['leather', 'chainmail', 'iron', 'gold', 'diamond', 'turtle']
 ARMOR_PARTS = ['helmet', 'chestplate', 'leggings', 'boots']
 ARMOR_LAYERS = ['chain', 'cloth', 'diamond', 'gold', 'iron', 'leather', 'turtle']
 
-# never shipped: swords are excluded, netherite falls back to vanilla
 DENY = ('sword', 'spear', 'mace', 'netherite', 'crosshair', 'cross_hair', 'cursor')
 
 
@@ -35,28 +44,12 @@ def denied(name):
     return any(d in name.lower() for d in DENY)
 
 
-def want_tool(base):
-    tier, _, tool = base.partition('_')
-    return tier in TIERS and tool in TOOLS
-
-
-def want_armor_item(base):
-    setname, _, part = base.partition('_')
-    if setname in ARMOR_SETS and part in ARMOR_PARTS:
-        return True
-    return base in ('wolf_armor', 'wolf_armor_dyed')     # shipped by the set
-
-
-def want_block(base):
-    return base.startswith('wool_colored_') or base.startswith('glass')
-
-
 def manifest():
     return {
         'format_version': 2,
         'header': {
             'name': 'Dark Mode + Client PvP',
-            'description': 'Dark UI Mode with Client PVP tools, armor, wool, glass and sounds',
+            'description': 'Dark UI Mode base with Client PVP tools, armor, wool, glass and sounds',
             'uuid': UUID_HEADER,
             'version': VERSION,
             'min_engine_version': [1, 26, 0],
@@ -70,32 +63,41 @@ def main():
     if not os.path.exists(DARK):
         raise SystemExit('сначала src/build_dark.py')
 
-    base = zipfile_names = None
-    import zipfile
     z = zipfile.ZipFile(DARK)
-    base_names = {n for n in z.namelist() if not n.endswith('/')}
+    dark_names = {n for n in z.namelist() if not n.endswith('/')}
     z.close()
 
     repl, new = {}, {}
-
-    repl['manifest.json'] = json.dumps(manifest(), indent=2, ensure_ascii=False).encode()
-    repl['pack_icon.png'] = open(ICON, 'rb').read()
-
-    added = {'blocks': 0, 'tools': 0, 'armor_items': 0, 'armor_layers': 0, 'ui': 0, 'sounds': 0}
+    stats = {'tools': 0, 'armor_items': 0, 'armor_layers': 0, 'blocks': 0,
+             'ui': 0, 'sounds': 0, 'overrode_dark': 0}
 
     def put(name, data):
-        if name in base_names:
+        if name in dark_names:
+            stats['overrode_dark'] += 1
             repl[name] = data
         else:
             new[name] = data
 
-    # --- blocks -----------------------------------------------------------
+    repl['manifest.json'] = json.dumps(manifest(), indent=2, ensure_ascii=False).encode()
+    repl['pack_icon.png'] = open(ICON, 'rb').read()
+
+    def want_tool(b):
+        tier, _, tool = b.partition('_')
+        return tier in TIERS and tool in TOOLS
+
+    def want_armor_item(b):
+        setname, _, part = b.partition('_')
+        return (setname in ARMOR_SETS and part in ARMOR_PARTS) or b.startswith('wolf_armor')
+
+    def want_block(b):
+        return b.startswith('wool_colored_') or b.startswith('glass')
+
+    # --- blocks: wool + glass --------------------------------------------
     bdir = os.path.join(CPVP, 'textures/blocks')
     for f in sorted(os.listdir(bdir)):
-        b = f[:-4]
-        if f.endswith('.png') and not denied(b) and want_block(b):
+        if f.endswith('.png') and not denied(f[:-4]) and want_block(f[:-4]):
             put('textures/blocks/' + f, open(os.path.join(bdir, f), 'rb').read())
-            added['blocks'] += 1
+            stats['blocks'] += 1
 
     # --- tools + armour items --------------------------------------------
     idir = os.path.join(CPVP, 'textures/items')
@@ -107,71 +109,58 @@ def main():
             continue
         if want_tool(b):
             put('textures/items/' + f, open(os.path.join(idir, f), 'rb').read())
-            added['tools'] += 1
+            stats['tools'] += 1
         elif want_armor_item(b):
             put('textures/items/' + f, open(os.path.join(idir, f), 'rb').read())
-            added['armor_items'] += 1
-    for extra in ('shears.png', 'turtle_helmet.png' if False else 'shears.png'):
-        pass
+            stats['armor_items'] += 1
     sh = os.path.join(idir, 'shears.png')
     if os.path.exists(sh):
         put('textures/items/shears.png', open(sh, 'rb').read())
-        added['tools'] += 1
+        stats['tools'] += 1
 
     # --- armour wear layers ----------------------------------------------
     adir = os.path.join(CPVP, 'textures/models/armor')
     if os.path.isdir(adir):
         for f in sorted(os.listdir(adir)):
-            if not f.endswith('.png'):
+            if not f.endswith('.png') or denied(f[:-4]):
                 continue
-            b = f[:-4]
-            if denied(b):
-                continue
-            if any(b.startswith(a) for a in ARMOR_LAYERS):
+            if any(f.startswith(a) for a in ARMOR_LAYERS):
                 put('textures/models/armor/' + f, open(os.path.join(adir, f), 'rb').read())
-                added['armor_layers'] += 1
+                stats['armor_layers'] += 1
 
     # --- hotbar / slot highlight -----------------------------------------
     udir = os.path.join(CPVP, 'textures/ui')
-    ui_names = ['hotbar_%d' % i for i in range(9)]
-    ui_names += ['hotbar_start_cap', 'hotbar_end_cap', 'selected_hotbar_slot',
-                 'highlight_slot', 'pocket_ui_highlight_slot',
-                 'pocket_ui_highlight_selected_slot']
-    for stem in ui_names:
+    for stem in (['hotbar_%d' % i for i in range(9)] +
+                 ['hotbar_start_cap', 'hotbar_end_cap', 'selected_hotbar_slot',
+                  'highlight_slot', 'pocket_ui_highlight_slot',
+                  'pocket_ui_highlight_selected_slot']):
         for ext in ('.png', '.json'):
             src = os.path.join(udir, stem + ext)
             if os.path.exists(src):
                 put('textures/ui/' + stem + ext, open(src, 'rb').read())
-                added['ui'] += 1
+                stats['ui'] += 1
 
     # --- sounds -----------------------------------------------------------
     sdir = os.path.join(CPVP, 'sounds')
     for dp, _, fs in os.walk(sdir):
         for f in fs:
-            if not f.endswith('.ogg'):
+            if not f.endswith('.ogg') or 'music' in dp:
                 continue
             full = os.path.join(dp, f)
             rel = 'sounds/' + os.path.relpath(full, sdir).replace(os.sep, '/')
-            if 'music' in rel:                       # menu music is not bound by vanilla
-                continue
             put(rel, open(full, 'rb').read())
-            added['sounds'] += 1
+            stats['sounds'] += 1
+    # no sound_definitions.json on purpose: the client's .ogg files replace
+    # the sound at paths vanilla already binds (sounds/dig/cloth1 -> dig.cloth).
+    # Shipping the client's table would drop every other sound in the game.
 
-    # No sound_definitions.json: the client's .ogg files sit on the very paths
-    # vanilla already binds to events (sounds/dig/cloth1 -> dig.cloth and
-    # place.cloth, sounds/random/click -> block.click, and so on), so shipping
-    # the files is enough.  Replacing the definitions table would wipe every
-    # other sound in the game.
-
-    # --- assemble ---------------------------------------------------------
     stage = DARK + '.stage'
     zipedit.apply_to_file(DARK, stage, repl)
     zipedit.add_files(stage, OUT, new)
     os.remove(stage)
 
     print('=> %s  (%.2f МБ)' % (os.path.basename(OUT), os.path.getsize(OUT) / 1e6))
-    print('   добавлено:', added)
-    print('   заменено:', len(repl))
+    print('   из Client PVP:', stats)
     return OUT
 
 

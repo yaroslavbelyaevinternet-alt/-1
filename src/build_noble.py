@@ -24,8 +24,12 @@ OUT = os.path.join(util.OUT, 'NoblePVP.mcpack')
 SUBPACKS = ('d', 'o', 'p')
 
 # netherite art that must go; the sword stays
-# netherite gear falls back to vanilla; the sword is the one exception
-KEEP_NETHERITE = {'netherite_sword.png'}
+# netherite gear falls back to vanilla; only the sword and the spear stay.
+# The spear lives in textures/items/spear/ (that is where vanilla has it too),
+# so it is matched by full stored name, not by bare file name.
+# matched by bare file name: the subpacks do not lay these out identically
+# ("entity/spear" in d and p, "entity/entity/spear" in o)
+KEEP_NETHERITE = {'netherite_sword.png', 'netherite_spear.png'}
 # the mace is removed outright, as asked
 DENY_ANY = {'mace.png'}
 
@@ -38,12 +42,11 @@ def is_netherite(name):
     low = name.lower()
     if 'netherite' not in low:
         return False
-    base = low.rsplit('/', 1)[-1]
-    if base in KEEP_NETHERITE:
+    if low.rsplit('/', 1)[-1] in KEEP_NETHERITE:
         return False
-    # the ingot / scrap / smithing template / block are items, not gear,
-    # but the ask is "no netherite textures except the sword", so they go too
-    return base.endswith('.png') or base.endswith('.tga')
+    # everything else netherite goes: armour, tools, ingot, scrap, block,
+    # horse/nautilus armour and the trim palettes -- all fall back to vanilla
+    return low.endswith('.png') or low.endswith('.tga')
 
 
 def prune_texture_list(doc, present):
@@ -54,7 +57,9 @@ def prune_texture_list(doc, present):
         if stem.rsplit('/', 1)[-1].lower() == 'mace':
             removed.append(stem)
             continue
-        if ('netherite' in stem.lower() and not stem.endswith('netherite_sword')):
+        if ('netherite' in stem.lower()
+                and not stem.endswith('netherite_sword')
+                and not stem.endswith('netherite_spear')):
             removed.append(stem)
             continue
         out.append(item)
