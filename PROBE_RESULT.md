@@ -2,8 +2,8 @@
 
 | файл | http | байт на диске | zip валиден |
 |---|---|---|---|
-| DarkMode.mcpack | 200 | 263104 | да |
-| DarkClientPvP.mcpack | 200 | 831923 | да |
-| NoblePVP.mcpack | 200 | 29208499 | да |
+| DarkMode.mcpack | 200 | 262971 | да |
+| DarkClientPvP.mcpack | 200 | 831790 | да |
+| NoblePVP.mcpack | 404 | 9 | НЕТ |
 
-**Итог: все три ссылки отдают валидные файлы.**
+**Итог: есть проблемы.**
