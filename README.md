@@ -1,39 +1,45 @@
 # Паки для Bedrock 1.26.60
 
-## Скачивай так (важно!)
+Открой файл → **Download raw file** (↓ справа сверху) → открой в Minecraft.
 
-1. Открой **страницу файла** (ссылку ниже), не прямую ссылку.
-2. Кнопка **Download raw file** (иконка ↓ справа сверху).
-3. Скачанный файл должен называться ровно `DarkMode.mcpack`.
-   Если в файловом менеджере он называется `DarkMode.mcpack.zip`
-   или `DarkMode.zip` — **переименуй в `DarkMode.mcpack`**.
-   Android предупредит «расширение может измениться» — согласись.
-
-Именно из-за `.zip` Android и пишет «ЗИП нельзя импортировать»
-и не находит Minecraft в «открыть с помощью».
-
-## Файлы
-
-| Файл | Что это |
+| Файл | Что внутри |
 |---|---|
-| `DarkMode-original.mcpack` | **оригинал v1.1.6, не изменён ни один байт** |
-| `DarkMode-min.mcpack` | оригинал + 7 исправленных UI-файлов |
-| `DarkMode-flat.mcpack` | то же, но контейнер как у Dark 1.0.1 (простой zip) |
-| `DarkMode-folder.zip` | тот же пак папкой — если импорт не работает вообще |
-| `Dark.Mode.Client.PvP.v1.2.0.mcpack` | Dark + инструменты, wool, стекло, броня, звуки |
-| `Noble.PVP.1.26.60.mcpack` | Noble с исправленными UI-патчами |
+| `DarkMode.mcpack` | Dark UI Mode, 419 файлов, 257 КБ |
+| `DarkClientPvP.mcpack` | Dark + всё из Client PVP, 586 файлов, 813 КБ |
+| `NoblePVP.mcpack` | Noble PVP, 9221 файл, 28 МБ |
 
-## Если .mcpack всё равно не открывается
+## DarkMode
 
-Распакуй `DarkMode-folder.zip` в:
-```
-/storage/emulated/0/Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/
-```
-Должна получиться папка `DarkMode` с `manifest.json` внутри.
-В игре: Настройки → Наборы → включи Dark Mode.
+Правка оригинала v1.1.6. Исправлено 6 UI-файлов: убраны 9 ключей,
+которых нет в 1.26.60. Иконка, манифест и все текстуры — авторские.
 
-## Что было исправлено
+## DarkClientPvP — что взято из Client PVP
 
-Оригинал v1.1.6 падал на 1.26.60 из-за 9 ключей, которых нет в игре
-(`armor_image`, `items_panel`, `light_text_button` и др.). Один такой
-ключ рушит весь пак. Они убраны, остальное не тронуто.
+- инструменты: pickaxe / axe / shovel / hoe × wood, stone, copper, iron, gold, diamond — **24**
+- ножницы — 1
+- броня: 23 предмета (leather, chainmail, iron, gold, diamond, turtle + wolf)
+- слои брони — 13 (chain, cloth, diamond, gold, iron, leather, turtle)
+- wool — 16, стекло и панели — 34
+- hotbar 0–8, заглушки, подсветка слота — 19 файлов
+- звуки — 50 (dig, attack, random, levelup)
+
+**Не входит:** мечи, копья, молот, незерит, прицел.
+
+`sound_definitions.json` не подменяется: клиентские .ogg лежат на путях,
+которые игра уже использует (`sounds/dig/cloth1` → `dig.cloth` и т.д.).
+
+## NoblePVP
+
+- убраны 2 выдуманных UI-ключа в каждом из 3 сабпаков
+  (`player_armor_panel/controls/player_bg`, `..._preview_border`) — именно
+  они давали ошибку «не удаётся найти элемент управления»
+- пустые после чистки `inventory_screen.json` удалены
+- незерит выпилен: 71 текстура, **кроме меча**
+- `textures_list.json` почищен от висячих ссылок (23 в каждом сабпаке)
+
+## Про ошибки со скриншотов
+
+`ui/store_promo_timeline_screen.json` и `ui/inventory_screen.json` падали
+на ключах с косой чертой. В Bedrock UI такой синтаксис не разрешается —
+игра читает имя буквально, не находит контрол и валит весь пак.
+В ванильных файлах 1.26.60 нет ни одного ключа со слэшем.
