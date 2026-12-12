@@ -1,0 +1,33 @@
+name: verify-links
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачать каждую ссылку и проверить zip
+        run: |
+          TAG=packs-latest
+          R="$GITHUB_REPOSITORY"
+          ok=0; bad=0
+          for name in DarkMode.mcpack DarkClientPvP.mcpack NoblePVP.mcpack; do
+            url="https://github.com/$R/releases/download/$TAG/$name"
+            echo "--- $name"
+            code=$(curl -sL --retry 3 --retry-delay 2 -o "/tmp/$name" -w '%{http_code}' "$url")
+            size=$(stat -c%s "/tmp/$name" 2>/dev/null || echo 0)
+            echo "    http=$code size=$size bytes"
+            if [ "$code" = "200" ] && [ "$size" -gt 1000 ] && unzip -t "/tmp/$name" >/dev/null 2>&1; then
+              echo "    РЕЗУЛЬТАТ: файл скачивается и является валидным zip  ✓"
+              ok=$((ok+1))
+            else
+              echo "    РЕЗУЛЬТАТ: ПРОБЛЕМА  ✗"
+              bad=$((bad+1))
+            fi
+          done
+          echo "=== итог: $ok ок, $bad проблем ==="
+          [ "$bad" = "0" ] || exit 1
