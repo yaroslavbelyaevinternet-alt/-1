@@ -30,8 +30,9 @@ SUBPACKS = ('d', 'o', 'p')
 # matched by bare file name: the subpacks do not lay these out identically
 # ("entity/spear" in d and p, "entity/entity/spear" in o)
 KEEP_NETHERITE = {'netherite_sword.png', 'netherite_spear.png'}
-# the mace is removed outright, as asked
-DENY_ANY = {'mace.png'}
+# removed outright, as asked: the mace, and the custom crosshair, which this
+# pack ships as textures/ui/rainbow/cursor.png -- it replaces the aiming dot
+DENY_ANY = {'mace.png', 'cursor.png'}
 
 
 def is_denied(name):
@@ -54,7 +55,7 @@ def prune_texture_list(doc, present):
     out, removed = [], []
     for item in doc:
         stem = item if isinstance(item, str) else str(item)
-        if stem.rsplit('/', 1)[-1].lower() == 'mace':
+        if stem.rsplit('/', 1)[-1].lower() in ('mace', 'cursor'):
             removed.append(stem)
             continue
         if ('netherite' in stem.lower()
