@@ -94,6 +94,7 @@ def edit(src_bytes, replacements):
         crc = zlib.crc32(raw) & 0xffffffff
         nlen, elen = e['nlen'], e['elen']
         head = bytearray(src_bytes[e['off']:e['data_off']])
+        struct.pack_into('<H', head, 8, 8)       # payload is deflated below
         if e['flags'] & 0x08:
             struct.pack_into('<III', head, 14, 0, 0, 0)      # sizes stay zero
             tail = struct.pack('<4sIII', DD, crc, len(comp), len(raw))
@@ -127,6 +128,7 @@ def edit(src_bytes, replacements):
             raw = replacements[e['name']]
             comp = _deflate(raw)
             crc, csize, usize = zlib.crc32(raw) & 0xffffffff, len(comp), len(raw)
+            method = 8
         row = struct.pack('<4sHHHHHHIIIHHHHHII', CDH, vmade, vneed, flags, method,
                           mtime, mdate, crc, csize, usize, nlen, elen, clen,
                           dstart, iattr, eattr, new_offsets[idx])
