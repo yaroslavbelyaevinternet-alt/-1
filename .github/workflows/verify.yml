@@ -1,6 +1,9 @@
 name: verify-links
 
 on:
+  push:
+    branches: ['arena/8ecf1704-1']
+    paths: ['.github/workflows/verify.yml']
   workflow_dispatch:
 
 permissions:
