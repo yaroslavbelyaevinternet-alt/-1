@@ -33,5 +33,15 @@ jobs:
           for f in packs/*.mcpack; do
             gh release upload "$TAG" "$f" -R "$GITHUB_REPOSITORY" --clobber
           done
-          gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets \
-            --jq '.assets[] | "\(.name) \(.size) \(.browser_download_url)"'
+          echo "=== проверяю, что ссылки реально отдают файлы ==="
+          for f in packs/*.mcpack; do
+            name=$(basename "$f")
+            url="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/$name"
+            code=$(curl -sL -o /tmp/dl.bin -w '%{http_code}' "$url")
+            size=$(stat -c%s /tmp/dl.bin)
+            if [ "$code" = "200" ] && unzip -t /tmp/dl.bin >/dev/null 2>&1; then
+              echo "OK   $name — $size байт — zip валиден"
+            else
+              echo "ОШИБКА $name — http=$code size=$size"; exit 1
+            fi
+          done
